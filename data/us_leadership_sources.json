@@ -20,6 +20,17 @@
     {
       "ticker": "NVDA", "cik": "0001045810", "reviewedAt": "2026-11-19",
       "currentSourceUrls": ["https://investor.nvidia.com/governance/management-team/default.aspx", "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/"],
+      "pendingReview": {
+        "attemptedAt": "2026-11-30",
+        "status": "publication-blocked",
+        "reason": "Both current roles were substantively checked, but test_repository_evidence_matches_current_roster evaluates the input against the saved filing catalog's 27 November date, rejecting a genuine 30 November review as future-dated. Do not falsify the catalog timestamp or bypass the test. The proposed correction remains pending until catalog/test-date reconciliation; original reviewedAt is unchanged.",
+        "proposedRoles": {
+          "ceo": {"name": "Jensen Huang", "title": "President and Chief Executive Officer", "startDate": "2026-11-22", "interim": false, "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm", "note": "SEC filing identifies Jen-Hsun Huang and gives an effective reinstatement date of 22 November, before the 23 November issuer announcement. This is a new, interrupted tenure; prior founder service must not be merged."},
+          "chair": {"name": "Harvey C. Jones", "title": "Chair", "startDate": "2026-11-11", "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm", "note": "Original 8-K confirms the Chair effective date; the 23 November reinstatement announcement explicitly confirms Jones remains Chair."}
+        },
+        "currentSourceUrls": ["https://investor.nvidia.com/governance/management-team/default.aspx", "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"],
+        "previousInterimRole": {"name": "Colette M. Kress", "startDate": "2026-11-11", "endDate": "2026-11-22", "interim": true}
+      },
       "roles": {
         "ceo": {"name": "Colette M. Kress", "title": "Interim Chief Executive Officer", "startDate": "2026-11-11", "interim": true, "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm", "note": "Permanent CEO search underway. The filing gives 11 November as the effective date, preceding the 12 November announcement."},
         "chair": {"name": "Harvey C. Jones", "title": "Chair", "startDate": "2026-11-11", "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm", "note": "Chair appointment follows long-standing board membership. Board tenure is not used as Chair tenure."}
@@ -67,6 +78,8 @@
     },
     {
       "ticker": "V", "cik": "0001403161", "reviewedAt": "2026-11-19",
+      "lastReviewAttemptAt": "2026-11-30",
+      "reviewNote": "Pending, not renewed: Item 5.02 of accession 0001403161-26-000143 concerns a performance-option award and identifies Ryan McInerney as CEO, not an appointment. The current Board URL returned no director biographies in accessible server-rendered content, so current Chair identity and both effective dates were not fully reverified within this batch's six-document cap. Keep reviewedAt and review-required publication status unchanged. Filing: https://www.sec.gov/Archives/edgar/data/1403161/000140316126000143/v-20261118.htm",
       "currentSourceUrls": ["https://investor.visa.com/corporate-governance/management-team/default.aspx", "https://investor.visa.com/investor-relations/corporate-governance/board-of-directors/"],
       "roles": {
         "ceo": {"name": "Ryan McInerney", "title": "Chief Executive Officer", "startDate": "2023-02-01", "sourceUrl": "https://investor.visa.com/news/news-details/2022/Visa-Announces-Leadership-Transition/default.aspx"},

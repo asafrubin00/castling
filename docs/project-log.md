@@ -1,5 +1,13 @@
 # Project log
 
+## Weekly US evidence batch, 30 November 2026
+
+- Reviewed NVIDIA and Visa only (two targeted searches and six official documents). NVIDIA's 22 November SEC filing reinstates Jensen (Jen-Hsun) Huang as President/CEO; its 23 November issuer release confirms Harvey C. Jones remains Chair. Both current roles were substantively checked. The proposed CEO tenure restarts on 22 November rather than merging prior founder service; Kress's 11-22 November interim period and Jones's 11 November Chair start are recorded with the pending evidence.
+- Visa remains pending: the new Item 5.02 filing is a CEO performance-option award, not an appointment. The current Board URL exposed no director biographies, preventing a complete CEO/Chair effective-date and current-Chair recheck within the document budget. Recorded the attempt and retained the original review date; a filing download alone did not renew verification.
+- Publication blocker: the repository-evidence regression test evaluates today's review against the saved filing catalog's 27 November date and rejects a 30 November review as future-dated. The genuine review was not backdated, the discovery timestamp was not fabricated, and the test was not bypassed or altered. NVIDIA's proposed role correction is retained in pendingReview, while its original active inputs/review date remain unchanged and the public status stays review-required. Visa also remains pending. A separate catalog/test-date reconciliation is needed before promotion.
+- No design, scoring, UK, proxy-voting or turnover changes. The pending-only input is rebuilt and tested before publication; no further companies or sources are researched in this batch.
+- Final pending-only checks passed: all 19 US regressions, both US builders and production build. Active role facts and review dates for all companies are unchanged; NVIDIA and Visa remain review-required. Only the two selected input records, generated US outputs and this log are published. The failed promotion was not published.
+
 ## Weekly UK evidence batch, 23 November 2026
 
 - Reviewed Burberry and Babcock within the two-company budget (two targeted searches, four official documents). Burberry's current leadership page confirms William Jackson became Chair on 12 November 2026 and Joshua Schulman remains CEO, appointed 17 July 2024. Published both verification dates, retained Gerry Murphy's historical role, and closed the completed Chair succession without advancing the global cohort cutoff.
