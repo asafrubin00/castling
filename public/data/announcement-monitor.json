@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-27T17:39:37.758092+00:00",
+    "generatedAt": "2026-11-30T20:03:29.224024+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 100,
-    "activeSourceCount": 49,
+    "activeSourceCount": 48,
     "reachableSourceCount": 84,
     "unavailableSourceCount": 16,
     "unavailableSourceCountByCategory": {
@@ -12,11 +12,11 @@
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 0,
-    "pendingCandidateCount": 110,
+    "newCandidateCount": 2,
+    "pendingCandidateCount": 112,
     "pendingCandidateCountBySignal": {
-      "earnings": 87,
-      "succession": 24
+      "earnings": 88,
+      "succession": 25
     },
     "validation": {
       "status": "pass",
@@ -482,11 +482,11 @@
     },
     {
       "ticker": "AUTO",
-      "status": "active",
-      "matchedLinkCount": 1,
+      "status": "reachable-no-matches",
+      "matchedLinkCount": 0,
       "matchedLinkCountBySignal": {
         "earnings": 0,
-        "succession": 1
+        "succession": 0
       }
     },
     {
@@ -648,10 +648,10 @@
     {
       "ticker": "LGEN",
       "status": "active",
-      "matchedLinkCount": 7,
+      "matchedLinkCount": 8,
       "matchedLinkCountBySignal": {
         "earnings": 0,
-        "succession": 7
+        "succession": 8
       }
     },
     {

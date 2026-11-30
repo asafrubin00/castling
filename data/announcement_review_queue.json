@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-11-27T17:39:37.758092+00:00",
+  "updatedAt": "2026-11-30T20:03:29.224024+00:00",
   "candidates": [
+    {
+      "id": "lgen-9da13c766c5e11d8",
+      "ticker": "LGEN",
+      "companyName": "Legal & General",
+      "title": "Press release L&G partners with Living Wage Foundation and The Money Charity as research reveals retirement savings gap at Britain\u2019s smallest businesses L&G has launched a new three-year partnership with the Living Wage Foundation and The M",
+      "url": "https://group.legalandgeneral.com/newsroom/press-releases/2026/11/lg-partners-with-living-wage-foundation-and-the-money-charity-as-research-reveals-retirement-savings-gap-at-britains-smallest-businesses",
+      "signalTypes": [
+        "succession"
+      ],
+      "detectedAt": "2026-11-30T20:03:29.224024+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
+    {
+      "id": "mtln-4650b3aab60f60e2",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/xhhiv1jh/pdmr_notification_e-chrysafis_athex_-25-11-2026-_f.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-11-30T20:03:29.224024+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "lseg-d8239a44ade530d3",
       "ticker": "LSEG",

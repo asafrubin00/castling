@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-27T18:10:33.907295+00:00",
+    "generatedAt": "2026-11-30T20:03:28.717841+00:00",
     "asOfDate": "2026-08-15",
     "methodologyVersion": "1.2",
     "outcomeCount": 56,
@@ -3680,9 +3680,9 @@
       "warningSensitivityScore": 68.8,
       "marketWindowStart": "2024-08-31",
       "marketWindowEnd": "2026-07-31",
-      "companyDividendAdjustedReturnPct": -0.8,
+      "companyDividendAdjustedReturnPct": -1.3,
       "benchmarkPriceReturnPct": 31.4,
-      "relativePerformancePct": -32.2,
+      "relativePerformancePct": -32.8,
       "marketStress": true,
       "exploratoryPerformanceUplift": 8,
       "combinedSensitivityScore": 76.8
@@ -3711,9 +3711,9 @@
       "warningSensitivityScore": 50.7,
       "marketWindowStart": "2024-08-31",
       "marketWindowEnd": "2026-07-31",
-      "companyDividendAdjustedReturnPct": -0.8,
+      "companyDividendAdjustedReturnPct": -1.3,
       "benchmarkPriceReturnPct": 31.4,
-      "relativePerformancePct": -32.2,
+      "relativePerformancePct": -32.8,
       "marketStress": true,
       "exploratoryPerformanceUplift": 8,
       "combinedSensitivityScore": 58.7
