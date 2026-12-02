@@ -3,7 +3,7 @@
     "title": "FTSE 100 Shareholder Dissent Tracker",
     "sourceName": "IA Public Register + official issuer announcements",
     "sourceUrl": "https://www.theia.org/public-register",
-    "generatedAt": "2026-11-30T21:24:29.303353+00:00",
+    "generatedAt": "2026-12-02T05:46:42.329660+00:00",
     "refreshMode": "weekday-automated-refresh-with-editorial-source-onboarding",
     "focusStatement": "This app tracks significant shareholder dissent, not general AGM voting coverage.",
     "coverageStatement": "Phase 2 combines the Investment Association Public Register with parsed issuer announcement pages and selected official result PDFs where machine-readable vote outcomes can be extracted cleanly.",
