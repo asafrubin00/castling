@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-02T04:59:43.282774+00:00",
+    "generatedAt": "2026-12-03T09:27:14.750860+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 100,
-    "activeSourceCount": 47,
-    "reachableSourceCount": 84,
-    "unavailableSourceCount": 16,
+    "activeSourceCount": 48,
+    "reachableSourceCount": 85,
+    "unavailableSourceCount": 15,
     "unavailableSourceCountByCategory": {
-      "access-blocked": 14,
+      "access-blocked": 13,
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 2,
+    "newCandidateCount": 0,
     "pendingCandidateCount": 114,
     "pendingCandidateCountBySignal": {
       "earnings": 89,
@@ -134,9 +134,12 @@
     },
     {
       "ticker": "BP",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.bp.com/en/global/corporate/news-and-insights/press-releases.html: 403 Client Error: Forbidden for url: https://www.bp.com/en/global/corporate/news-and-insights/press-releases.html"
+      "status": "active",
+      "matchedLinkCount": 2,
+      "matchedLinkCountBySignal": {
+        "earnings": 2,
+        "succession": 0
+      }
     },
     {
       "ticker": "CCC",
