@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-03T09:27:14.750860+00:00",
+    "generatedAt": "2026-12-04T16:25:34.498300+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 100,
@@ -12,10 +12,10 @@
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 0,
-    "pendingCandidateCount": 114,
+    "newCandidateCount": 1,
+    "pendingCandidateCount": 115,
     "pendingCandidateCountBySignal": {
-      "earnings": 89,
+      "earnings": 90,
       "succession": 26
     },
     "validation": {
@@ -372,9 +372,9 @@
     {
       "ticker": "EXPN",
       "status": "active",
-      "matchedLinkCount": 3,
+      "matchedLinkCount": 2,
       "matchedLinkCountBySignal": {
-        "earnings": 2,
+        "earnings": 1,
         "succession": 1
       }
     },

@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-03T09:27:14.750860+00:00",
+  "updatedAt": "2026-12-04T16:25:34.498300+00:00",
   "candidates": [
+    {
+      "id": "mtln-82d8cd6a2635ddf3",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/1rdd4stj/pdmr_notification_s-fideli_athex_-1-12-2026.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-04T16:25:34.498300+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "lgen-b2c6358ca972f3d1",
       "ticker": "LGEN",
