@@ -1,13 +1,13 @@
 {
   "metadata": {
     "title": "FTSE 100 Leadership Pressure Radar",
-    "generatedAt": "2026-12-03T10:13:43.699469+00:00",
+    "generatedAt": "2026-12-04T16:58:34.593758+00:00",
     "asOfDate": "2026-08-15",
     "methodologyVersion": "0.6",
     "rosterSource": {
       "name": "Wikipedia FTSE 100 constituent table",
       "url": "https://en.wikipedia.org/wiki/FTSE_100_Index",
-      "mode": "live-public-snapshot",
+      "mode": "cached-public-snapshot",
       "note": "Used only as a reproducible public constituent snapshot; FTSE Russell remains the index authority."
     },
     "sourceVerifiedCompanyCount": 100,
