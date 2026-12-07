@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-04T16:25:34.498300+00:00",
+  "updatedAt": "2026-12-07T20:38:44.138209+00:00",
   "candidates": [
+    {
+      "id": "mtln-48947c0e37b62282",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/10hn52pz/071226_metlen_buyback-weekly-transaction-announcement.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-07T20:38:44.138209+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
+    {
+      "id": "stan-d7410fbea64e782c",
+      "ticker": "STAN",
+      "companyName": "Standard Chartered",
+      "title": "Global Focus \u2013 Economic Outlook 2027 \u2013 A cautious bounce-back",
+      "url": "https://www.sc.com/en/press-release/global-focus-economic-outlook-2027-a-cautious-bounce-back",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-07T20:38:44.138209+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "mtln-82d8cd6a2635ddf3",
       "ticker": "MTLN",
