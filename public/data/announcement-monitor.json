@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-07T21:01:24.271079+00:00",
+    "generatedAt": "2026-12-08T19:47:56.111136+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 100,
@@ -12,11 +12,11 @@
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 0,
-    "pendingCandidateCount": 117,
+    "newCandidateCount": 1,
+    "pendingCandidateCount": 116,
     "pendingCandidateCountBySignal": {
-      "earnings": 92,
-      "succession": 26
+      "earnings": 93,
+      "succession": 24
     },
     "validation": {
       "status": "pass",
