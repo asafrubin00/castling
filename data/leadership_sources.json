@@ -370,14 +370,18 @@
           "roleStartDate": "2019-09-01",
           "sourceUrl": "https://www.kingfisher.com/media/news/2026/directorate-change",
           "sourceLabel": "Kingfisher CEO transition announcement",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "currentSourceUrl": "https://www.kingfisher.com/about-us/our-leadership",
+          "verifiedAt": "2026-12-08"
         },
         "chair": {
           "name": "Claudia Arney",
           "roleStartDate": "2024-06-20",
           "sourceUrl": "https://www.kingfisher.com/media/news/2024/directorate-changes",
           "sourceLabel": "Kingfisher Chair succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "currentSourceUrl": "https://www.kingfisher.com/about-us/our-leadership",
+          "verifiedAt": "2026-12-08"
         }
       }
     },

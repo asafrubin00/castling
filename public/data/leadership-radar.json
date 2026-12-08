@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "FTSE 100 Leadership Pressure Radar",
-    "generatedAt": "2026-12-07T21:51:11.592238+00:00",
+    "generatedAt": "2026-12-08T17:38:34.363930+00:00",
     "asOfDate": "2026-08-15",
     "methodologyVersion": "0.6",
     "rosterSource": {
@@ -4734,13 +4734,15 @@
           "sourceUrl": "https://www.kingfisher.com/media/news/2026/directorate-change",
           "sourceLabel": "Kingfisher CEO transition announcement",
           "datePrecision": "month",
+          "currentSourceUrl": "https://www.kingfisher.com/about-us/our-leadership",
+          "verifiedAt": "2026-12-08",
           "rated": true,
-          "calculatedAsOf": "2026-08-15",
-          "tenureYears": 7.0,
-          "score": 60.0,
+          "calculatedAsOf": "2026-12-08",
+          "tenureYears": 7.3,
+          "score": 62.4,
           "band": "Elevated",
           "components": {
-            "tenurePressure": 56.0,
+            "tenurePressure": 58.4,
             "registeredDissentUplift": 4.0
           },
           "dissentEvidence": {
@@ -4762,7 +4764,7 @@
               }
             ]
           },
-          "reason": "7.0 years in role plus 1 qualifying management-resolution dissent signal(s)."
+          "reason": "7.3 years in role plus 1 qualifying management-resolution dissent signal(s)."
         },
         "chair": {
           "name": "Claudia Arney",
@@ -4770,13 +4772,15 @@
           "sourceUrl": "https://www.kingfisher.com/media/news/2024/directorate-changes",
           "sourceLabel": "Kingfisher Chair succession announcement",
           "datePrecision": "day",
+          "currentSourceUrl": "https://www.kingfisher.com/about-us/our-leadership",
+          "verifiedAt": "2026-12-08",
           "rated": true,
-          "calculatedAsOf": "2026-08-15",
-          "tenureYears": 2.2,
-          "score": 23.6,
-          "band": "Lower",
+          "calculatedAsOf": "2026-12-08",
+          "tenureYears": 2.5,
+          "score": 26.2,
+          "band": "Watch",
           "components": {
-            "tenurePressure": 19.6,
+            "tenurePressure": 22.2,
             "registeredDissentUplift": 4.0
           },
           "dissentEvidence": {
@@ -4798,7 +4802,7 @@
               }
             ]
           },
-          "reason": "2.2 years in role plus 1 qualifying management-resolution dissent signal(s)."
+          "reason": "2.5 years in role plus 1 qualifying management-resolution dissent signal(s)."
         }
       },
       "profitWarningEvidence": {
@@ -4841,13 +4845,16 @@
             "id": "kgf-ceo-2026-05-06-search-underway",
             "ticker": "KGF",
             "role": "ceo",
-            "status": "search-underway",
+            "status": "successor-announced",
             "announcedDate": "2026-05-06",
             "incumbentName": "Thierry Garnier",
-            "successorName": null,
+            "successorName": "Sebastian Gundel",
             "incumbentDepartureDate": null,
-            "successorStartDate": null,
-            "summary": "Thierry Garnier has resigned to take another role. He remains CEO during a 12-month notice period while the Nomination Committee conducts an internal and external successor search.",
+            "successorStartDate": "2027-02-01",
+            "verifiedAt": "2026-12-08",
+            "successorSourceUrl": "https://www.kingfisher.com/media/news/ceo-designate-biography",
+            "successorSourceLabel": "CEO-designate biography confirms Sebastian Gundel and 1 February 2027 start",
+            "summary": "Sebastian Gundel has been named CEO-designate, with appointment scheduled for 1 February 2027. Thierry Garnier remains the current CEO. The original process began with Garnier's resignation announcement on 6 May; the issuer's CEO-designate biography supplies the named-successor update and future start date.",
             "sourceUrl": "https://www.kingfisher.com/media/news/2026/directorate-change",
             "sourceLabel": "Kingfisher directorate change"
           }

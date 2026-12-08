@@ -1,5 +1,13 @@
 # Project log
 
+## Weekly UK evidence batch, 8 December 2026
+
+- Reviewed Kingfisher and JD Sports only, using two targeted searches and six official documents. Rechecked Thierry Garnier's current Kingfisher CEO role (September 2019, month precision) and Claudia Arney's Chair role (20 June 2024); the existing leadership page's November 2018 date is Board membership, not her Chair start.
+- Promoted Kingfisher's official CEO-designate biography: Sebastian Gundel is scheduled to start on 1 February 2027, not already in office. Updated the existing resignation process with the named successor and a separate successorSourceUrl; preserved its original process date/source to avoid introducing later evidence into the frozen audit.
+- JD's official appointment announcement and current Board confirm Peter Agnefjall became Chair on 1 September 2026. Promotion is pending: archiving the case fails the incumbent-at-announcement check because its existing April process date predates Shapland's recorded July interim start. Changing that historical date would change frozen audit eligibility. Proposed Chair evidence and outgoing interim dates are retained in pendingReview; no failed change is published. The 26 November candidate concerns SID/workforce responsibilities and was dismissed rather than treated as a CEO/Chair appointment.
+- JD's CEO identity was reconfirmed, but the historical September 2022 start date was not independently reread within the document cap; its verification date remains unchanged. No cohort-wide cutoff advancement, design changes, scoring changes, bulk market downloads or all-company monitor run.
+- Final safe checks passed: all 14 UK regressions, leadership/calibration/profile rebuild and validation, and production build. Frozen calibration method, summary, outcomes and comparisons are byte-equivalent as data objects; the complete cached market dataset and original price-download date are unchanged. Only Kingfisher's verified current roles and sourced named-successor update are promoted; JD's attempted correction remains pending.
+
 ## Weekly US evidence batch, 30 November 2026
 
 - Reviewed NVIDIA and Visa only (two targeted searches and six official documents). NVIDIA's 22 November SEC filing reinstates Jensen (Jen-Hsun) Huang as President/CEO; its 23 November issuer release confirms Harvey C. Jones remains Chair. Both current roles were substantively checked. The proposed CEO tenure restarts on 22 November rather than merging prior founder service; Kress's 11-22 November interim period and Jones's 11 November Chair start are recorded with the pending evidence.

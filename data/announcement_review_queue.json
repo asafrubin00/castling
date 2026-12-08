@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:01:24.271079+00:00",
+  "updatedAt": "2026-12-08T17:36:32+00:00",
   "candidates": [
     {
       "id": "mtln-48947c0e37b62282",
@@ -115,8 +115,9 @@
         "succession"
       ],
       "detectedAt": "2026-11-26T17:54:05.398857+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewedAt": "2026-12-08",
+      "reviewNote": "26 November RNS changes SID/workforce NED responsibilities, not CEO/Chair appointments. It names Peter Agnefjall as Chair and Regis Schultz as CEO. The separate Chair appointment and current Board confirm the 1 September handover, but promotion is held in JD's pendingReview: the existing April process date predates its July interim incumbent and fails archive validation. Historical audit eligibility must be reconciled separately."
     },
     {
       "id": "mtln-63b669ade9acbc2e",
@@ -1040,8 +1041,9 @@
         "succession"
       ],
       "detectedAt": "2026-10-19T14:28:37.001102+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "promoted",
+      "reviewedAt": "2026-12-08",
+      "reviewNote": "Official CEO-designate biography confirms Sebastian Gundel, announced October 2026, with a scheduled 1 February 2027 appointment. Published as the named successor in the existing May resignation process, not as an already serving CEO. Original process source and announcement date remain unchanged for the frozen audit; successorSourceUrl records this later evidence."
     },
     {
       "id": "anto-cb2927a953baacba",
