@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:07:48.750085+00:00",
-  "filedSince": "2025-10-30",
+  "generatedAt": "2026-12-08T02:29:34.366639+00:00",
+  "filedSince": "2025-11-03",
   "universe": "100-issuer research cohort derived from fund holdings and SEC issuer IDs",
   "universeName": "S&P 100",
   "rosterSourceUrl": "https://www.ishares.com/us/products/239723/ishares-sp-100-etf/latest-holdings.csv",
@@ -283,15 +283,6 @@
           "items": [],
           "accession": "0001193125-25-267270",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312525267270/d87183ddefa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2025-10-31",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001193125-25-260521",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312525260521/d939503ddefa14a.htm"
         }
       ]
     },
@@ -784,24 +775,6 @@
           "items": [],
           "accession": "0001104659-25-105632",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925105632/tm252289d47_defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2025-10-31",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001104659-25-104992",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925104992/tm252289d46_defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2025-10-30",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001104659-25-104464",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925104464/tm252289d45_defa14a.htm"
         }
       ]
     },
@@ -921,97 +894,21 @@
       ]
     },
     {
-      "ticker": "MU",
-      "cik": "0000723125",
-      "companyName": "MICRON TECHNOLOGY INC",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-11-24",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000723125-26-000036",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000036/a2026defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-11-24",
-          "reportDate": "2027-01-14",
-          "items": [],
-          "accession": "0000723125-26-000034",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-11-05",
-          "reportDate": "2026-11-02",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001104659-26-123389",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-08-26",
-          "reportDate": "2026-08-24",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001104659-26-101067",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000110465926101067/tm2624017d1_8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-06-09",
-          "reportDate": "2026-06-09",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001104659-26-071845",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000110465926071845/tm2617112d1_8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-01-21",
-          "reportDate": "2026-01-15",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001104659-26-005366",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000110465926005366/tm263707d1_8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2025-11-25",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000723125-25-000039",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000039/a2025defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2025-11-25",
-          "reportDate": "2026-01-15",
-          "items": [],
-          "accession": "0000723125-25-000038",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000038/mu-20251125.htm"
-        }
-      ]
-    },
-    {
       "ticker": "JPM",
       "cik": "0000019617",
       "companyName": "JPMORGAN CHASE & CO",
       "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-12-07",
+          "reportDate": "2026-12-07",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000019617-26-000424",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm"
+        },
         {
           "status": "pending-review",
           "form": "DEFA14A",
@@ -1129,6 +1026,93 @@
           ],
           "accession": "0000019617-25-001100",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/19617/000001961725001100/jpm-20251207.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "cik": "0000723125",
+      "companyName": "MICRON TECHNOLOGY INC",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-11-24",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000723125-26-000036",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000036/a2026defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-11-24",
+          "reportDate": "2027-01-14",
+          "items": [],
+          "accession": "0000723125-26-000034",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-11-05",
+          "reportDate": "2026-11-02",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-26-123389",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-08-26",
+          "reportDate": "2026-08-24",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-26-101067",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000110465926101067/tm2624017d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-06-09",
+          "reportDate": "2026-06-09",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-26-071845",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000110465926071845/tm2617112d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-01-21",
+          "reportDate": "2026-01-15",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001104659-26-005366",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000110465926005366/tm263707d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2025-11-25",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000723125-25-000039",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000039/a2025defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2025-11-25",
+          "reportDate": "2026-01-15",
+          "items": [],
+          "accession": "0000723125-25-000038",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000038/mu-20251125.htm"
         }
       ]
     },
@@ -2128,6 +2112,75 @@
       ]
     },
     {
+      "ticker": "MRK",
+      "cik": "0000310158",
+      "companyName": "Merck & Co., Inc.",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-12-04",
+          "reportDate": "2026-12-01",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000310158-26-000257",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-11-18",
+          "reportDate": "2026-11-16",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000310158-26-000255",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000255/mrk-20261116.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-10-13",
+          "reportDate": "2026-10-09",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000310158-26-000237",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000237/mrk-20261009.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-28",
+          "reportDate": "2026-05-26",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001104659-26-067509",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000110465926067509/tm2615833d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-08",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001193125-26-147718",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000119312526147718/d74784ddefa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-04-08",
+          "reportDate": "2026-05-26",
+          "items": [],
+          "accession": "0001193125-26-147704",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm"
+        }
+      ]
+    },
+    {
       "ticker": "HD",
       "cik": "0000354950",
       "companyName": "HOME DEPOT, INC.",
@@ -2276,64 +2329,6 @@
       ]
     },
     {
-      "ticker": "MRK",
-      "cik": "0000310158",
-      "companyName": "Merck & Co., Inc.",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-11-18",
-          "reportDate": "2026-11-16",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000310158-26-000255",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000255/mrk-20261116.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-10-13",
-          "reportDate": "2026-10-09",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000310158-26-000237",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000237/mrk-20261009.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-28",
-          "reportDate": "2026-05-26",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001104659-26-067509",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000110465926067509/tm2615833d1_8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-08",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001193125-26-147718",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000119312526147718/d74784ddefa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-04-08",
-          "reportDate": "2026-05-26",
-          "items": [],
-          "accession": "0001193125-26-147704",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm"
-        }
-      ]
-    },
-    {
       "ticker": "UNH",
       "cik": "0000731766",
       "companyName": "UNITEDHEALTH GROUP INC",
@@ -2419,75 +2414,6 @@
           ],
           "accession": "0000731766-25-000314",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000314/unh-20251118.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "INTC",
-      "cik": "0000050863",
-      "companyName": "INTEL CORP",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-15",
-          "reportDate": "2026-05-13",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0000050863-26-000118",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000118/intc-20260513.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-04-24",
-          "reportDate": "2026-04-24",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000050863-26-000083",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000083/intc-20260424.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-04-03",
-          "reportDate": "2026-03-30",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000050863-26-000069",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000069/intc-20260330.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-03-23",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000050863-26-000062",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000062/a2026noticeaccess.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-23",
-          "reportDate": "2026-05-13",
-          "items": [],
-          "accession": "0000050863-26-000061",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-12",
-          "reportDate": "2025-11-10",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000050863-25-000194",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000194/intc-20251110.htm"
         }
       ]
     },
@@ -2646,6 +2572,75 @@
       ]
     },
     {
+      "ticker": "INTC",
+      "cik": "0000050863",
+      "companyName": "INTEL CORP",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-15",
+          "reportDate": "2026-05-13",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0000050863-26-000118",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000118/intc-20260513.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-04-24",
+          "reportDate": "2026-04-24",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000050863-26-000083",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000083/intc-20260424.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-04-03",
+          "reportDate": "2026-03-30",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000050863-26-000069",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000069/intc-20260330.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-03-23",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000050863-26-000062",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000062/a2026noticeaccess.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-23",
+          "reportDate": "2026-05-13",
+          "items": [],
+          "accession": "0000050863-26-000061",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-11-12",
+          "reportDate": "2025-11-10",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000050863-25-000194",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000194/intc-20251110.htm"
+        }
+      ]
+    },
+    {
       "ticker": "RTX",
       "cik": "0000101829",
       "companyName": "RTX Corp",
@@ -2769,260 +2764,6 @@
           ],
           "accession": "0001104659-26-001346",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/18230/000110465926001346/tm261912d1_8k.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "AMAT",
-      "cik": "0000006951",
-      "companyName": "APPLIED MATERIALS INC /DE",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-08-27",
-          "reportDate": "2026-08-27",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001628280-26-059257",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026059257/amat-20260827.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-03-13",
-          "reportDate": "2026-03-12",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001193125-26-106339",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000119312526106339/d114932d8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-01-28",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001193125-26-027315",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000119312526027315/d93823ddefa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-01-28",
-          "reportDate": "2026-03-12",
-          "items": [],
-          "accession": "0001193125-26-027307",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000119312526027307/d71992ddef14a.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "TXN",
-      "cik": "0000097476",
-      "companyName": "TEXAS INSTRUMENTS INC",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-06-02",
-          "reportDate": "2026-05-27",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000950103-26-008325",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000095010326008325/dp247795_8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-04-17",
-          "reportDate": "2026-04-16",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0000097476-26-000094",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000094/txn-20260416.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-03-25",
-          "reportDate": "2026-03-25",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001193125-26-124057",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000119312526124057/d136885d8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-03-04",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000097476-26-000079",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000079/a2026proxynacard.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-04",
-          "reportDate": "2026-04-16",
-          "items": [],
-          "accession": "0000097476-26-000078",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000078/txn-20260303.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "cik": "0000707549",
-      "companyName": "LAM RESEARCH CORP",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-11-05",
-          "reportDate": "2026-11-03",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0000707549-26-000057",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-09-24",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001140361-26-037565",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000114036126037565/ef20082050_defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-09-24",
-          "reportDate": "2026-11-03",
-          "items": [],
-          "accession": "0000707549-26-000047",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000047/lrcx-20260924.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-08-27",
-          "reportDate": "2026-08-24",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000707549-26-000043",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000043/lrcx-20260824.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K/A",
-          "filedDate": "2026-02-04",
-          "reportDate": "2026-01-30",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000707549-26-000014",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000014/lrcx-20260130.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-02-03",
-          "reportDate": "2026-01-30",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000707549-26-000012",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000012/lrcx-20260130.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-06",
-          "reportDate": "2025-11-04",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0000707549-25-000094",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754925000094/lrcx-20251104.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "IBM",
-      "cik": "0000051143",
-      "companyName": "INTERNATIONAL BUSINESS MACHINES CORP",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-10-01",
-          "reportDate": "2026-10-01",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000051143-26-000086",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000086/ibm-20261001.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-01",
-          "reportDate": "2026-04-28",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0000051143-26-000043",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000043/ibm-20260428.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-08",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000051143-26-000031",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000031/defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-03-10",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000051143-26-000026",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000026/a2026ibmna.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-10",
-          "reportDate": "2026-03-09",
-          "items": [],
-          "accession": "0000051143-26-000025",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-01-30",
-          "reportDate": "2026-01-27",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000051143-26-000006",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000006/ibm-20260127.htm"
         }
       ]
     },
@@ -3181,6 +2922,353 @@
       ]
     },
     {
+      "ticker": "TXN",
+      "cik": "0000097476",
+      "companyName": "TEXAS INSTRUMENTS INC",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-06-02",
+          "reportDate": "2026-05-27",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000950103-26-008325",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000095010326008325/dp247795_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-04-17",
+          "reportDate": "2026-04-16",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0000097476-26-000094",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000094/txn-20260416.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-03-25",
+          "reportDate": "2026-03-25",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001193125-26-124057",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000119312526124057/d136885d8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-03-04",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000097476-26-000079",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000079/a2026proxynacard.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-04",
+          "reportDate": "2026-04-16",
+          "items": [],
+          "accession": "0000097476-26-000078",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000078/txn-20260303.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "AMAT",
+      "cik": "0000006951",
+      "companyName": "APPLIED MATERIALS INC /DE",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-08-27",
+          "reportDate": "2026-08-27",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001628280-26-059257",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026059257/amat-20260827.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-03-13",
+          "reportDate": "2026-03-12",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001193125-26-106339",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000119312526106339/d114932d8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-01-28",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001193125-26-027315",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000119312526027315/d93823ddefa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-01-28",
+          "reportDate": "2026-03-12",
+          "items": [],
+          "accession": "0001193125-26-027307",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000119312526027307/d71992ddef14a.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "IBM",
+      "cik": "0000051143",
+      "companyName": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-10-01",
+          "reportDate": "2026-10-01",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000051143-26-000086",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000086/ibm-20261001.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-01",
+          "reportDate": "2026-04-28",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "accession": "0000051143-26-000043",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000043/ibm-20260428.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-08",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000051143-26-000031",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000031/defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-03-10",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000051143-26-000026",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000026/a2026ibmna.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-10",
+          "reportDate": "2026-03-09",
+          "items": [],
+          "accession": "0000051143-26-000025",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-01-30",
+          "reportDate": "2026-01-27",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000051143-26-000006",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000006/ibm-20260127.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "LRCX",
+      "cik": "0000707549",
+      "companyName": "LAM RESEARCH CORP",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-11-05",
+          "reportDate": "2026-11-03",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0000707549-26-000057",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx-20261103.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-09-24",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001140361-26-037565",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000114036126037565/ef20082050_defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-09-24",
+          "reportDate": "2026-11-03",
+          "items": [],
+          "accession": "0000707549-26-000047",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000047/lrcx-20260924.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-08-27",
+          "reportDate": "2026-08-24",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000707549-26-000043",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000043/lrcx-20260824.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K/A",
+          "filedDate": "2026-02-04",
+          "reportDate": "2026-01-30",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000707549-26-000014",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000014/lrcx-20260130.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-02-03",
+          "reportDate": "2026-01-30",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000707549-26-000012",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000012/lrcx-20260130.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-11-06",
+          "reportDate": "2025-11-04",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "accession": "0000707549-25-000094",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754925000094/lrcx-20251104.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "LIN",
+      "cik": "0001707925",
+      "companyName": "LINDE PLC",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-07-30",
+          "reportDate": "2026-07-28",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001193125-26-325127",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526325127/lin-20260728.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-29",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001193125-26-192284",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192284/linde_defa14a_2026.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-04-29",
+          "reportDate": "2026-07-28",
+          "items": [],
+          "accession": "0001193125-26-192209",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "WFC",
+      "cik": "0000072971",
+      "companyName": "WELLS FARGO & COMPANY/MN",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-09-23",
+          "reportDate": "2026-09-23",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000072971-26-000308",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000308/wfc-20260923.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-04-30",
+          "reportDate": "2026-04-28",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "accession": "0000072971-26-000227",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000227/wfc-20260428.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-17",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000072971-26-000215",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000215/wfc_investorpresentation.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-03-18",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000072971-26-000201",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000201/a2026wellsfargona.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-18",
+          "reportDate": "2025-12-31",
+          "items": [],
+          "accession": "0000072971-26-000200",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm"
+        }
+      ]
+    },
+    {
       "ticker": "NFLX",
       "cik": "0001065280",
       "companyName": "NETFLIX INC",
@@ -3326,99 +3414,6 @@
       ]
     },
     {
-      "ticker": "WFC",
-      "cik": "0000072971",
-      "companyName": "WELLS FARGO & COMPANY/MN",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-09-23",
-          "reportDate": "2026-09-23",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000072971-26-000308",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000308/wfc-20260923.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-04-30",
-          "reportDate": "2026-04-28",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0000072971-26-000227",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000227/wfc-20260428.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-17",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000072971-26-000215",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000215/wfc_investorpresentation.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-03-18",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000072971-26-000201",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000201/a2026wellsfargona.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-18",
-          "reportDate": "2025-12-31",
-          "items": [],
-          "accession": "0000072971-26-000200",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "LIN",
-      "cik": "0001707925",
-      "companyName": "LINDE PLC",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-07-30",
-          "reportDate": "2026-07-28",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001193125-26-325127",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526325127/lin-20260728.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-29",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001193125-26-192284",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192284/linde_defa14a_2026.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-04-29",
-          "reportDate": "2026-07-28",
-          "items": [],
-          "accession": "0001193125-26-192209",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm"
-        }
-      ]
-    },
-    {
       "ticker": "DIS",
       "cik": "0001744489",
       "companyName": "Walt Disney Co",
@@ -3542,6 +3537,53 @@
       ]
     },
     {
+      "ticker": "GILD",
+      "cik": "0000882095",
+      "companyName": "GILEAD SCIENCES, INC.",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-04",
+          "reportDate": "2026-04-30",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0000882095-26-000008",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000008/gild-20260430.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-03-20",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001308179-26-000107",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000107/gild014721-defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-20",
+          "reportDate": "2026-04-30",
+          "items": [],
+          "accession": "0001308179-26-000106",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-11-19",
+          "reportDate": "2025-11-15",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-25-113968",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000110465925113968/tm2531634d1_8k.htm"
+        }
+      ]
+    },
+    {
       "ticker": "GEV",
       "cik": "0001996810",
       "companyName": "GE Vernova Inc.",
@@ -3596,134 +3638,6 @@
           ],
           "accession": "0001996810-26-000004",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000004/gev-20260121.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "GILD",
-      "cik": "0000882095",
-      "companyName": "GILEAD SCIENCES, INC.",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-04",
-          "reportDate": "2026-04-30",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0000882095-26-000008",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000008/gild-20260430.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-03-20",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001308179-26-000107",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000107/gild014721-defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-20",
-          "reportDate": "2026-04-30",
-          "items": [],
-          "accession": "0001308179-26-000106",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-19",
-          "reportDate": "2025-11-15",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001104659-25-113968",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/882095/000110465925113968/tm2531634d1_8k.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "ORCL",
-      "cik": "0001341439",
-      "companyName": "ORACLE CORP",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-11-20",
-          "reportDate": "2026-11-18",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001193125-26-470351",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-09-25",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001193125-26-402831",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402831/orcl-defa14a-2026_notice.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-09-25",
-          "reportDate": "2026-11-18",
-          "items": [],
-          "accession": "0001193125-26-402816",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-12",
-          "reportDate": "2026-05-06",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001193125-26-219708",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526219708/d76569d8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-04-06",
-          "reportDate": "2026-04-01",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001193125-26-142939",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526142939/d132760d8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-01-09",
-          "reportDate": "2026-01-05",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001193125-26-009002",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526009002/d34442d8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-21",
-          "reportDate": "2025-11-18",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0001193125-25-291441",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525291441/d43173d8k.htm"
         }
       ]
     },
@@ -3878,63 +3792,6 @@
       ]
     },
     {
-      "ticker": "C",
-      "cik": "0000831001",
-      "companyName": "CITIGROUP INC",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-10-22",
-          "reportDate": "2026-10-21",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001104659-26-118193",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000110465926118193/c-20261021x8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-21",
-          "reportDate": "2026-05-20",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0001104659-26-065155",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520x8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-30",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001206774-26-000256",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000256/citi4627621-defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-02",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001206774-26-000186",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000186/citi4583461-defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-04-02",
-          "reportDate": "2026-05-20",
-          "items": [],
-          "accession": "0001206774-26-000185",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm"
-        }
-      ]
-    },
-    {
       "ticker": "VZ",
       "cik": "0000732712",
       "companyName": "VERIZON COMMUNICATIONS INC",
@@ -4034,6 +3891,144 @@
           ],
           "accession": "0001193125-25-308715",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/732712/000119312525308715/d71626d8ka.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "C",
+      "cik": "0000831001",
+      "companyName": "CITIGROUP INC",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-10-22",
+          "reportDate": "2026-10-21",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-26-118193",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000110465926118193/c-20261021x8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-21",
+          "reportDate": "2026-05-20",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "accession": "0001104659-26-065155",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520x8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-30",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001206774-26-000256",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000256/citi4627621-defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-02",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001206774-26-000186",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000186/citi4583461-defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-04-02",
+          "reportDate": "2026-05-20",
+          "items": [],
+          "accession": "0001206774-26-000185",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "ORCL",
+      "cik": "0001341439",
+      "companyName": "ORACLE CORP",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-11-20",
+          "reportDate": "2026-11-18",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001193125-26-470351",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-09-25",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001193125-26-402831",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402831/orcl-defa14a-2026_notice.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-09-25",
+          "reportDate": "2026-11-18",
+          "items": [],
+          "accession": "0001193125-26-402816",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-12",
+          "reportDate": "2026-05-06",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001193125-26-219708",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526219708/d76569d8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-04-06",
+          "reportDate": "2026-04-01",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001193125-26-142939",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526142939/d132760d8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-01-09",
+          "reportDate": "2026-01-05",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001193125-26-009002",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526009002/d34442d8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-11-21",
+          "reportDate": "2025-11-18",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "accession": "0001193125-25-291441",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525291441/d43173d8k.htm"
         }
       ]
     },
@@ -4174,6 +4169,125 @@
       ]
     },
     {
+      "ticker": "ABT",
+      "cik": "0000001800",
+      "companyName": "ABBOTT LABORATORIES",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-11-16",
+          "reportDate": "2026-11-11",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-26-127273",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000110465926127273/tm2629582d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-04-27",
+          "reportDate": "2026-04-24",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "accession": "0001104659-26-049434",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000110465926049434/tm2612318d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-03-13",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001308179-26-000065",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000130817926000065/a2026abbottlaboratoriesna.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-13",
+          "reportDate": "2026-04-24",
+          "items": [],
+          "accession": "0001308179-26-000064",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000130817926000064/abt-20260311.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-12-12",
+          "reportDate": "2025-12-12",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-25-120657",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000110465925120657/tm2533113d1_8k.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "UNP",
+      "cik": "0000100885",
+      "companyName": "UNION PACIFIC CORP",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-10-16",
+          "reportDate": "2026-10-16",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000100885-26-000305",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000305/unp-20261016.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-18",
+          "reportDate": "2026-05-14",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0000100885-26-000174",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000174/unp-20260514.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-25",
+          "reportDate": "2026-05-14",
+          "items": [],
+          "accession": "0000100885-26-000098",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-12-12",
+          "reportDate": "2025-12-12",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000100885-25-000345",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000345/unp-20251212.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-11-17",
+          "reportDate": "2025-11-14",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0000100885-25-000332",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000332/unp-20251114.htm"
+        }
+      ]
+    },
+    {
       "ticker": "QCOM",
       "cik": "0000804328",
       "companyName": "QUALCOMM INC/DE",
@@ -4239,125 +4353,6 @@
           ],
           "accession": "0000804328-25-000098",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000098/qcom-20251210.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "UNP",
-      "cik": "0000100885",
-      "companyName": "UNION PACIFIC CORP",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-10-16",
-          "reportDate": "2026-10-16",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000100885-26-000305",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000305/unp-20261016.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-18",
-          "reportDate": "2026-05-14",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0000100885-26-000174",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000174/unp-20260514.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-25",
-          "reportDate": "2026-05-14",
-          "items": [],
-          "accession": "0000100885-26-000098",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-12-12",
-          "reportDate": "2025-12-12",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000100885-25-000345",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000345/unp-20251212.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-17",
-          "reportDate": "2025-11-14",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0000100885-25-000332",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000332/unp-20251114.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "ABT",
-      "cik": "0000001800",
-      "companyName": "ABBOTT LABORATORIES",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-11-16",
-          "reportDate": "2026-11-11",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001104659-26-127273",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000110465926127273/tm2629582d1_8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-04-27",
-          "reportDate": "2026-04-24",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0001104659-26-049434",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000110465926049434/tm2612318d1_8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-03-13",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001308179-26-000065",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000130817926000065/a2026abbottlaboratoriesna.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-13",
-          "reportDate": "2026-04-24",
-          "items": [],
-          "accession": "0001308179-26-000064",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000130817926000064/abt-20260311.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-12-12",
-          "reportDate": "2025-12-12",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001104659-25-120657",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1800/000110465925120657/tm2533113d1_8k.htm"
         }
       ]
     },
@@ -4464,6 +4459,64 @@
       ]
     },
     {
+      "ticker": "COP",
+      "cik": "0001163165",
+      "companyName": "CONOCOPHILLIPS",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-08-11",
+          "reportDate": "2026-08-06",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-26-094062",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926094062/tm2622739d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-06-23",
+          "reportDate": "2026-06-23",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001104659-26-076836",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926076836/tm2618585d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-14",
+          "reportDate": "2026-05-12",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001104659-26-061130",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926061130/tm2614551d1_8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-03-30",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001104659-26-036377",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036377/tm2523177d5_defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-30",
+          "reportDate": "2026-05-12",
+          "items": [],
+          "accession": "0001104659-26-036366",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm"
+        }
+      ]
+    },
+    {
       "ticker": "BLK",
       "cik": "0002012383",
       "companyName": "BlackRock, Inc.",
@@ -4540,60 +4593,60 @@
       ]
     },
     {
-      "ticker": "COP",
-      "cik": "0001163165",
-      "companyName": "CONOCOPHILLIPS",
+      "ticker": "PFE",
+      "cik": "0000078003",
+      "companyName": "PFIZER INC",
       "filings": [
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-08-11",
-          "reportDate": "2026-08-06",
+          "filedDate": "2026-11-03",
+          "reportDate": "2026-10-30",
           "items": [
             "5.02"
           ],
-          "accession": "0001104659-26-094062",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926094062/tm2622739d1_8k.htm"
+          "accession": "0000078003-26-000132",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000132/pfe-20261030.htm"
         },
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-06-23",
-          "reportDate": "2026-06-23",
+          "filedDate": "2026-06-18",
+          "reportDate": "2026-06-18",
           "items": [
             "5.02"
           ],
-          "accession": "0001104659-26-076836",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926076836/tm2618585d1_8k.htm"
+          "accession": "0000078003-26-000085",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000085/pfe-20260618.htm"
         },
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-05-14",
-          "reportDate": "2026-05-12",
+          "filedDate": "2026-04-27",
+          "reportDate": "2026-04-23",
           "items": [
             "5.07"
           ],
-          "accession": "0001104659-26-061130",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926061130/tm2614551d1_8k.htm"
+          "accession": "0000078003-26-000044",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000044/pfe-20260423.htm"
         },
         {
           "status": "pending-review",
           "form": "DEFA14A",
-          "filedDate": "2026-03-30",
+          "filedDate": "2026-03-12",
           "reportDate": null,
           "items": [],
-          "accession": "0001104659-26-036377",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036377/tm2523177d5_defa14a.htm"
+          "accession": "0000078003-26-000035",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000035/a2026noticeandaccess.htm"
         },
         {
           "status": "pending-review",
           "form": "DEF 14A",
-          "filedDate": "2026-03-30",
-          "reportDate": "2026-05-12",
+          "filedDate": "2026-03-12",
+          "reportDate": "2026-04-23",
           "items": [],
-          "accession": "0001104659-26-036366",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm"
+          "accession": "0000078003-26-000033",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm"
         }
       ]
     },
@@ -4656,60 +4709,50 @@
       ]
     },
     {
-      "ticker": "PFE",
-      "cik": "0000078003",
-      "companyName": "PFIZER INC",
+      "ticker": "ACN",
+      "cik": "0001467373",
+      "companyName": "Accenture plc",
       "filings": [
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-11-03",
-          "reportDate": "2026-10-30",
+          "filedDate": "2026-12-07",
+          "reportDate": "2026-12-06",
           "items": [
             "5.02"
           ],
-          "accession": "0000078003-26-000132",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000132/pfe-20261030.htm"
+          "accession": "0001467373-26-000051",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm"
         },
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-06-18",
-          "reportDate": "2026-06-18",
+          "filedDate": "2026-01-28",
+          "reportDate": "2026-01-28",
           "items": [
-            "5.02"
-          ],
-          "accession": "0000078003-26-000085",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000085/pfe-20260618.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-04-27",
-          "reportDate": "2026-04-23",
-          "items": [
+            "5.02",
             "5.07"
           ],
-          "accession": "0000078003-26-000044",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000044/pfe-20260423.htm"
+          "accession": "0001467373-26-000005",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000005/acn-20260128.htm"
         },
         {
           "status": "pending-review",
           "form": "DEFA14A",
-          "filedDate": "2026-03-12",
+          "filedDate": "2025-12-12",
           "reportDate": null,
           "items": [],
-          "accession": "0000078003-26-000035",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000035/a2026noticeandaccess.htm"
+          "accession": "0001308179-25-000652",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000652/a2025accenturenoticeandacc.htm"
         },
         {
           "status": "pending-review",
           "form": "DEF 14A",
-          "filedDate": "2026-03-12",
-          "reportDate": "2026-04-23",
+          "filedDate": "2025-12-12",
+          "reportDate": "2026-01-28",
           "items": [],
-          "accession": "0000078003-26-000033",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm"
+          "accession": "0001308179-25-000651",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm"
         }
       ]
     },
@@ -4784,39 +4827,72 @@
       ]
     },
     {
-      "ticker": "ACN",
-      "cik": "0001467373",
-      "companyName": "Accenture plc",
+      "ticker": "ISRG",
+      "cik": "0001035267",
+      "companyName": "INTUITIVE SURGICAL INC",
       "filings": [
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-01-28",
-          "reportDate": "2026-01-28",
+          "filedDate": "2026-11-02",
+          "reportDate": "2026-10-29",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001035267-26-000074",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000074/isrg-20261029.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-28",
+          "reportDate": "2026-05-28",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001035267-26-000042",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000042/isrg-20260528.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-04",
+          "reportDate": "2026-04-30",
           "items": [
             "5.02",
             "5.07"
           ],
-          "accession": "0001467373-26-000005",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000005/acn-20260128.htm"
+          "accession": "0001035267-26-000035",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000035/isrg-20260430.htm"
         },
         {
           "status": "pending-review",
           "form": "DEFA14A",
-          "filedDate": "2025-12-12",
+          "filedDate": "2026-03-13",
           "reportDate": null,
           "items": [],
-          "accession": "0001308179-25-000652",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000652/a2025accenturenoticeandacc.htm"
+          "accession": "0001035267-26-000026",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000026/isrg-20251231xdefa14axprox.htm"
         },
         {
           "status": "pending-review",
           "form": "DEF 14A",
-          "filedDate": "2025-12-12",
-          "reportDate": "2026-01-28",
+          "filedDate": "2026-03-13",
+          "reportDate": "2025-12-31",
           "items": [],
-          "accession": "0001308179-25-000651",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm"
+          "accession": "0001035267-26-000023",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000023/isrg-20260313.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-12-18",
+          "reportDate": "2025-12-16",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001035267-25-000211",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526725000211/isrg-20251216.htm"
         }
       ]
     },
@@ -4915,76 +4991,6 @@
           ],
           "accession": "0001108524-26-000062",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000062/crm-20260306.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "ISRG",
-      "cik": "0001035267",
-      "companyName": "INTUITIVE SURGICAL INC",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-11-02",
-          "reportDate": "2026-10-29",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001035267-26-000074",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000074/isrg-20261029.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-28",
-          "reportDate": "2026-05-28",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001035267-26-000042",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000042/isrg-20260528.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-04",
-          "reportDate": "2026-04-30",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0001035267-26-000035",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000035/isrg-20260430.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-03-13",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001035267-26-000026",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000026/isrg-20251231xdefa14axprox.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-13",
-          "reportDate": "2025-12-31",
-          "items": [],
-          "accession": "0001035267-26-000023",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000023/isrg-20260313.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-12-18",
-          "reportDate": "2025-12-16",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001035267-25-000211",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1035267/000103526725000211/isrg-20251216.htm"
         }
       ]
     },
@@ -5126,6 +5132,75 @@
       ]
     },
     {
+      "ticker": "LOW",
+      "cik": "0000060667",
+      "companyName": "LOWES COMPANIES INC",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-12-07",
+          "reportDate": "2026-12-02",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000060667-26-000134",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/low-20261202.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-11-17",
+          "reportDate": "2026-11-13",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000060667-26-000122",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000122/low-20261113.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-09-02",
+          "reportDate": "2026-08-28",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000060667-26-000119",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000119/low-20260828.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-06-02",
+          "reportDate": "2026-05-29",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0000060667-26-000091",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000091/low-20260529.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-04-16",
+          "reportDate": "2026-05-29",
+          "items": [],
+          "accession": "0000060667-26-000056",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-16",
+          "reportDate": null,
+          "items": [],
+          "accession": "0000060667-26-000057",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000057/a2026lowesproxystatementna.htm"
+        }
+      ]
+    },
+    {
       "ticker": "BA",
       "cik": "0000012927",
       "companyName": "BOEING CO",
@@ -5202,146 +5277,21 @@
       ]
     },
     {
-      "ticker": "LOW",
-      "cik": "0000060667",
-      "companyName": "LOWES COMPANIES INC",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-11-17",
-          "reportDate": "2026-11-13",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000060667-26-000122",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000122/low-20261113.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-09-02",
-          "reportDate": "2026-08-28",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000060667-26-000119",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000119/low-20260828.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-06-02",
-          "reportDate": "2026-05-29",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0000060667-26-000091",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000091/low-20260529.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-04-16",
-          "reportDate": "2026-05-29",
-          "items": [],
-          "accession": "0000060667-26-000056",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-16",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000060667-26-000057",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000057/a2026lowesproxystatementna.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "UBER",
-      "cik": "0001543151",
-      "companyName": "Uber Technologies, Inc",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-11-04",
-          "reportDate": "2026-11-04",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001543151-26-000039",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000039/uber-20261104.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-11",
-          "reportDate": "2026-05-05",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001552781-26-000320",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000320/e26247_uber-8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-08",
-          "reportDate": "2026-05-04",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001552781-26-000314",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000314/e26243_uber-8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-20",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001552781-26-000255",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000255/e26213_uber-defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-03-23",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001552781-26-000147",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000147/e26101_uber-defa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-03-23",
-          "reportDate": "2026-05-04",
-          "items": [],
-          "accession": "0001308179-26-000125",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-02-04",
-          "reportDate": "2026-01-30",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001543151-26-000011",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000011/uber-20260130.htm"
-        }
-      ]
-    },
-    {
       "ticker": "BMY",
       "cik": "0000014272",
       "companyName": "BRISTOL MYERS SQUIBB CO",
       "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-12-04",
+          "reportDate": "2026-12-04",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001140361-26-047053",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/ef20087088_8k.htm"
+        },
         {
           "status": "pending-review",
           "form": "8-K",
@@ -5460,6 +5410,84 @@
           ],
           "accession": "0000764180-25-000133",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/764180/000076418025000133/mo-20251208.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "UBER",
+      "cik": "0001543151",
+      "companyName": "Uber Technologies, Inc",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-11-04",
+          "reportDate": "2026-11-04",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001543151-26-000039",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000039/uber-20261104.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-11",
+          "reportDate": "2026-05-05",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001552781-26-000320",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000320/e26247_uber-8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-08",
+          "reportDate": "2026-05-04",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001552781-26-000314",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000314/e26243_uber-8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-20",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001552781-26-000255",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000255/e26213_uber-defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-03-23",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001552781-26-000147",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000147/e26101_uber-defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-03-23",
+          "reportDate": "2026-05-04",
+          "items": [],
+          "accession": "0001308179-26-000125",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-02-04",
+          "reportDate": "2026-01-30",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001543151-26-000011",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000011/uber-20260130.htm"
         }
       ]
     },
@@ -5695,73 +5723,6 @@
       ]
     },
     {
-      "ticker": "DELL",
-      "cik": "0001571996",
-      "companyName": "Dell Technologies Inc.",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-10-21",
-          "reportDate": "2026-10-19",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001193125-26-427920",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526427920/d163575d8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-07-01",
-          "reportDate": "2026-06-25",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001571996-26-000036",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000036/dell-20260625.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-05-15",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001193125-26-226740",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226740/d41312ddefa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-05-15",
-          "reportDate": "2026-06-25",
-          "items": [],
-          "accession": "0001193125-26-226734",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-05-04",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001571996-26-000017",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000017/defa14amay42026.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K/A",
-          "filedDate": "2025-11-25",
-          "reportDate": "2025-09-05",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001571996-25-000120",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000120/dell-20250905.htm"
-        }
-      ]
-    },
-    {
       "ticker": "BKNG",
       "cik": "0001075531",
       "companyName": "Booking Holdings Inc.",
@@ -5876,6 +5837,65 @@
       ]
     },
     {
+      "ticker": "CVS",
+      "cik": "0000064803",
+      "companyName": "CVS HEALTH Corp",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-08-17",
+          "reportDate": "2026-08-13",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001193125-26-354096",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000119312526354096/d129035d8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-18",
+          "reportDate": "2026-05-14",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "accession": "0000064803-26-000082",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000082/cvs-20260514.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-03",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001308179-26-000202",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000130817926000202/cvs014969-defa14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-04-03",
+          "reportDate": "2026-05-14",
+          "items": [],
+          "accession": "0001308179-26-000201",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000130817926000201/cvs014969-def14a.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-03-19",
+          "reportDate": "2026-03-18",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000064803-26-000017",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000017/cvs-20260318.htm"
+        }
+      ]
+    },
+    {
       "ticker": "COF",
       "cik": "0000927628",
       "companyName": "CAPITAL ONE FINANCIAL CORP",
@@ -5945,61 +5965,69 @@
       ]
     },
     {
-      "ticker": "CVS",
-      "cik": "0000064803",
-      "companyName": "CVS HEALTH Corp",
+      "ticker": "DELL",
+      "cik": "0001571996",
+      "companyName": "Dell Technologies Inc.",
       "filings": [
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-08-17",
-          "reportDate": "2026-08-13",
+          "filedDate": "2026-10-21",
+          "reportDate": "2026-10-19",
           "items": [
             "5.02"
           ],
-          "accession": "0001193125-26-354096",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000119312526354096/d129035d8k.htm"
+          "accession": "0001193125-26-427920",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526427920/d163575d8k.htm"
         },
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-05-18",
-          "reportDate": "2026-05-14",
+          "filedDate": "2026-07-01",
+          "reportDate": "2026-06-25",
           "items": [
-            "5.02",
             "5.07"
           ],
-          "accession": "0000064803-26-000082",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000082/cvs-20260514.htm"
+          "accession": "0001571996-26-000036",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000036/dell-20260625.htm"
         },
         {
           "status": "pending-review",
           "form": "DEFA14A",
-          "filedDate": "2026-04-03",
+          "filedDate": "2026-05-15",
           "reportDate": null,
           "items": [],
-          "accession": "0001308179-26-000202",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000130817926000202/cvs014969-defa14a.htm"
+          "accession": "0001193125-26-226740",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226740/d41312ddefa14a.htm"
         },
         {
           "status": "pending-review",
           "form": "DEF 14A",
-          "filedDate": "2026-04-03",
-          "reportDate": "2026-05-14",
+          "filedDate": "2026-05-15",
+          "reportDate": "2026-06-25",
           "items": [],
-          "accession": "0001308179-26-000201",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000130817926000201/cvs014969-def14a.htm"
+          "accession": "0001193125-26-226734",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm"
         },
         {
           "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-03-19",
-          "reportDate": "2026-03-18",
+          "form": "DEFA14A",
+          "filedDate": "2026-05-04",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001571996-26-000017",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000017/defa14amay42026.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K/A",
+          "filedDate": "2025-11-25",
+          "reportDate": "2025-09-05",
           "items": [
             "5.02"
           ],
-          "accession": "0000064803-26-000017",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000017/cvs-20260318.htm"
+          "accession": "0001571996-25-000120",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000120/dell-20250905.htm"
         }
       ]
     },
@@ -6214,6 +6242,17 @@
       "filings": [
         {
           "status": "pending-review",
+          "form": "8-K/A",
+          "filedDate": "2026-12-04",
+          "reportDate": "2026-10-07",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001193125-26-488476",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/40533/000119312526488476/d167878d8ka.htm"
+        },
+        {
+          "status": "pending-review",
           "form": "8-K",
           "filedDate": "2026-10-08",
           "reportDate": "2026-10-07",
@@ -6342,94 +6381,6 @@
           ],
           "accession": "0000032604-25-000091",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/32604/000003260425000091/emr-20251113.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "NOW",
-      "cik": "0001373715",
-      "companyName": "ServiceNow, Inc.",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-22",
-          "reportDate": "2026-05-21",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0001373715-26-000065",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000065/now-20260521.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-05-11",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001373715-26-000058",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000058/defa14amay2026outreacha.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-06",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001373715-26-000040",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000040/defa14a-noticecard2026.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-04-06",
-          "reportDate": "2026-05-21",
-          "items": [],
-          "accession": "0001373715-26-000039",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-02-11",
-          "reportDate": "2026-02-10",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001373715-26-000012",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000012/now-20260210.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-12-23",
-          "reportDate": "2025-12-23",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001373715-25-000335",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000335/now-20251223.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-12-05",
-          "reportDate": "2025-12-05",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001373715-25-000321",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000321/now-20251205.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2025-11-12",
-          "reportDate": "2025-12-05",
-          "items": [],
-          "accession": "0001373715-25-000312",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000312/a2025def14aspecialmtg.htm"
         }
       ]
     },
@@ -6604,38 +6555,81 @@
       ]
     },
     {
-      "ticker": "CMCSA",
-      "cik": "0001166691",
-      "companyName": "COMCAST CORP",
+      "ticker": "AMT",
+      "cik": "0001053507",
+      "companyName": "AMERICAN TOWER CORP /MA/",
       "filings": [
         {
           "status": "pending-review",
           "form": "8-K",
-          "filedDate": "2026-06-12",
-          "reportDate": "2026-06-10",
+          "filedDate": "2026-12-04",
+          "reportDate": "2026-12-03",
           "items": [
+            "5.02"
+          ],
+          "accession": "0001053507-26-000175",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/amt-20261203.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-09-18",
+          "reportDate": "2026-09-17",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001053507-26-000145",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000145/amt-20260917.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-21",
+          "reportDate": "2026-05-20",
+          "items": [
+            "5.02",
             "5.07"
           ],
-          "accession": "0001628280-26-042848",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026042848/cmcsa-20260610.htm"
+          "accession": "0001053507-26-000116",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000116/amt-20260520.htm"
         },
         {
           "status": "pending-review",
           "form": "DEFA14A",
-          "filedDate": "2026-04-24",
+          "filedDate": "2026-04-28",
           "reportDate": null,
           "items": [],
-          "accession": "0001193125-26-177246",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177246/cmcsa_2026_notice_and_ac.htm"
+          "accession": "0001053507-26-000101",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000101/defa14a-proxysupplementatt.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-08",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001053507-26-000090",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000090/defa14a-notice2026.htm"
         },
         {
           "status": "pending-review",
           "form": "DEF 14A",
-          "filedDate": "2026-04-24",
-          "reportDate": "2026-06-10",
+          "filedDate": "2026-04-08",
+          "reportDate": "2026-05-20",
           "items": [],
-          "accession": "0001193125-26-177138",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm"
+          "accession": "0001053507-26-000088",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000088/amt-20260406.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-03-10",
+          "reportDate": "2026-03-06",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001053507-26-000048",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000048/amt-20260306.htm"
         },
         {
           "status": "pending-review",
@@ -6645,19 +6639,118 @@
           "items": [
             "5.02"
           ],
-          "accession": "0001628280-26-012809",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026012809/cmcsa-20260225.htm"
+          "accession": "0001053507-26-000038",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000038/amt-20260225.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-01-29",
+          "reportDate": "2026-01-26",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001053507-26-000028",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000028/amt-20260126.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-11-07",
+          "reportDate": "2025-11-05",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001053507-25-000153",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350725000153/amt-20251105.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "NOW",
+      "cik": "0001373715",
+      "companyName": "ServiceNow, Inc.",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-05-22",
+          "reportDate": "2026-05-21",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "accession": "0001373715-26-000065",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000065/now-20260521.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-05-11",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001373715-26-000058",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000058/defa14amay2026outreacha.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-06",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001373715-26-000040",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000040/defa14a-noticecard2026.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-04-06",
+          "reportDate": "2026-05-21",
+          "items": [],
+          "accession": "0001373715-26-000039",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-02-11",
+          "reportDate": "2026-02-10",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001373715-26-000012",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000012/now-20260210.htm"
         },
         {
           "status": "pending-review",
           "form": "8-K",
           "filedDate": "2025-12-23",
-          "reportDate": "2025-12-19",
+          "reportDate": "2025-12-23",
           "items": [
             "5.02"
           ],
-          "accession": "0001628280-25-058790",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828025058790/cmcsa-20251219.htm"
+          "accession": "0001373715-25-000335",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000335/now-20251223.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-12-05",
+          "reportDate": "2025-12-05",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001373715-25-000321",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000321/now-20251205.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2025-11-12",
+          "reportDate": "2025-12-05",
+          "items": [],
+          "accession": "0001373715-25-000312",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1373715/000137371525000312/a2025def14aspecialmtg.htm"
         }
       ]
     },
@@ -6774,6 +6867,64 @@
       ]
     },
     {
+      "ticker": "CMCSA",
+      "cik": "0001166691",
+      "companyName": "COMCAST CORP",
+      "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-06-12",
+          "reportDate": "2026-06-10",
+          "items": [
+            "5.07"
+          ],
+          "accession": "0001628280-26-042848",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026042848/cmcsa-20260610.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEFA14A",
+          "filedDate": "2026-04-24",
+          "reportDate": null,
+          "items": [],
+          "accession": "0001193125-26-177246",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177246/cmcsa_2026_notice_and_ac.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "DEF 14A",
+          "filedDate": "2026-04-24",
+          "reportDate": "2026-06-10",
+          "items": [],
+          "accession": "0001193125-26-177138",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-02-27",
+          "reportDate": "2026-02-25",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001628280-26-012809",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026012809/cmcsa-20260225.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2025-12-23",
+          "reportDate": "2025-12-19",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001628280-25-058790",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828025058790/cmcsa-20251219.htm"
+        }
+      ]
+    },
+    {
       "ticker": "MDLZ",
       "cik": "0001103982",
       "companyName": "Mondelez International, Inc.",
@@ -6848,118 +6999,6 @@
           ],
           "accession": "0001628280-26-004388",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026004388/mdlz-20260127.htm"
-        }
-      ]
-    },
-    {
-      "ticker": "AMT",
-      "cik": "0001053507",
-      "companyName": "AMERICAN TOWER CORP /MA/",
-      "filings": [
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-12-04",
-          "reportDate": "2026-12-03",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001053507-26-000175",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/amt-20261203.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-09-18",
-          "reportDate": "2026-09-17",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001053507-26-000145",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000145/amt-20260917.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-05-21",
-          "reportDate": "2026-05-20",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0001053507-26-000116",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000116/amt-20260520.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-28",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001053507-26-000101",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000101/defa14a-proxysupplementatt.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2026-04-08",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001053507-26-000090",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000090/defa14a-notice2026.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2026-04-08",
-          "reportDate": "2026-05-20",
-          "items": [],
-          "accession": "0001053507-26-000088",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000088/amt-20260406.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-03-10",
-          "reportDate": "2026-03-06",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001053507-26-000048",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000048/amt-20260306.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-02-27",
-          "reportDate": "2026-02-25",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001053507-26-000038",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000038/amt-20260225.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2026-01-29",
-          "reportDate": "2026-01-26",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001053507-26-000028",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000028/amt-20260126.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-07",
-          "reportDate": "2025-11-05",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0001053507-25-000153",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350725000153/amt-20251105.htm"
         }
       ]
     },
