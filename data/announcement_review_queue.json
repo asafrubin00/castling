@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-09T22:45:32.567462+00:00",
+  "updatedAt": "2026-12-11T00:42:17.090825+00:00",
   "candidates": [
+    {
+      "id": "expn-276ea1ddca89e8c1",
+      "ticker": "EXPN",
+      "companyName": "Experian",
+      "title": "10 December 2026 A book is for life, not just for Christmas: Rising Christmas costs force families to cut back on books Experian and the National Literacy Trust are launching the Not So Secret Santa Bookshop, providing free books, festive a",
+      "url": "https://www.experianplc.com/newsroom/press-releases/2026/a-book-is-for-life--not-just-for-christmas--rising-christmas-cos",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-11T00:42:17.090825+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
+    {
+      "id": "mtln-eed6a1a81cd3735b",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/cabfuk2l/9-12-2026_pdmr_notification_l_ziomas_athex.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-11T00:42:17.090825+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
+    {
+      "id": "sdlf-3a3088df7d51ea43",
+      "ticker": "SDLF",
+      "companyName": "Standard Life",
+      "title": "2026 Q4",
+      "url": "https://www.standardlifeplc.com/news-and-views/press-releases/article-page/prt-market-outlook-27",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-11T00:42:17.090825+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "mtln-8de50630f1e58258",
       "ticker": "MTLN",

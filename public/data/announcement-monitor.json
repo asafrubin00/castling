@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-09T22:45:32.567462+00:00",
+    "generatedAt": "2026-12-11T00:42:17.090825+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 100,
-    "activeSourceCount": 48,
-    "reachableSourceCount": 85,
-    "unavailableSourceCount": 15,
+    "activeSourceCount": 46,
+    "reachableSourceCount": 84,
+    "unavailableSourceCount": 16,
     "unavailableSourceCountByCategory": {
-      "access-blocked": 13,
+      "access-blocked": 14,
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 0,
-    "pendingCandidateCount": 116,
+    "newCandidateCount": 3,
+    "pendingCandidateCount": 119,
     "pendingCandidateCountBySignal": {
-      "earnings": 93,
+      "earnings": 96,
       "succession": 24
     },
     "validation": {
@@ -134,12 +134,9 @@
     },
     {
       "ticker": "BP",
-      "status": "active",
-      "matchedLinkCount": 2,
-      "matchedLinkCountBySignal": {
-        "earnings": 2,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.bp.com/en/global/corporate/news-and-insights/press-releases.html: 403 Client Error: Forbidden for url: https://www.bp.com/en/global/corporate/news-and-insights/press-releases.html"
     },
     {
       "ticker": "CCC",
@@ -344,10 +341,10 @@
     },
     {
       "ticker": "CRDA",
-      "status": "active",
-      "matchedLinkCount": 2,
+      "status": "reachable-no-matches",
+      "matchedLinkCount": 0,
       "matchedLinkCountBySignal": {
-        "earnings": 2,
+        "earnings": 0,
         "succession": 0
       }
     },
@@ -372,9 +369,9 @@
     {
       "ticker": "EXPN",
       "status": "active",
-      "matchedLinkCount": 2,
+      "matchedLinkCount": 3,
       "matchedLinkCountBySignal": {
-        "earnings": 1,
+        "earnings": 2,
         "succession": 1
       }
     },
@@ -585,9 +582,9 @@
     {
       "ticker": "IGG",
       "status": "active",
-      "matchedLinkCount": 3,
+      "matchedLinkCount": 2,
       "matchedLinkCountBySignal": {
-        "earnings": 3,
+        "earnings": 2,
         "succession": 0
       }
     },
@@ -831,9 +828,9 @@
     {
       "ticker": "SDLF",
       "status": "active",
-      "matchedLinkCount": 44,
+      "matchedLinkCount": 45,
       "matchedLinkCountBySignal": {
-        "earnings": 7,
+        "earnings": 8,
         "succession": 37
       }
     },
