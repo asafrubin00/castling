@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-11T06:05:33.609893+00:00",
+    "generatedAt": "2026-12-12T06:03:05.786810+00:00",
     "companyCount": 10,
     "sourceName": "Yahoo Finance public chart endpoint",
     "sourceUrl": "https://finance.yahoo.com/",
@@ -2700,11 +2700,11 @@
         "dividendAdjustedReturnPct": 1461.31
       },
       {
-        "date": "2026-12-10",
-        "close": 7046.5698,
-        "adjustedClose": 7046.5698,
-        "priceReturnPct": 1397.93,
-        "dividendAdjustedReturnPct": 1397.93
+        "date": "2026-12-11",
+        "close": 7066.1699,
+        "adjustedClose": 7066.1699,
+        "priceReturnPct": 1402.1,
+        "dividendAdjustedReturnPct": 1402.1
       }
     ]
   },
@@ -2754,11 +2754,11 @@
           "dividendAdjustedReturnPct": 11.81
         },
         {
-          "date": "2026-12-10",
-          "close": 341.43,
-          "adjustedClose": 341.43,
-          "priceReturnPct": 7.76,
-          "dividendAdjustedReturnPct": 7.84
+          "date": "2026-12-11",
+          "close": 338.65,
+          "adjustedClose": 338.65,
+          "priceReturnPct": 6.88,
+          "dividendAdjustedReturnPct": 6.96
         }
       ]
     },
@@ -2781,7 +2781,7 @@
         {
           "date": "2014-01-01",
           "close": 37.84,
-          "adjustedClose": 31.1372,
+          "adjustedClose": 31.1373,
           "priceReturnPct": 0.0,
           "dividendAdjustedReturnPct": 0.0
         },
@@ -2825,7 +2825,7 @@
           "close": 43.16,
           "adjustedClose": 36.0336,
           "priceReturnPct": 14.06,
-          "dividendAdjustedReturnPct": 15.73
+          "dividendAdjustedReturnPct": 15.72
         },
         {
           "date": "2014-08-01",
@@ -2860,7 +2860,7 @@
           "close": 46.45,
           "adjustedClose": 39.2687,
           "priceReturnPct": 22.75,
-          "dividendAdjustedReturnPct": 26.12
+          "dividendAdjustedReturnPct": 26.11
         },
         {
           "date": "2015-01-01",
@@ -2951,7 +2951,7 @@
           "close": 55.09,
           "adjustedClose": 47.8409,
           "priceReturnPct": 45.59,
-          "dividendAdjustedReturnPct": 53.65
+          "dividendAdjustedReturnPct": 53.64
         },
         {
           "date": "2016-02-01",
@@ -3040,14 +3040,14 @@
         {
           "date": "2017-02-01",
           "close": 63.98,
-          "adjustedClose": 57.4318,
+          "adjustedClose": 57.4317,
           "priceReturnPct": 69.08,
           "dividendAdjustedReturnPct": 84.45
         },
         {
           "date": "2017-03-01",
           "close": 65.86,
-          "adjustedClose": 59.1194,
+          "adjustedClose": 59.1193,
           "priceReturnPct": 74.05,
           "dividendAdjustedReturnPct": 89.87
         },
@@ -3063,7 +3063,7 @@
           "close": 69.84,
           "adjustedClose": 63.0513,
           "priceReturnPct": 84.57,
-          "dividendAdjustedReturnPct": 102.5
+          "dividendAdjustedReturnPct": 102.49
         },
         {
           "date": "2017-06-01",
@@ -3089,7 +3089,7 @@
         {
           "date": "2017-09-01",
           "close": 74.49,
-          "adjustedClose": 67.6077,
+          "adjustedClose": 67.6076,
           "priceReturnPct": 96.86,
           "dividendAdjustedReturnPct": 117.13
         },
@@ -3194,7 +3194,7 @@
         {
           "date": "2018-12-01",
           "close": 101.57,
-          "adjustedClose": 94.2525,
+          "adjustedClose": 94.2524,
           "priceReturnPct": 168.42,
           "dividendAdjustedReturnPct": 202.7
         },
@@ -3236,7 +3236,7 @@
         {
           "date": "2019-06-01",
           "close": 133.96,
-          "adjustedClose": 125.3019,
+          "adjustedClose": 125.302,
           "priceReturnPct": 254.02,
           "dividendAdjustedReturnPct": 302.42
         },
@@ -3273,7 +3273,7 @@
           "close": 151.38,
           "adjustedClose": 142.551,
           "priceReturnPct": 300.05,
-          "dividendAdjustedReturnPct": 357.82
+          "dividendAdjustedReturnPct": 357.81
         },
         {
           "date": "2019-12-01",
@@ -3313,7 +3313,7 @@
         {
           "date": "2020-05-01",
           "close": 183.25,
-          "adjustedClose": 173.5154,
+          "adjustedClose": 173.5155,
           "priceReturnPct": 384.28,
           "dividendAdjustedReturnPct": 457.26
         },
@@ -3327,7 +3327,7 @@
         {
           "date": "2020-07-01",
           "close": 205.01,
-          "adjustedClose": 194.1196,
+          "adjustedClose": 194.1195,
           "priceReturnPct": 441.78,
           "dividendAdjustedReturnPct": 523.43
         },
@@ -3341,7 +3341,7 @@
         {
           "date": "2020-09-01",
           "close": 210.33,
-          "adjustedClose": 199.6383,
+          "adjustedClose": 199.6384,
           "priceReturnPct": 455.84,
           "dividendAdjustedReturnPct": 541.16
         },
@@ -3357,19 +3357,19 @@
           "close": 214.07,
           "adjustedClose": 203.7202,
           "priceReturnPct": 465.72,
-          "dividendAdjustedReturnPct": 554.27
+          "dividendAdjustedReturnPct": 554.26
         },
         {
           "date": "2020-12-01",
           "close": 222.42,
           "adjustedClose": 211.6665,
           "priceReturnPct": 487.79,
-          "dividendAdjustedReturnPct": 579.79
+          "dividendAdjustedReturnPct": 579.78
         },
         {
           "date": "2021-01-01",
           "close": 231.96,
-          "adjustedClose": 220.7453,
+          "adjustedClose": 220.7452,
           "priceReturnPct": 513.0,
           "dividendAdjustedReturnPct": 608.94
         },
@@ -3399,7 +3399,7 @@
           "close": 249.68,
           "adjustedClose": 238.7057,
           "priceReturnPct": 559.83,
-          "dividendAdjustedReturnPct": 666.63
+          "dividendAdjustedReturnPct": 666.62
         },
         {
           "date": "2021-06-01",
@@ -3413,47 +3413,47 @@
           "close": 284.91,
           "adjustedClose": 272.3873,
           "priceReturnPct": 652.93,
-          "dividendAdjustedReturnPct": 774.8
+          "dividendAdjustedReturnPct": 774.79
         },
         {
           "date": "2021-08-01",
           "close": 301.88,
           "adjustedClose": 289.1639,
           "priceReturnPct": 697.78,
-          "dividendAdjustedReturnPct": 828.68
+          "dividendAdjustedReturnPct": 828.67
         },
         {
           "date": "2021-09-01",
           "close": 281.92,
-          "adjustedClose": 270.0446,
+          "adjustedClose": 270.0447,
           "priceReturnPct": 645.03,
           "dividendAdjustedReturnPct": 767.27
         },
         {
           "date": "2021-10-01",
           "close": 331.62,
-          "adjustedClose": 317.6511,
+          "adjustedClose": 317.6512,
           "priceReturnPct": 776.37,
-          "dividendAdjustedReturnPct": 920.17
+          "dividendAdjustedReturnPct": 920.16
         },
         {
           "date": "2021-11-01",
           "close": 330.59,
-          "adjustedClose": 317.2439,
+          "adjustedClose": 317.2438,
           "priceReturnPct": 773.65,
-          "dividendAdjustedReturnPct": 918.86
+          "dividendAdjustedReturnPct": 918.85
         },
         {
           "date": "2021-12-01",
           "close": 336.32,
           "adjustedClose": 322.7426,
           "priceReturnPct": 788.79,
-          "dividendAdjustedReturnPct": 936.52
+          "dividendAdjustedReturnPct": 936.51
         },
         {
           "date": "2022-01-01",
           "close": 310.98,
-          "adjustedClose": 298.4255,
+          "adjustedClose": 298.4256,
           "priceReturnPct": 721.83,
           "dividendAdjustedReturnPct": 858.42
         },
@@ -3462,14 +3462,14 @@
           "close": 298.79,
           "adjustedClose": 287.3205,
           "priceReturnPct": 689.61,
-          "dividendAdjustedReturnPct": 822.76
+          "dividendAdjustedReturnPct": 822.75
         },
         {
           "date": "2022-03-01",
           "close": 308.31,
-          "adjustedClose": 296.4752,
+          "adjustedClose": 296.4751,
           "priceReturnPct": 714.77,
-          "dividendAdjustedReturnPct": 852.16
+          "dividendAdjustedReturnPct": 852.15
         },
         {
           "date": "2022-04-01",
@@ -3495,14 +3495,14 @@
         {
           "date": "2022-07-01",
           "close": 280.74,
-          "adjustedClose": 270.5922,
+          "adjustedClose": 270.5921,
           "priceReturnPct": 641.91,
           "dividendAdjustedReturnPct": 769.03
         },
         {
           "date": "2022-08-01",
           "close": 261.47,
-          "adjustedClose": 252.5537,
+          "adjustedClose": 252.5536,
           "priceReturnPct": 590.99,
           "dividendAdjustedReturnPct": 711.1
         },
@@ -3532,7 +3532,7 @@
           "close": 239.82,
           "adjustedClose": 232.2948,
           "priceReturnPct": 533.77,
-          "dividendAdjustedReturnPct": 646.04
+          "dividendAdjustedReturnPct": 646.03
         },
         {
           "date": "2023-01-01",
@@ -3607,14 +3607,14 @@
         {
           "date": "2023-11-01",
           "close": 378.91,
-          "adjustedClose": 370.2746,
+          "adjustedClose": 370.2745,
           "priceReturnPct": 901.35,
           "dividendAdjustedReturnPct": 1089.17
         },
         {
           "date": "2023-12-01",
           "close": 376.04,
-          "adjustedClose": 367.47,
+          "adjustedClose": 367.4699,
           "priceReturnPct": 893.76,
           "dividendAdjustedReturnPct": 1080.16
         },
@@ -3623,14 +3623,14 @@
           "close": 397.58,
           "adjustedClose": 388.5191,
           "priceReturnPct": 950.69,
-          "dividendAdjustedReturnPct": 1147.77
+          "dividendAdjustedReturnPct": 1147.76
         },
         {
           "date": "2024-02-01",
           "close": 413.64,
           "adjustedClose": 404.9606,
           "priceReturnPct": 993.13,
-          "dividendAdjustedReturnPct": 1200.57
+          "dividendAdjustedReturnPct": 1200.56
         },
         {
           "date": "2024-03-01",
@@ -3651,14 +3651,14 @@
           "close": 415.13,
           "adjustedClose": 407.1524,
           "priceReturnPct": 997.07,
-          "dividendAdjustedReturnPct": 1207.61
+          "dividendAdjustedReturnPct": 1207.6
         },
         {
           "date": "2024-06-01",
           "close": 446.95,
           "adjustedClose": 438.3609,
           "priceReturnPct": 1081.16,
-          "dividendAdjustedReturnPct": 1307.84
+          "dividendAdjustedReturnPct": 1307.83
         },
         {
           "date": "2024-07-01",
@@ -3670,9 +3670,9 @@
         {
           "date": "2024-08-01",
           "close": 417.14,
-          "adjustedClose": 409.8611,
+          "adjustedClose": 409.8612,
           "priceReturnPct": 1002.38,
-          "dividendAdjustedReturnPct": 1216.31
+          "dividendAdjustedReturnPct": 1216.3
         },
         {
           "date": "2024-09-01",
@@ -3686,7 +3686,7 @@
           "close": 406.35,
           "adjustedClose": 399.2595,
           "priceReturnPct": 973.86,
-          "dividendAdjustedReturnPct": 1182.26
+          "dividendAdjustedReturnPct": 1182.25
         },
         {
           "date": "2024-11-01",
@@ -3700,21 +3700,21 @@
           "close": 421.5,
           "adjustedClose": 414.9741,
           "priceReturnPct": 1013.9,
-          "dividendAdjustedReturnPct": 1232.73
+          "dividendAdjustedReturnPct": 1232.72
         },
         {
           "date": "2025-01-01",
           "close": 415.06,
-          "adjustedClose": 408.6338,
+          "adjustedClose": 408.6337,
           "priceReturnPct": 996.88,
-          "dividendAdjustedReturnPct": 1212.37
+          "dividendAdjustedReturnPct": 1212.36
         },
         {
           "date": "2025-02-01",
           "close": 396.99,
           "adjustedClose": 391.6272,
           "priceReturnPct": 949.13,
-          "dividendAdjustedReturnPct": 1157.75
+          "dividendAdjustedReturnPct": 1157.74
         },
         {
           "date": "2025-03-01",
@@ -3728,7 +3728,7 @@
           "close": 395.26,
           "adjustedClose": 389.9206,
           "priceReturnPct": 944.56,
-          "dividendAdjustedReturnPct": 1152.27
+          "dividendAdjustedReturnPct": 1152.26
         },
         {
           "date": "2025-05-01",
@@ -3763,21 +3763,21 @@
           "close": 517.95,
           "adjustedClose": 512.7328,
           "priceReturnPct": 1268.79,
-          "dividendAdjustedReturnPct": 1546.69
+          "dividendAdjustedReturnPct": 1546.68
         },
         {
           "date": "2025-10-01",
           "close": 517.81,
-          "adjustedClose": 512.5941,
+          "adjustedClose": 512.5942,
           "priceReturnPct": 1268.42,
           "dividendAdjustedReturnPct": 1546.24
         },
         {
           "date": "2025-11-01",
           "close": 492.01,
-          "adjustedClose": 487.9657,
+          "adjustedClose": 487.9656,
           "priceReturnPct": 1200.24,
-          "dividendAdjustedReturnPct": 1467.15
+          "dividendAdjustedReturnPct": 1467.14
         },
         {
           "date": "2025-12-01",
@@ -3791,14 +3791,14 @@
           "close": 430.29,
           "adjustedClose": 426.753,
           "priceReturnPct": 1037.13,
-          "dividendAdjustedReturnPct": 1270.56
+          "dividendAdjustedReturnPct": 1270.55
         },
         {
           "date": "2026-02-01",
           "close": 392.74,
           "adjustedClose": 390.4007,
           "priceReturnPct": 937.9,
-          "dividendAdjustedReturnPct": 1153.81
+          "dividendAdjustedReturnPct": 1153.8
         },
         {
           "date": "2026-03-01",
@@ -3819,7 +3819,7 @@
           "close": 450.24,
           "adjustedClose": 448.5276,
           "priceReturnPct": 1089.85,
-          "dividendAdjustedReturnPct": 1340.49
+          "dividendAdjustedReturnPct": 1340.48
         },
         {
           "date": "2026-06-01",
@@ -3840,14 +3840,14 @@
           "close": 507.29,
           "adjustedClose": 506.312,
           "priceReturnPct": 1240.62,
-          "dividendAdjustedReturnPct": 1526.07
+          "dividendAdjustedReturnPct": 1526.06
         },
         {
           "date": "2026-09-01",
           "close": 512.9,
           "adjustedClose": 511.9111,
           "priceReturnPct": 1255.44,
-          "dividendAdjustedReturnPct": 1544.05
+          "dividendAdjustedReturnPct": 1544.04
         },
         {
           "date": "2026-10-01",
@@ -3861,14 +3861,14 @@
           "close": 487.2,
           "adjustedClose": 487.2,
           "priceReturnPct": 1187.53,
-          "dividendAdjustedReturnPct": 1464.69
+          "dividendAdjustedReturnPct": 1464.68
         },
         {
-          "date": "2026-12-10",
-          "close": 441.6,
-          "adjustedClose": 441.6,
-          "priceReturnPct": 1067.02,
-          "dividendAdjustedReturnPct": 1318.24
+          "date": "2026-12-11",
+          "close": 439.91,
+          "adjustedClose": 439.91,
+          "priceReturnPct": 1062.55,
+          "dividendAdjustedReturnPct": 1312.81
         }
       ]
     },
@@ -3903,11 +3903,11 @@
           "dividendAdjustedReturnPct": -25.45
         },
         {
-          "date": "2026-12-10",
-          "close": 125.57,
-          "adjustedClose": 125.57,
-          "priceReturnPct": -38.64,
-          "dividendAdjustedReturnPct": -38.54
+          "date": "2026-12-11",
+          "close": 127.53,
+          "adjustedClose": 127.53,
+          "priceReturnPct": -37.68,
+          "dividendAdjustedReturnPct": -37.58
         }
       ]
     },
@@ -6413,11 +6413,11 @@
           "dividendAdjustedReturnPct": 344886.67
         },
         {
-          "date": "2026-12-10",
-          "close": 249.89,
-          "adjustedClose": 249.89,
-          "priceReturnPct": 333086.67,
-          "dividendAdjustedReturnPct": 333086.67
+          "date": "2026-12-11",
+          "close": 252.39,
+          "adjustedClose": 252.39,
+          "priceReturnPct": 336420.0,
+          "dividendAdjustedReturnPct": 336420.0
         }
       ]
     },
@@ -6566,21 +6566,21 @@
         {
           "date": "2019-07-01",
           "close": 60.91,
-          "adjustedClose": 60.2893,
+          "adjustedClose": 60.2894,
           "priceReturnPct": 3.04,
           "dividendAdjustedReturnPct": 3.04
         },
         {
           "date": "2019-08-01",
           "close": 59.5265,
-          "adjustedClose": 58.9199,
+          "adjustedClose": 58.92,
           "priceReturnPct": 0.7,
           "dividendAdjustedReturnPct": 0.7
         },
         {
           "date": "2019-09-01",
           "close": 61.057,
-          "adjustedClose": 60.4348,
+          "adjustedClose": 60.4349,
           "priceReturnPct": 3.29,
           "dividendAdjustedReturnPct": 3.29
         },
@@ -6636,7 +6636,7 @@
         {
           "date": "2020-05-01",
           "close": 71.676,
-          "adjustedClose": 70.9456,
+          "adjustedClose": 70.9457,
           "priceReturnPct": 21.26,
           "dividendAdjustedReturnPct": 21.26
         },
@@ -6755,7 +6755,7 @@
         {
           "date": "2021-10-01",
           "close": 148.046,
-          "adjustedClose": 146.5374,
+          "adjustedClose": 146.5375,
           "priceReturnPct": 150.45,
           "dividendAdjustedReturnPct": 150.45
         },
@@ -6874,14 +6874,14 @@
         {
           "date": "2023-03-01",
           "close": 103.73,
-          "adjustedClose": 102.673,
+          "adjustedClose": 102.6731,
           "priceReturnPct": 75.48,
           "dividendAdjustedReturnPct": 75.48
         },
         {
           "date": "2023-04-01",
           "close": 107.34,
-          "adjustedClose": 106.2463,
+          "adjustedClose": 106.2462,
           "priceReturnPct": 81.59,
           "dividendAdjustedReturnPct": 81.59
         },
@@ -7007,21 +7007,21 @@
         {
           "date": "2024-10-01",
           "close": 171.11,
-          "adjustedClose": 169.7859,
+          "adjustedClose": 169.7858,
           "priceReturnPct": 189.47,
           "dividendAdjustedReturnPct": 190.19
         },
         {
           "date": "2024-11-01",
           "close": 168.95,
-          "adjustedClose": 167.6425,
+          "adjustedClose": 167.6426,
           "priceReturnPct": 185.82,
           "dividendAdjustedReturnPct": 186.53
         },
         {
           "date": "2024-12-01",
           "close": 189.3,
-          "adjustedClose": 188.0504,
+          "adjustedClose": 188.0503,
           "priceReturnPct": 220.24,
           "dividendAdjustedReturnPct": 221.41
         },
@@ -7056,7 +7056,7 @@
         {
           "date": "2025-05-01",
           "close": 171.74,
-          "adjustedClose": 170.8027,
+          "adjustedClose": 170.8028,
           "priceReturnPct": 190.54,
           "dividendAdjustedReturnPct": 191.93
         },
@@ -7187,11 +7187,11 @@
           "dividendAdjustedReturnPct": 404.08
         },
         {
-          "date": "2026-12-10",
-          "close": 271.98,
-          "adjustedClose": 271.98,
-          "priceReturnPct": 360.12,
-          "dividendAdjustedReturnPct": 364.85
+          "date": "2026-12-11",
+          "close": 268.85,
+          "adjustedClose": 268.85,
+          "priceReturnPct": 354.82,
+          "dividendAdjustedReturnPct": 359.5
         }
       ]
     },
@@ -7221,14 +7221,14 @@
         {
           "date": "2017-01-01",
           "close": 77.03,
-          "adjustedClose": 66.2211,
+          "adjustedClose": 66.221,
           "priceReturnPct": 4.73,
           "dividendAdjustedReturnPct": 4.73
         },
         {
           "date": "2017-02-01",
           "close": 82.81,
-          "adjustedClose": 71.669,
+          "adjustedClose": 71.6691,
           "priceReturnPct": 12.59,
           "dividendAdjustedReturnPct": 13.35
         },
@@ -7291,7 +7291,7 @@
         {
           "date": "2017-11-01",
           "close": 84.64,
-          "adjustedClose": 74.6646,
+          "adjustedClose": 74.6647,
           "priceReturnPct": 15.08,
           "dividendAdjustedReturnPct": 18.09
         },
@@ -7431,14 +7431,14 @@
         {
           "date": "2019-07-01",
           "close": 108.95,
-          "adjustedClose": 99.6146,
+          "adjustedClose": 99.6145,
           "priceReturnPct": 48.13,
           "dividendAdjustedReturnPct": 57.54
         },
         {
           "date": "2019-08-01",
           "close": 112.97,
-          "adjustedClose": 103.8691,
+          "adjustedClose": 103.8692,
           "priceReturnPct": 53.6,
           "dividendAdjustedReturnPct": 64.27
         },
@@ -7459,7 +7459,7 @@
         {
           "date": "2019-11-01",
           "close": 117.35,
-          "adjustedClose": 108.5169,
+          "adjustedClose": 108.5168,
           "priceReturnPct": 59.55,
           "dividendAdjustedReturnPct": 71.62
         },
@@ -7585,7 +7585,7 @@
         {
           "date": "2021-05-01",
           "close": 199.74,
-          "adjustedClose": 190.032,
+          "adjustedClose": 190.0319,
           "priceReturnPct": 171.57,
           "dividendAdjustedReturnPct": 200.54
         },
@@ -7613,7 +7613,7 @@
         {
           "date": "2021-09-01",
           "close": 231.05,
-          "adjustedClose": 220.53,
+          "adjustedClose": 220.5299,
           "priceReturnPct": 214.14,
           "dividendAdjustedReturnPct": 248.78
         },
@@ -7634,7 +7634,7 @@
         {
           "date": "2021-12-01",
           "close": 276.22,
-          "adjustedClose": 264.4993,
+          "adjustedClose": 264.4992,
           "priceReturnPct": 275.55,
           "dividendAdjustedReturnPct": 318.32
         },
@@ -7648,14 +7648,14 @@
         {
           "date": "2022-02-01",
           "close": 249.95,
-          "adjustedClose": 240.3432,
+          "adjustedClose": 240.3431,
           "priceReturnPct": 239.84,
           "dividendAdjustedReturnPct": 280.11
         },
         {
           "date": "2022-03-01",
           "close": 286.37,
-          "adjustedClose": 275.3633,
+          "adjustedClose": 275.3634,
           "priceReturnPct": 289.35,
           "dividendAdjustedReturnPct": 335.5
         },
@@ -7669,7 +7669,7 @@
         {
           "date": "2022-05-01",
           "close": 313.44,
-          "adjustedClose": 302.4086,
+          "adjustedClose": 302.4085,
           "priceReturnPct": 326.16,
           "dividendAdjustedReturnPct": 378.27
         },
@@ -7683,7 +7683,7 @@
         {
           "date": "2022-07-01",
           "close": 329.69,
-          "adjustedClose": 318.0866,
+          "adjustedClose": 318.0867,
           "priceReturnPct": 348.25,
           "dividendAdjustedReturnPct": 403.07
         },
@@ -7697,7 +7697,7 @@
         {
           "date": "2022-09-01",
           "close": 323.35,
-          "adjustedClose": 312.9883,
+          "adjustedClose": 312.9882,
           "priceReturnPct": 339.63,
           "dividendAdjustedReturnPct": 395.0
         },
@@ -7725,7 +7725,7 @@
         {
           "date": "2023-01-01",
           "close": 344.15,
-          "adjustedClose": 334.0509,
+          "adjustedClose": 334.0508,
           "priceReturnPct": 367.91,
           "dividendAdjustedReturnPct": 428.32
         },
@@ -7739,7 +7739,7 @@
         {
           "date": "2023-03-01",
           "close": 343.42,
-          "adjustedClose": 334.4209,
+          "adjustedClose": 334.4208,
           "priceReturnPct": 366.92,
           "dividendAdjustedReturnPct": 428.9
         },
@@ -7760,35 +7760,35 @@
         {
           "date": "2023-06-01",
           "close": 468.98,
-          "adjustedClose": 457.8784,
+          "adjustedClose": 457.8785,
           "priceReturnPct": 537.63,
           "dividendAdjustedReturnPct": 624.15
         },
         {
           "date": "2023-07-01",
           "close": 454.55,
-          "adjustedClose": 443.79,
+          "adjustedClose": 443.7901,
           "priceReturnPct": 518.01,
           "dividendAdjustedReturnPct": 601.87
         },
         {
           "date": "2023-08-01",
           "close": 554.2,
-          "adjustedClose": 542.2411,
+          "adjustedClose": 542.241,
           "priceReturnPct": 653.5,
           "dividendAdjustedReturnPct": 757.58
         },
         {
           "date": "2023-09-01",
           "close": 537.13,
-          "adjustedClose": 525.5394,
+          "adjustedClose": 525.5393,
           "priceReturnPct": 630.29,
           "dividendAdjustedReturnPct": 731.16
         },
         {
           "date": "2023-10-01",
           "close": 553.93,
-          "adjustedClose": 541.977,
+          "adjustedClose": 541.9769,
           "priceReturnPct": 653.13,
           "dividendAdjustedReturnPct": 757.16
         },
@@ -7809,21 +7809,21 @@
         {
           "date": "2024-01-01",
           "close": 645.61,
-          "adjustedClose": 632.8456,
+          "adjustedClose": 632.8457,
           "priceReturnPct": 777.78,
           "dividendAdjustedReturnPct": 900.87
         },
         {
           "date": "2024-02-01",
           "close": 753.68,
-          "adjustedClose": 740.074,
+          "adjustedClose": 740.0741,
           "priceReturnPct": 924.72,
           "dividendAdjustedReturnPct": 1070.46
         },
         {
           "date": "2024-03-01",
           "close": 777.96,
-          "adjustedClose": 763.9156,
+          "adjustedClose": 763.9157,
           "priceReturnPct": 957.73,
           "dividendAdjustedReturnPct": 1108.17
         },
@@ -7837,21 +7837,21 @@
         {
           "date": "2024-05-01",
           "close": 820.34,
-          "adjustedClose": 806.9036,
+          "adjustedClose": 806.9037,
           "priceReturnPct": 1015.35,
           "dividendAdjustedReturnPct": 1176.15
         },
         {
           "date": "2024-06-01",
           "close": 905.38,
-          "adjustedClose": 890.5507,
+          "adjustedClose": 890.5508,
           "priceReturnPct": 1130.97,
           "dividendAdjustedReturnPct": 1308.44
         },
         {
           "date": "2024-07-01",
           "close": 804.27,
-          "adjustedClose": 791.0968,
+          "adjustedClose": 791.0967,
           "priceReturnPct": 993.5,
           "dividendAdjustedReturnPct": 1151.15
         },
@@ -7865,14 +7865,14 @@
         {
           "date": "2024-09-01",
           "close": 885.94,
-          "adjustedClose": 872.6469,
+          "adjustedClose": 872.6467,
           "priceReturnPct": 1104.54,
           "dividendAdjustedReturnPct": 1280.13
         },
         {
           "date": "2024-10-01",
           "close": 829.74,
-          "adjustedClose": 817.29,
+          "adjustedClose": 817.2902,
           "priceReturnPct": 1028.13,
           "dividendAdjustedReturnPct": 1192.58
         },
@@ -7886,7 +7886,7 @@
         {
           "date": "2024-12-01",
           "close": 772.0,
-          "adjustedClose": 761.6759,
+          "adjustedClose": 761.6758,
           "priceReturnPct": 949.63,
           "dividendAdjustedReturnPct": 1104.62
         },
@@ -7900,7 +7900,7 @@
         {
           "date": "2025-02-01",
           "close": 920.63,
-          "adjustedClose": 909.8836,
+          "adjustedClose": 909.8835,
           "priceReturnPct": 1151.71,
           "dividendAdjustedReturnPct": 1339.02
         },
@@ -7914,14 +7914,14 @@
         {
           "date": "2025-04-01",
           "close": 898.95,
-          "adjustedClose": 888.4567,
+          "adjustedClose": 888.4566,
           "priceReturnPct": 1122.23,
           "dividendAdjustedReturnPct": 1305.13
         },
         {
           "date": "2025-05-01",
           "close": 737.67,
-          "adjustedClose": 730.5536,
+          "adjustedClose": 730.5537,
           "priceReturnPct": 902.95,
           "dividendAdjustedReturnPct": 1055.4
         },
@@ -7935,7 +7935,7 @@
         {
           "date": "2025-07-01",
           "close": 740.07,
-          "adjustedClose": 732.9304,
+          "adjustedClose": 732.9305,
           "priceReturnPct": 906.21,
           "dividendAdjustedReturnPct": 1059.16
         },
@@ -7970,7 +7970,7 @@
         {
           "date": "2025-12-01",
           "close": 1074.6801,
-          "adjustedClose": 1068.2167,
+          "adjustedClose": 1068.2168,
           "priceReturnPct": 1361.16,
           "dividendAdjustedReturnPct": 1589.43
         },
@@ -7998,14 +7998,14 @@
         {
           "date": "2026-04-01",
           "close": 934.6,
-          "adjustedClose": 930.5296,
+          "adjustedClose": 930.5295,
           "priceReturnPct": 1170.7,
           "dividendAdjustedReturnPct": 1371.67
         },
         {
           "date": "2026-05-01",
           "close": 1105.0,
-          "adjustedClose": 1102.0813,
+          "adjustedClose": 1102.0814,
           "priceReturnPct": 1402.38,
           "dividendAdjustedReturnPct": 1642.99
         },
@@ -8019,7 +8019,7 @@
         {
           "date": "2026-07-01",
           "close": 1148.84,
-          "adjustedClose": 1145.8055,
+          "adjustedClose": 1145.8054,
           "priceReturnPct": 1461.99,
           "dividendAdjustedReturnPct": 1712.14
         },
@@ -8052,11 +8052,11 @@
           "dividendAdjustedReturnPct": 2105.18
         },
         {
-          "date": "2026-12-10",
-          "close": 1369.98,
-          "adjustedClose": 1369.98,
-          "priceReturnPct": 1762.65,
-          "dividendAdjustedReturnPct": 2066.68
+          "date": "2026-12-11",
+          "close": 1374.86,
+          "adjustedClose": 1374.86,
+          "priceReturnPct": 1769.29,
+          "dividendAdjustedReturnPct": 2074.4
         }
       ]
     },
@@ -9463,11 +9463,11 @@
           "dividendAdjustedReturnPct": 25942.05
         },
         {
-          "date": "2026-12-10",
-          "close": 347.87,
-          "adjustedClose": 347.87,
-          "priceReturnPct": 21796.52,
-          "dividendAdjustedReturnPct": 21796.52
+          "date": "2026-12-11",
+          "close": 349.17,
+          "adjustedClose": 349.17,
+          "priceReturnPct": 21878.35,
+          "dividendAdjustedReturnPct": 21878.35
         }
       ]
     },
@@ -9497,7 +9497,7 @@
         {
           "date": "2023-02-01",
           "close": 219.94,
-          "adjustedClose": 213.7641,
+          "adjustedClose": 213.7642,
           "priceReturnPct": -4.46,
           "dividendAdjustedReturnPct": -4.27
         },
@@ -9574,7 +9574,7 @@
         {
           "date": "2024-01-01",
           "close": 273.26,
-          "adjustedClose": 267.1728,
+          "adjustedClose": 267.1727,
           "priceReturnPct": 18.7,
           "dividendAdjustedReturnPct": 19.64
         },
@@ -9672,7 +9672,7 @@
         {
           "date": "2025-03-01",
           "close": 350.46,
-          "adjustedClose": 345.8531,
+          "adjustedClose": 345.853,
           "priceReturnPct": 52.23,
           "dividendAdjustedReturnPct": 54.88
         },
@@ -9686,14 +9686,14 @@
         {
           "date": "2025-05-01",
           "close": 365.19,
-          "adjustedClose": 360.988,
+          "adjustedClose": 360.9879,
           "priceReturnPct": 58.63,
           "dividendAdjustedReturnPct": 61.65
         },
         {
           "date": "2025-06-01",
           "close": 355.05,
-          "adjustedClose": 350.9646,
+          "adjustedClose": 350.9647,
           "priceReturnPct": 54.23,
           "dividendAdjustedReturnPct": 57.17
         },
@@ -9817,11 +9817,11 @@
           "dividendAdjustedReturnPct": 92.0
         },
         {
-          "date": "2026-12-10",
-          "close": 430.51,
-          "adjustedClose": 430.51,
-          "priceReturnPct": 87.01,
-          "dividendAdjustedReturnPct": 92.79
+          "date": "2026-12-11",
+          "close": 429.4,
+          "adjustedClose": 429.4,
+          "priceReturnPct": 86.53,
+          "dividendAdjustedReturnPct": 92.29
         }
       ]
     },
@@ -10871,11 +10871,11 @@
           "dividendAdjustedReturnPct": 12444.87
         },
         {
-          "date": "2026-12-10",
-          "close": 407.45,
-          "adjustedClose": 407.45,
-          "priceReturnPct": 11848.68,
-          "dividendAdjustedReturnPct": 11848.68
+          "date": "2026-12-11",
+          "close": 420.28,
+          "adjustedClose": 420.28,
+          "priceReturnPct": 12224.93,
+          "dividendAdjustedReturnPct": 12224.93
         }
       ]
     },
@@ -10898,982 +10898,982 @@
         {
           "date": "2015-05-01",
           "close": 24.7567,
-          "adjustedClose": 20.195,
+          "adjustedClose": 20.1548,
           "priceReturnPct": 0.0,
           "dividendAdjustedReturnPct": 0.0
         },
         {
           "date": "2015-06-01",
           "close": 23.6433,
-          "adjustedClose": 19.2868,
+          "adjustedClose": 19.2484,
           "priceReturnPct": -4.5,
           "dividendAdjustedReturnPct": -4.5
         },
         {
           "date": "2015-07-01",
           "close": 23.9933,
-          "adjustedClose": 19.5723,
+          "adjustedClose": 19.5334,
           "priceReturnPct": -3.08,
           "dividendAdjustedReturnPct": -3.08
         },
         {
           "date": "2015-08-01",
           "close": 21.5767,
-          "adjustedClose": 17.7212,
+          "adjustedClose": 17.6859,
           "priceReturnPct": -12.85,
           "dividendAdjustedReturnPct": -12.25
         },
         {
           "date": "2015-09-01",
           "close": 21.6133,
-          "adjustedClose": 17.7513,
+          "adjustedClose": 17.7159,
           "priceReturnPct": -12.7,
           "dividendAdjustedReturnPct": -12.1
         },
         {
           "date": "2015-10-01",
           "close": 19.08,
-          "adjustedClose": 15.6706,
+          "adjustedClose": 15.6394,
           "priceReturnPct": -22.93,
           "dividendAdjustedReturnPct": -22.4
         },
         {
           "date": "2015-11-01",
           "close": 19.6133,
-          "adjustedClose": 16.1086,
+          "adjustedClose": 16.0766,
           "priceReturnPct": -20.78,
           "dividendAdjustedReturnPct": -20.23
         },
         {
           "date": "2015-12-01",
           "close": 20.4333,
-          "adjustedClose": 16.9227,
+          "adjustedClose": 16.889,
           "priceReturnPct": -17.46,
           "dividendAdjustedReturnPct": -16.2
         },
         {
           "date": "2016-01-01",
           "close": 22.12,
-          "adjustedClose": 18.3196,
+          "adjustedClose": 18.2831,
           "priceReturnPct": -10.65,
           "dividendAdjustedReturnPct": -9.29
         },
         {
           "date": "2016-02-01",
           "close": 22.1133,
-          "adjustedClose": 18.314,
+          "adjustedClose": 18.2776,
           "priceReturnPct": -10.68,
           "dividendAdjustedReturnPct": -9.31
         },
         {
           "date": "2016-03-01",
           "close": 22.83,
-          "adjustedClose": 19.0476,
+          "adjustedClose": 19.0097,
           "priceReturnPct": -7.78,
           "dividendAdjustedReturnPct": -5.68
         },
         {
           "date": "2016-04-01",
           "close": 22.29,
-          "adjustedClose": 18.597,
+          "adjustedClose": 18.56,
           "priceReturnPct": -9.96,
           "dividendAdjustedReturnPct": -7.91
         },
         {
           "date": "2016-05-01",
           "close": 23.5933,
-          "adjustedClose": 19.8286,
+          "adjustedClose": 19.7891,
           "priceReturnPct": -4.7,
           "dividendAdjustedReturnPct": -1.81
         },
         {
           "date": "2016-06-01",
           "close": 24.34,
-          "adjustedClose": 20.4561,
+          "adjustedClose": 20.4154,
           "priceReturnPct": -1.68,
           "dividendAdjustedReturnPct": 1.29
         },
         {
           "date": "2016-07-01",
           "close": 24.3233,
-          "adjustedClose": 20.4421,
+          "adjustedClose": 20.4014,
           "priceReturnPct": -1.75,
           "dividendAdjustedReturnPct": 1.22
         },
         {
           "date": "2016-08-01",
           "close": 23.8133,
-          "adjustedClose": 20.1504,
+          "adjustedClose": 20.1103,
           "priceReturnPct": -3.81,
           "dividendAdjustedReturnPct": -0.22
         },
         {
           "date": "2016-09-01",
           "close": 24.04,
-          "adjustedClose": 20.3422,
+          "adjustedClose": 20.3018,
           "priceReturnPct": -2.89,
           "dividendAdjustedReturnPct": 0.73
         },
         {
           "date": "2016-10-01",
           "close": 23.34,
-          "adjustedClose": 19.7499,
+          "adjustedClose": 19.7106,
           "priceReturnPct": -5.72,
           "dividendAdjustedReturnPct": -2.2
         },
         {
           "date": "2016-11-01",
           "close": 23.4767,
-          "adjustedClose": 19.8656,
+          "adjustedClose": 19.826,
           "priceReturnPct": -5.17,
           "dividendAdjustedReturnPct": -1.63
         },
         {
           "date": "2016-12-01",
           "close": 23.04,
-          "adjustedClose": 19.6356,
+          "adjustedClose": 19.5965,
           "priceReturnPct": -6.93,
           "dividendAdjustedReturnPct": -2.77
         },
         {
           "date": "2017-01-01",
           "close": 22.2467,
-          "adjustedClose": 18.9595,
+          "adjustedClose": 18.9218,
           "priceReturnPct": -10.14,
           "dividendAdjustedReturnPct": -6.12
         },
         {
           "date": "2017-02-01",
           "close": 23.6433,
-          "adjustedClose": 20.1498,
+          "adjustedClose": 20.1097,
           "priceReturnPct": -4.5,
           "dividendAdjustedReturnPct": -0.22
         },
         {
           "date": "2017-03-01",
           "close": 24.0267,
-          "adjustedClose": 20.627,
+          "adjustedClose": 20.586,
           "priceReturnPct": -2.95,
           "dividendAdjustedReturnPct": 2.14
         },
         {
           "date": "2017-04-01",
           "close": 25.06,
-          "adjustedClose": 21.5142,
+          "adjustedClose": 21.4713,
           "priceReturnPct": 1.23,
           "dividendAdjustedReturnPct": 6.53
         },
         {
           "date": "2017-05-01",
           "close": 26.2,
-          "adjustedClose": 22.6434,
+          "adjustedClose": 22.5983,
           "priceReturnPct": 5.83,
           "dividendAdjustedReturnPct": 12.12
         },
         {
           "date": "2017-06-01",
           "close": 25.2267,
-          "adjustedClose": 21.8022,
+          "adjustedClose": 21.7588,
           "priceReturnPct": 1.9,
           "dividendAdjustedReturnPct": 7.96
         },
         {
           "date": "2017-07-01",
           "close": 26.6633,
-          "adjustedClose": 23.0438,
+          "adjustedClose": 22.998,
           "priceReturnPct": 7.7,
           "dividendAdjustedReturnPct": 14.11
         },
         {
           "date": "2017-08-01",
           "close": 26.0233,
-          "adjustedClose": 22.6322,
+          "adjustedClose": 22.5871,
           "priceReturnPct": 5.12,
           "dividendAdjustedReturnPct": 12.07
         },
         {
           "date": "2017-09-01",
           "close": 26.0467,
-          "adjustedClose": 22.6525,
+          "adjustedClose": 22.6074,
           "priceReturnPct": 5.21,
           "dividendAdjustedReturnPct": 12.17
         },
         {
           "date": "2017-10-01",
           "close": 29.1033,
-          "adjustedClose": 25.3108,
+          "adjustedClose": 25.2604,
           "priceReturnPct": 17.56,
           "dividendAdjustedReturnPct": 25.33
         },
         {
           "date": "2017-11-01",
           "close": 32.41,
-          "adjustedClose": 28.1866,
+          "adjustedClose": 28.1305,
           "priceReturnPct": 30.91,
           "dividendAdjustedReturnPct": 39.57
         },
         {
           "date": "2017-12-01",
           "close": 32.9167,
-          "adjustedClose": 28.7781,
+          "adjustedClose": 28.7208,
           "priceReturnPct": 32.96,
           "dividendAdjustedReturnPct": 42.5
         },
         {
           "date": "2018-01-01",
           "close": 35.5333,
-          "adjustedClose": 31.0658,
+          "adjustedClose": 31.0039,
           "priceReturnPct": 43.53,
           "dividendAdjustedReturnPct": 53.83
         },
         {
           "date": "2018-02-01",
           "close": 30.0033,
-          "adjustedClose": 26.231,
+          "adjustedClose": 26.1788,
           "priceReturnPct": 21.19,
           "dividendAdjustedReturnPct": 29.89
         },
         {
           "date": "2018-03-01",
           "close": 29.6567,
-          "adjustedClose": 26.0825,
+          "adjustedClose": 26.0306,
           "priceReturnPct": 19.79,
           "dividendAdjustedReturnPct": 29.15
         },
         {
           "date": "2018-04-01",
           "close": 29.4867,
-          "adjustedClose": 25.933,
+          "adjustedClose": 25.8814,
           "priceReturnPct": 19.11,
           "dividendAdjustedReturnPct": 28.41
         },
         {
           "date": "2018-05-01",
           "close": 27.5133,
-          "adjustedClose": 24.3499,
+          "adjustedClose": 24.3015,
           "priceReturnPct": 11.13,
           "dividendAdjustedReturnPct": 20.57
         },
         {
           "date": "2018-06-01",
           "close": 28.55,
-          "adjustedClose": 25.2674,
+          "adjustedClose": 25.2172,
           "priceReturnPct": 15.32,
           "dividendAdjustedReturnPct": 25.12
         },
         {
           "date": "2018-07-01",
           "close": 29.7433,
-          "adjustedClose": 26.3236,
+          "adjustedClose": 26.2712,
           "priceReturnPct": 20.14,
           "dividendAdjustedReturnPct": 30.35
         },
         {
           "date": "2018-08-01",
           "close": 31.9533,
-          "adjustedClose": 28.4437,
+          "adjustedClose": 28.3871,
           "priceReturnPct": 29.07,
           "dividendAdjustedReturnPct": 40.85
         },
         {
           "date": "2018-09-01",
           "close": 31.3033,
-          "adjustedClose": 27.8651,
+          "adjustedClose": 27.8097,
           "priceReturnPct": 26.44,
           "dividendAdjustedReturnPct": 37.98
         },
         {
           "date": "2018-10-01",
           "close": 33.4267,
-          "adjustedClose": 29.7552,
+          "adjustedClose": 29.696,
           "priceReturnPct": 35.02,
           "dividendAdjustedReturnPct": 47.34
         },
         {
           "date": "2018-11-01",
           "close": 32.55,
-          "adjustedClose": 28.9748,
+          "adjustedClose": 28.9172,
           "priceReturnPct": 31.48,
           "dividendAdjustedReturnPct": 43.48
         },
         {
           "date": "2018-12-01",
           "close": 31.05,
-          "adjustedClose": 27.7904,
+          "adjustedClose": 27.7351,
           "priceReturnPct": 25.42,
           "dividendAdjustedReturnPct": 37.61
         },
         {
           "date": "2019-01-01",
           "close": 31.9433,
-          "adjustedClose": 28.59,
+          "adjustedClose": 28.5331,
           "priceReturnPct": 29.03,
           "dividendAdjustedReturnPct": 41.57
         },
         {
           "date": "2019-02-01",
           "close": 32.9967,
-          "adjustedClose": 29.5327,
+          "adjustedClose": 29.474,
           "priceReturnPct": 33.28,
           "dividendAdjustedReturnPct": 46.24
         },
         {
           "date": "2019-03-01",
           "close": 32.51,
-          "adjustedClose": 29.2537,
+          "adjustedClose": 29.1955,
           "priceReturnPct": 31.32,
           "dividendAdjustedReturnPct": 44.86
         },
         {
           "date": "2019-04-01",
           "close": 34.28,
-          "adjustedClose": 30.8464,
+          "adjustedClose": 30.785,
           "priceReturnPct": 38.47,
           "dividendAdjustedReturnPct": 52.74
         },
         {
           "date": "2019-05-01",
           "close": 33.8133,
-          "adjustedClose": 30.5881,
+          "adjustedClose": 30.5273,
           "priceReturnPct": 36.58,
           "dividendAdjustedReturnPct": 51.46
         },
         {
           "date": "2019-06-01",
           "close": 36.83,
-          "adjustedClose": 33.3171,
+          "adjustedClose": 33.2508,
           "priceReturnPct": 48.77,
           "dividendAdjustedReturnPct": 64.98
         },
         {
           "date": "2019-07-01",
           "close": 36.7933,
-          "adjustedClose": 33.2839,
+          "adjustedClose": 33.2177,
           "priceReturnPct": 48.62,
           "dividendAdjustedReturnPct": 64.81
         },
         {
           "date": "2019-08-01",
           "close": 38.0867,
-          "adjustedClose": 34.6235,
+          "adjustedClose": 34.5546,
           "priceReturnPct": 53.84,
           "dividendAdjustedReturnPct": 71.45
         },
         {
           "date": "2019-09-01",
           "close": 39.56,
-          "adjustedClose": 35.9628,
+          "adjustedClose": 35.8913,
           "priceReturnPct": 59.8,
           "dividendAdjustedReturnPct": 78.08
         },
         {
           "date": "2019-10-01",
           "close": 39.0867,
-          "adjustedClose": 35.5325,
+          "adjustedClose": 35.4618,
           "priceReturnPct": 57.88,
           "dividendAdjustedReturnPct": 75.95
         },
         {
           "date": "2019-11-01",
           "close": 39.6967,
-          "adjustedClose": 36.0871,
+          "adjustedClose": 36.0153,
           "priceReturnPct": 60.35,
           "dividendAdjustedReturnPct": 78.69
         },
         {
           "date": "2019-12-01",
           "close": 39.6133,
-          "adjustedClose": 36.1728,
+          "adjustedClose": 36.1009,
           "priceReturnPct": 60.01,
           "dividendAdjustedReturnPct": 79.12
         },
         {
           "date": "2020-01-01",
           "close": 38.1633,
-          "adjustedClose": 34.8488,
+          "adjustedClose": 34.7794,
           "priceReturnPct": 54.15,
           "dividendAdjustedReturnPct": 72.56
         },
         {
           "date": "2020-02-01",
           "close": 35.8933,
-          "adjustedClose": 32.7759,
+          "adjustedClose": 32.7107,
           "priceReturnPct": 44.98,
           "dividendAdjustedReturnPct": 62.3
         },
         {
           "date": "2020-03-01",
           "close": 37.8733,
-          "adjustedClose": 34.737,
+          "adjustedClose": 34.6679,
           "priceReturnPct": 52.98,
           "dividendAdjustedReturnPct": 72.01
         },
         {
           "date": "2020-04-01",
           "close": 40.5167,
-          "adjustedClose": 37.1614,
+          "adjustedClose": 37.0875,
           "priceReturnPct": 63.66,
           "dividendAdjustedReturnPct": 84.01
         },
         {
           "date": "2020-05-01",
           "close": 41.3533,
-          "adjustedClose": 38.0956,
+          "adjustedClose": 38.0198,
           "priceReturnPct": 67.04,
           "dividendAdjustedReturnPct": 88.64
         },
         {
           "date": "2020-06-01",
           "close": 39.9267,
-          "adjustedClose": 36.7814,
+          "adjustedClose": 36.7082,
           "priceReturnPct": 61.28,
           "dividendAdjustedReturnPct": 82.13
         },
         {
           "date": "2020-07-01",
           "close": 43.1333,
-          "adjustedClose": 39.7354,
+          "adjustedClose": 39.6564,
           "priceReturnPct": 74.23,
           "dividendAdjustedReturnPct": 96.76
         },
         {
           "date": "2020-08-01",
           "close": 46.2833,
-          "adjustedClose": 42.8126,
+          "adjustedClose": 42.7274,
           "priceReturnPct": 86.95,
           "dividendAdjustedReturnPct": 112.0
         },
         {
           "date": "2020-09-01",
           "close": 46.6367,
-          "adjustedClose": 43.1394,
+          "adjustedClose": 43.0536,
           "priceReturnPct": 88.38,
           "dividendAdjustedReturnPct": 113.61
         },
         {
           "date": "2020-10-01",
           "close": 46.25,
-          "adjustedClose": 42.7817,
+          "adjustedClose": 42.6966,
           "priceReturnPct": 86.82,
           "dividendAdjustedReturnPct": 111.84
         },
         {
           "date": "2020-11-01",
           "close": 50.93,
-          "adjustedClose": 47.1108,
+          "adjustedClose": 47.017,
           "priceReturnPct": 105.72,
           "dividendAdjustedReturnPct": 133.28
         },
         {
           "date": "2020-12-01",
           "close": 48.05,
-          "adjustedClose": 44.6092,
+          "adjustedClose": 44.5205,
           "priceReturnPct": 94.09,
           "dividendAdjustedReturnPct": 120.89
         },
         {
           "date": "2021-01-01",
           "close": 46.83,
-          "adjustedClose": 43.4766,
+          "adjustedClose": 43.3901,
           "priceReturnPct": 89.16,
           "dividendAdjustedReturnPct": 115.28
         },
         {
           "date": "2021-02-01",
           "close": 43.3067,
-          "adjustedClose": 40.2056,
+          "adjustedClose": 40.1255,
           "priceReturnPct": 74.93,
           "dividendAdjustedReturnPct": 99.09
         },
         {
           "date": "2021-03-01",
           "close": 45.2767,
-          "adjustedClose": 42.21,
+          "adjustedClose": 42.126,
           "priceReturnPct": 82.89,
           "dividendAdjustedReturnPct": 109.01
         },
         {
           "date": "2021-04-01",
           "close": 46.6367,
-          "adjustedClose": 43.4779,
+          "adjustedClose": 43.3913,
           "priceReturnPct": 88.38,
           "dividendAdjustedReturnPct": 115.29
         },
         {
           "date": "2021-05-01",
           "close": 47.3433,
-          "adjustedClose": 44.31,
+          "adjustedClose": 44.2218,
           "priceReturnPct": 91.23,
           "dividendAdjustedReturnPct": 119.41
         },
         {
           "date": "2021-06-01",
           "close": 47.0067,
-          "adjustedClose": 43.9949,
+          "adjustedClose": 43.9074,
           "priceReturnPct": 89.87,
           "dividendAdjustedReturnPct": 117.85
         },
         {
           "date": "2021-07-01",
           "close": 47.5167,
-          "adjustedClose": 44.4722,
+          "adjustedClose": 44.3837,
           "priceReturnPct": 91.93,
           "dividendAdjustedReturnPct": 120.21
         },
         {
           "date": "2021-08-01",
           "close": 49.3667,
-          "adjustedClose": 46.3737,
+          "adjustedClose": 46.2814,
           "priceReturnPct": 99.41,
           "dividendAdjustedReturnPct": 129.63
         },
         {
           "date": "2021-09-01",
           "close": 46.46,
-          "adjustedClose": 43.6433,
+          "adjustedClose": 43.5564,
           "priceReturnPct": 87.67,
           "dividendAdjustedReturnPct": 116.11
         },
         {
           "date": "2021-10-01",
           "close": 49.8067,
-          "adjustedClose": 46.7871,
+          "adjustedClose": 46.6939,
           "priceReturnPct": 101.18,
           "dividendAdjustedReturnPct": 131.68
         },
         {
           "date": "2021-11-01",
           "close": 46.8767,
-          "adjustedClose": 44.0347,
+          "adjustedClose": 43.9471,
           "priceReturnPct": 89.35,
           "dividendAdjustedReturnPct": 118.05
         },
         {
           "date": "2021-12-01",
           "close": 48.23,
-          "adjustedClose": 45.4884,
+          "adjustedClose": 45.3979,
           "priceReturnPct": 94.82,
           "dividendAdjustedReturnPct": 125.25
         },
         {
           "date": "2022-01-01",
           "close": 46.6033,
-          "adjustedClose": 43.9542,
+          "adjustedClose": 43.8667,
           "priceReturnPct": 88.25,
           "dividendAdjustedReturnPct": 117.65
         },
         {
           "date": "2022-02-01",
           "close": 45.0533,
-          "adjustedClose": 42.4923,
+          "adjustedClose": 42.4077,
           "priceReturnPct": 81.98,
           "dividendAdjustedReturnPct": 110.41
         },
         {
           "date": "2022-03-01",
           "close": 49.64,
-          "adjustedClose": 46.9993,
+          "adjustedClose": 46.9058,
           "priceReturnPct": 100.51,
           "dividendAdjustedReturnPct": 132.73
         },
         {
           "date": "2022-04-01",
           "close": 50.9967,
-          "adjustedClose": 48.2838,
+          "adjustedClose": 48.1877,
           "priceReturnPct": 105.99,
           "dividendAdjustedReturnPct": 139.09
         },
         {
           "date": "2022-05-01",
           "close": 42.8767,
-          "adjustedClose": 40.7433,
+          "adjustedClose": 40.6622,
           "priceReturnPct": 73.19,
           "dividendAdjustedReturnPct": 101.75
         },
         {
           "date": "2022-06-01",
           "close": 40.5267,
-          "adjustedClose": 38.5103,
+          "adjustedClose": 38.4336,
           "priceReturnPct": 63.7,
           "dividendAdjustedReturnPct": 90.69
         },
         {
           "date": "2022-07-01",
           "close": 44.0167,
-          "adjustedClose": 41.8266,
+          "adjustedClose": 41.7434,
           "priceReturnPct": 77.8,
           "dividendAdjustedReturnPct": 107.11
         },
         {
           "date": "2022-08-01",
           "close": 44.1833,
-          "adjustedClose": 42.1678,
+          "adjustedClose": 42.0839,
           "priceReturnPct": 78.47,
           "dividendAdjustedReturnPct": 108.8
         },
         {
           "date": "2022-09-01",
           "close": 43.2333,
-          "adjustedClose": 41.2612,
+          "adjustedClose": 41.1791,
           "priceReturnPct": 74.63,
           "dividendAdjustedReturnPct": 104.31
         },
         {
           "date": "2022-10-01",
           "close": 47.4433,
-          "adjustedClose": 45.2791,
+          "adjustedClose": 45.189,
           "priceReturnPct": 91.64,
           "dividendAdjustedReturnPct": 124.21
         },
         {
           "date": "2022-11-01",
           "close": 50.8067,
-          "adjustedClose": 48.489,
+          "adjustedClose": 48.3926,
           "priceReturnPct": 105.22,
           "dividendAdjustedReturnPct": 140.1
         },
         {
           "date": "2022-12-01",
           "close": 47.2633,
-          "adjustedClose": 45.2774,
+          "adjustedClose": 45.1873,
           "priceReturnPct": 90.91,
           "dividendAdjustedReturnPct": 124.2
         },
         {
           "date": "2023-01-01",
           "close": 47.9567,
-          "adjustedClose": 45.9416,
+          "adjustedClose": 45.8502,
           "priceReturnPct": 93.71,
           "dividendAdjustedReturnPct": 127.49
         },
         {
           "date": "2023-02-01",
           "close": 47.3767,
-          "adjustedClose": 45.386,
+          "adjustedClose": 45.2956,
           "priceReturnPct": 91.37,
           "dividendAdjustedReturnPct": 124.74
         },
         {
           "date": "2023-03-01",
           "close": 49.15,
-          "adjustedClose": 47.2778,
+          "adjustedClose": 47.1837,
           "priceReturnPct": 98.53,
           "dividendAdjustedReturnPct": 134.11
         },
         {
           "date": "2023-04-01",
           "close": 50.3233,
-          "adjustedClose": 48.4064,
+          "adjustedClose": 48.3101,
           "priceReturnPct": 103.27,
-          "dividendAdjustedReturnPct": 139.69
+          "dividendAdjustedReturnPct": 139.7
         },
         {
           "date": "2023-05-01",
           "close": 48.9567,
-          "adjustedClose": 47.2707,
+          "adjustedClose": 47.1766,
           "priceReturnPct": 97.75,
           "dividendAdjustedReturnPct": 134.07
         },
         {
           "date": "2023-06-01",
           "close": 52.3933,
-          "adjustedClose": 50.589,
+          "adjustedClose": 50.4883,
           "priceReturnPct": 111.63,
           "dividendAdjustedReturnPct": 150.5
         },
         {
           "date": "2023-07-01",
           "close": 53.2867,
-          "adjustedClose": 51.4516,
+          "adjustedClose": 51.3492,
           "priceReturnPct": 115.24,
           "dividendAdjustedReturnPct": 154.77
         },
         {
           "date": "2023-08-01",
           "close": 54.2033,
-          "adjustedClose": 52.5227,
+          "adjustedClose": 52.4182,
           "priceReturnPct": 118.94,
           "dividendAdjustedReturnPct": 160.08
         },
         {
           "date": "2023-09-01",
           "close": 53.31,
-          "adjustedClose": 51.6571,
+          "adjustedClose": 51.5543,
           "priceReturnPct": 115.34,
           "dividendAdjustedReturnPct": 155.79
         },
         {
           "date": "2023-10-01",
           "close": 54.47,
-          "adjustedClose": 52.7811,
+          "adjustedClose": 52.6761,
           "priceReturnPct": 120.02,
           "dividendAdjustedReturnPct": 161.36
         },
         {
           "date": "2023-11-01",
           "close": 51.8967,
-          "adjustedClose": 50.2876,
+          "adjustedClose": 50.1875,
           "priceReturnPct": 109.63,
           "dividendAdjustedReturnPct": 149.01
         },
         {
           "date": "2023-12-01",
           "close": 52.55,
-          "adjustedClose": 51.1098,
+          "adjustedClose": 51.0081,
           "priceReturnPct": 112.27,
           "dividendAdjustedReturnPct": 153.08
         },
         {
           "date": "2024-01-01",
           "close": 55.0833,
-          "adjustedClose": 53.5737,
+          "adjustedClose": 53.4671,
           "priceReturnPct": 122.5,
           "dividendAdjustedReturnPct": 165.28
         },
         {
           "date": "2024-02-01",
           "close": 58.61,
-          "adjustedClose": 57.0037,
+          "adjustedClose": 56.8903,
           "priceReturnPct": 136.74,
           "dividendAdjustedReturnPct": 182.27
         },
         {
           "date": "2024-03-01",
           "close": 60.17,
-          "adjustedClose": 58.7202,
+          "adjustedClose": 58.6034,
           "priceReturnPct": 143.05,
           "dividendAdjustedReturnPct": 190.77
         },
         {
           "date": "2024-04-01",
           "close": 59.35,
-          "adjustedClose": 57.92,
+          "adjustedClose": 57.8047,
           "priceReturnPct": 139.73,
           "dividendAdjustedReturnPct": 186.8
         },
         {
           "date": "2024-05-01",
           "close": 65.76,
-          "adjustedClose": 64.3977,
+          "adjustedClose": 64.2695,
           "priceReturnPct": 165.63,
           "dividendAdjustedReturnPct": 218.88
         },
         {
           "date": "2024-06-01",
           "close": 67.71,
-          "adjustedClose": 66.3073,
+          "adjustedClose": 66.1754,
           "priceReturnPct": 173.5,
           "dividendAdjustedReturnPct": 228.34
         },
         {
           "date": "2024-07-01",
           "close": 68.64,
-          "adjustedClose": 67.218,
+          "adjustedClose": 67.0843,
           "priceReturnPct": 177.26,
-          "dividendAdjustedReturnPct": 232.84
+          "dividendAdjustedReturnPct": 232.85
         },
         {
           "date": "2024-08-01",
           "close": 77.23,
-          "adjustedClose": 75.8457,
+          "adjustedClose": 75.6947,
           "priceReturnPct": 211.96,
           "dividendAdjustedReturnPct": 275.57
         },
         {
           "date": "2024-09-01",
           "close": 80.75,
-          "adjustedClose": 79.3026,
+          "adjustedClose": 79.1448,
           "priceReturnPct": 226.17,
           "dividendAdjustedReturnPct": 292.68
         },
         {
           "date": "2024-10-01",
           "close": 81.95,
-          "adjustedClose": 80.481,
+          "adjustedClose": 80.3209,
           "priceReturnPct": 231.02,
           "dividendAdjustedReturnPct": 298.52
         },
         {
           "date": "2024-11-01",
           "close": 92.5,
-          "adjustedClose": 90.842,
+          "adjustedClose": 90.6612,
           "priceReturnPct": 273.64,
           "dividendAdjustedReturnPct": 349.82
         },
         {
           "date": "2024-12-01",
           "close": 90.35,
-          "adjustedClose": 88.9271,
+          "adjustedClose": 88.7501,
           "priceReturnPct": 264.95,
           "dividendAdjustedReturnPct": 340.34
         },
         {
           "date": "2025-01-01",
           "close": 98.16,
-          "adjustedClose": 96.6141,
+          "adjustedClose": 96.4218,
           "priceReturnPct": 296.5,
           "dividendAdjustedReturnPct": 378.41
         },
         {
           "date": "2025-02-01",
           "close": 98.61,
-          "adjustedClose": 97.057,
+          "adjustedClose": 96.8638,
           "priceReturnPct": 298.32,
           "dividendAdjustedReturnPct": 380.6
         },
         {
           "date": "2025-03-01",
           "close": 87.79,
-          "adjustedClose": 86.6447,
+          "adjustedClose": 86.4723,
           "priceReturnPct": 254.61,
           "dividendAdjustedReturnPct": 329.04
         },
         {
           "date": "2025-04-01",
           "close": 97.25,
-          "adjustedClose": 95.9813,
+          "adjustedClose": 95.7903,
           "priceReturnPct": 292.82,
           "dividendAdjustedReturnPct": 375.27
         },
         {
           "date": "2025-05-01",
           "close": 98.72,
-          "adjustedClose": 97.6676,
+          "adjustedClose": 97.4733,
           "priceReturnPct": 298.76,
           "dividendAdjustedReturnPct": 383.62
         },
         {
           "date": "2025-06-01",
           "close": 97.78,
-          "adjustedClose": 96.7377,
+          "adjustedClose": 96.5452,
           "priceReturnPct": 294.96,
           "dividendAdjustedReturnPct": 379.02
         },
         {
           "date": "2025-07-01",
           "close": 97.98,
-          "adjustedClose": 96.9355,
+          "adjustedClose": 96.7426,
           "priceReturnPct": 295.77,
           "dividendAdjustedReturnPct": 380.0
         },
         {
           "date": "2025-08-01",
           "close": 96.98,
-          "adjustedClose": 96.1703,
+          "adjustedClose": 95.9789,
           "priceReturnPct": 291.73,
           "dividendAdjustedReturnPct": 376.21
         },
         {
           "date": "2025-09-01",
           "close": 103.06,
-          "adjustedClose": 102.1995,
+          "adjustedClose": 101.9961,
           "priceReturnPct": 316.29,
           "dividendAdjustedReturnPct": 406.06
         },
         {
           "date": "2025-10-01",
           "close": 101.18,
-          "adjustedClose": 100.3352,
+          "adjustedClose": 100.1356,
           "priceReturnPct": 308.7,
           "dividendAdjustedReturnPct": 396.83
         },
         {
           "date": "2025-11-01",
           "close": 110.51,
-          "adjustedClose": 109.5873,
+          "adjustedClose": 109.3692,
           "priceReturnPct": 346.38,
           "dividendAdjustedReturnPct": 442.65
         },
         {
           "date": "2025-12-01",
           "close": 111.41,
-          "adjustedClose": 110.705,
+          "adjustedClose": 110.4847,
           "priceReturnPct": 350.02,
           "dividendAdjustedReturnPct": 448.18
         },
         {
           "date": "2026-01-01",
           "close": 119.14,
-          "adjustedClose": 118.3861,
+          "adjustedClose": 118.1505,
           "priceReturnPct": 381.24,
-          "dividendAdjustedReturnPct": 486.21
+          "dividendAdjustedReturnPct": 486.22
         },
         {
           "date": "2026-02-01",
           "close": 127.95,
-          "adjustedClose": 127.1404,
+          "adjustedClose": 126.8873,
           "priceReturnPct": 416.83,
           "dividendAdjustedReturnPct": 529.56
         },
         {
           "date": "2026-03-01",
           "close": 124.28,
-          "adjustedClose": 123.747,
+          "adjustedClose": 123.5008,
           "priceReturnPct": 402.01,
           "dividendAdjustedReturnPct": 512.76
         },
         {
           "date": "2026-04-01",
           "close": 131.93,
-          "adjustedClose": 131.3642,
+          "adjustedClose": 131.1028,
           "priceReturnPct": 432.91,
           "dividendAdjustedReturnPct": 550.48
         },
         {
           "date": "2026-05-01",
           "close": 115.75,
-          "adjustedClose": 115.4736,
+          "adjustedClose": 115.2438,
           "priceReturnPct": 367.55,
           "dividendAdjustedReturnPct": 471.79
         },
         {
           "date": "2026-06-01",
           "close": 113.26,
-          "adjustedClose": 112.9895,
+          "adjustedClose": 112.7646,
           "priceReturnPct": 357.49,
           "dividendAdjustedReturnPct": 459.49
         },
         {
           "date": "2026-07-01",
           "close": 111.2,
-          "adjustedClose": 110.9344,
+          "adjustedClose": 110.7137,
           "priceReturnPct": 349.17,
           "dividendAdjustedReturnPct": 449.32
         },
         {
           "date": "2026-08-01",
           "close": 104.87,
-          "adjustedClose": 104.87,
+          "adjustedClose": 104.6613,
           "priceReturnPct": 323.6,
           "dividendAdjustedReturnPct": 419.29
         },
         {
           "date": "2026-09-01",
           "close": 103.92,
-          "adjustedClose": 103.92,
+          "adjustedClose": 103.7132,
           "priceReturnPct": 319.77,
           "dividendAdjustedReturnPct": 414.58
         },
         {
           "date": "2026-10-01",
           "close": 123.51,
-          "adjustedClose": 123.51,
+          "adjustedClose": 123.2642,
           "priceReturnPct": 398.9,
           "dividendAdjustedReturnPct": 511.59
         },
         {
           "date": "2026-11-01",
           "close": 130.03,
-          "adjustedClose": 130.03,
+          "adjustedClose": 129.7712,
           "priceReturnPct": 425.23,
           "dividendAdjustedReturnPct": 543.87
         },
         {
-          "date": "2026-12-10",
-          "close": 124.62,
-          "adjustedClose": 124.62,
-          "priceReturnPct": 403.38,
-          "dividendAdjustedReturnPct": 517.08
+          "date": "2026-12-11",
+          "close": 124.17,
+          "adjustedClose": 124.17,
+          "priceReturnPct": 401.56,
+          "dividendAdjustedReturnPct": 516.08
         }
       ]
     }
