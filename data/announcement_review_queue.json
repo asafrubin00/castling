@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-11T00:42:17.090825+00:00",
+  "updatedAt": "2026-12-12T00:50:37.230201+00:00",
   "candidates": [
+    {
+      "id": "mtln-da2d2ed9e481d71c",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/c2tpxrdn/10-12-2026pdmr-notification_kilteo_lse.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-12T00:50:37.230201+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
+    {
+      "id": "stan-4d184fbb32b769d2",
+      "ticker": "STAN",
+      "companyName": "Standard Chartered",
+      "title": "Standard Chartered Outlook 2027: Rebalancing for mid-cycle",
+      "url": "https://www.sc.com/en/press-release/standard-chartered-outlook-2027-rebalancing-for-mid-cycle",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-12T00:50:37.230201+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "expn-276ea1ddca89e8c1",
       "ticker": "EXPN",
