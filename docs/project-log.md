@@ -1,5 +1,12 @@
 # Project log
 
+## Weekly US evidence batch, 14 December 2026
+
+- ISO week 51: NVIDIA and AMD only; zero targeted searches and six official documents. NVIDIA's current management page and reinstatement 8-K reconfirm Huang as CEO from 22 November; the issuer release confirms Jones remains Chair. The new 9 December 8-K is compensation-related, not a further appointment. AMD's current biography confirms Su holds both roles; its new 8-K concerns President/CTO Papermaster and Norrod's planned retirement, not a CEO/Chair change.
+- Released NVIDIA's previously quarantined, substantive 30 November review: the saved catalog now dates to 12 December and no longer rejects that genuine earlier review. Preserved 30 November as reviewedAt, separately recorded today's partial review attempt, retained Kress's completed interim period, and restarted Huang's tenure rather than merging founder service. Subsequent filings still leave both NVIDIA roles review-required. No timestamp or test was fabricated or bypassed.
+- AMD remains pending with its original review date: current names are confirmed, but neither historical appointment document was reread within the cap. NVIDIA's original Chair appointment document also awaits a fresh reread before another complete review. No further sources or companies researched. No UK, scoring, design, proxy-voting or turnover changes.
+- Validation: all 19 US tests, both US builders and the production build passed. Only NVIDIA and AMD evidence inputs changed; generated US outputs retain conservative review-required flags. No discovery timestamp was changed and no deployment polling was performed.
+
 ## Weekly UK evidence batch, 8 December 2026
 
 - Reviewed Kingfisher and JD Sports only, using two targeted searches and six official documents. Rechecked Thierry Garnier's current Kingfisher CEO role (September 2019, month precision) and Claudia Arney's Chair role (20 June 2024); the existing leadership page's November 2018 date is Board membership, not her Chair start.

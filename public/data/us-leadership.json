@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-12T06:03:04.164962+00:00",
-    "asOfDate": "2026-12-12",
+    "generatedAt": "2026-12-14T09:05:47.816102+00:00",
+    "asOfDate": "2026-12-14",
     "filingsGeneratedAt": "2026-12-12T06:03:04.117375+00:00",
     "reviewPolicyDays": 30,
     "universeCount": 100,
@@ -384,21 +384,21 @@
       ],
       "currentSourceUrls": [
         "https://investor.nvidia.com/governance/management-team/default.aspx",
-        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/"
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
       ],
       "roles": {
         "ceo": {
-          "name": "Colette M. Kress",
-          "title": "Interim Chief Executive Officer",
-          "startDate": "2026-11-11",
-          "interim": true,
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
-          "note": "Permanent CEO search underway. The filing gives 11 November as the effective date, preceding the 12 November announcement.",
+          "name": "Jensen Huang",
+          "title": "President and Chief Executive Officer",
+          "startDate": "2026-11-22",
+          "interim": false,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+          "note": "SEC filing identifies Jen-Hsun Huang and gives an effective reinstatement date of 22 November, before the 23 November issuer announcement. This is a new, interrupted tenure; prior founder service must not be merged.",
           "datePrecision": "day",
-          "chartStartDate": "2026-11-11",
+          "chartStartDate": "2026-11-22",
           "tenureYears": 0.1,
-          "reviewedAt": "2026-11-19",
-          "reviewDue": "2026-12-19",
+          "reviewedAt": "2026-11-30",
+          "reviewDue": "2026-12-30",
           "status": "review-required",
           "reviewReasons": [
             "New officer/director or proxy filing requires review"
@@ -414,17 +414,6 @@
               ],
               "accession": "0001045810-26-000100",
               "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
-            },
-            {
-              "status": "pending-review",
-              "form": "8-K",
-              "filedDate": "2026-11-23",
-              "reportDate": "2026-11-22",
-              "items": [
-                "5.02"
-              ],
-              "accession": "0001045810-26-000090",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
             }
           ]
         },
@@ -437,8 +426,8 @@
           "datePrecision": "day",
           "chartStartDate": "2026-11-11",
           "tenureYears": 0.1,
-          "reviewedAt": "2026-11-19",
-          "reviewDue": "2026-12-19",
+          "reviewedAt": "2026-11-30",
+          "reviewDue": "2026-12-30",
           "status": "review-required",
           "reviewReasons": [
             "New officer/director or proxy filing requires review"
@@ -454,17 +443,6 @@
               ],
               "accession": "0001045810-26-000100",
               "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
-            },
-            {
-              "status": "pending-review",
-              "form": "8-K",
-              "filedDate": "2026-11-23",
-              "reportDate": "2026-11-22",
-              "items": [
-                "5.02"
-              ],
-              "accession": "0001045810-26-000090",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
             }
           ]
         }
@@ -552,7 +530,7 @@
           "note": "Continuous board-chair service dates to founding in 1994. The executive-chair title changed in 2021 without restarting Chair tenure. Stock history begins at the 1997 listing.",
           "datePrecision": "year",
           "chartStartDate": "1995-01-01",
-          "tenureYears": 31.9,
+          "tenureYears": 32.0,
           "reviewedAt": "2026-11-19",
           "reviewDue": "2026-12-19",
           "status": "verified",

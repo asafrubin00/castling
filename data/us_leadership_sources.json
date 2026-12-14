@@ -18,12 +18,16 @@
       }
     },
     {
-      "ticker": "NVDA", "cik": "0001045810", "reviewedAt": "2026-11-19",
-      "currentSourceUrls": ["https://investor.nvidia.com/governance/management-team/default.aspx", "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/"],
+      "ticker": "NVDA", "cik": "0001045810", "reviewedAt": "2026-11-30",
+      "currentSourceUrls": ["https://investor.nvidia.com/governance/management-team/default.aspx", "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"],
+      "lastReviewAttemptAt": "2026-12-14",
+      "reviewNote": "Published the substantive 30 November review previously held for catalog/test-date reconciliation; the saved catalog now postdates that actual review. This is not a new 14 December verification. On 14 December the current management page and reinstatement filing reconfirm Huang, and the issuer release confirms Jones remains Chair. The 9 December Item 5.02 concerns compensation, not another appointment. The original Chair appointment document was not reread within the six-document cap, so do not renew reviewedAt. Newer filings conservatively keep both roles review-required.",
+      "previousRoles": [{"role": "ceo", "name": "Colette M. Kress", "title": "Interim Chief Executive Officer", "startDate": "2026-11-11", "endDate": "2026-11-22", "interim": true, "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm", "completionSourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"}],
       "pendingReview": {
         "attemptedAt": "2026-11-30",
-        "status": "publication-blocked",
-        "reason": "Both current roles were substantively checked, but test_repository_evidence_matches_current_roster evaluates the input against the saved filing catalog's 27 November date, rejecting a genuine 30 November review as future-dated. Do not falsify the catalog timestamp or bypass the test. The proposed correction remains pending until catalog/test-date reconciliation; original reviewedAt is unchanged.",
+        "status": "published",
+        "publishedAt": "2026-12-14",
+        "reason": "The saved filing catalog is now dated 12 December, after the substantive 30 November review. Publish that original review without backdating today's attempt or fabricating discovery. Subsequent filings still require a fresh complete review; reviewedAt remains the actual 30 November substantive review date.",
         "proposedRoles": {
           "ceo": {"name": "Jensen Huang", "title": "President and Chief Executive Officer", "startDate": "2026-11-22", "interim": false, "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm", "note": "SEC filing identifies Jen-Hsun Huang and gives an effective reinstatement date of 22 November, before the 23 November issuer announcement. This is a new, interrupted tenure; prior founder service must not be merged."},
           "chair": {"name": "Harvey C. Jones", "title": "Chair", "startDate": "2026-11-11", "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm", "note": "Original 8-K confirms the Chair effective date; the 23 November reinstatement announcement explicitly confirms Jones remains Chair."}
@@ -32,12 +36,14 @@
         "previousInterimRole": {"name": "Colette M. Kress", "startDate": "2026-11-11", "endDate": "2026-11-22", "interim": true}
       },
       "roles": {
-        "ceo": {"name": "Colette M. Kress", "title": "Interim Chief Executive Officer", "startDate": "2026-11-11", "interim": true, "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm", "note": "Permanent CEO search underway. The filing gives 11 November as the effective date, preceding the 12 November announcement."},
+        "ceo": {"name": "Jensen Huang", "title": "President and Chief Executive Officer", "startDate": "2026-11-22", "interim": false, "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm", "note": "SEC filing identifies Jen-Hsun Huang and gives an effective reinstatement date of 22 November, before the 23 November issuer announcement. This is a new, interrupted tenure; prior founder service must not be merged."},
         "chair": {"name": "Harvey C. Jones", "title": "Chair", "startDate": "2026-11-11", "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm", "note": "Chair appointment follows long-standing board membership. Board tenure is not used as Chair tenure."}
       }
     },
     {
       "ticker": "AMD", "cik": "0000002488", "reviewedAt": "2026-11-19",
+      "lastReviewAttemptAt": "2026-12-14",
+      "reviewNote": "Pending, not renewed: the current issuer biography confirms Lisa Su is both Chair and CEO. Item 5.02 in accession 0000002488-26-000223 appoints Mark Papermaster President/CTO and reports Forrest Norrod's planned retirement; neither is a CEO or board-Chair appointment. Both historic role effective dates still need a fresh source review; they were not independently reread within this batch's six-document cap. Keep the original reviewedAt and conservative review-required status.",
       "currentSourceUrls": ["https://www.amd.com/en/corporate/leadership/lisa-su.html"],
       "roles": {
         "ceo": {"name": "Lisa Su", "title": "Chief Executive Officer", "startDate": "2014-10-08", "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/568/amd-appoints-dr-lisa-su-as-president-and-chief-executive-officer"},
