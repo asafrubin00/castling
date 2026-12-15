@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-15T03:21:50.353881+00:00",
+    "generatedAt": "2026-12-15T04:04:28.240916+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 100,
@@ -9,10 +9,10 @@
     "unavailableSourceCount": 22,
     "unavailableSourceCountByCategory": {
       "access-blocked": 20,
-      "fetch-error": 1,
+      "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 3,
+    "newCandidateCount": 0,
     "pendingCandidateCount": 124,
     "pendingCandidateCountBySignal": {
       "earnings": 99,
@@ -110,12 +110,9 @@
     },
     {
       "ticker": "CTEC",
-      "status": "active",
-      "matchedLinkCount": 6,
-      "matchedLinkCountBySignal": {
-        "earnings": 6,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.convatecgroup.com/investors/results-centre/: 403 Client Error: Forbidden for url: https://www.convatecgroup.com/investors/results-centre/"
     },
     {
       "ticker": "CCEP",
@@ -284,11 +281,11 @@
     },
     {
       "ticker": "BLND",
-      "status": "reachable-no-matches",
-      "matchedLinkCount": 0,
+      "status": "active",
+      "matchedLinkCount": 6,
       "matchedLinkCountBySignal": {
-        "earnings": 0,
-        "succession": 0
+        "earnings": 5,
+        "succession": 1
       }
     },
     {
@@ -581,9 +578,12 @@
     },
     {
       "ticker": "INF",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.informa.com/investors/results-presentations/: 403 Client Error: Forbidden for url: https://www.informa.com/investors/results-presentations/"
+      "status": "reachable-no-matches",
+      "matchedLinkCount": 0,
+      "matchedLinkCountBySignal": {
+        "earnings": 0,
+        "succession": 0
+      }
     },
     {
       "ticker": "ITRK",
@@ -855,8 +855,8 @@
     {
       "ticker": "WTB",
       "status": "unavailable",
-      "failureCategory": "fetch-error",
-      "error": "https://www.whitbread.co.uk/media/press-releases/: HTTPSConnectionPool(host='www.whitbread.co.uk', port=443): Max retries exceeded with url: /media/press-releases/ (Caused by ResponseError('too many 504 error responses'))"
+      "failureCategory": "not-found",
+      "error": "https://www.whitbread.co.uk/media/press-releases/: 404 Client Error: Not Found for url: https://www.whitbread.co.uk/media/press-releases/"
     }
   ]
 }
