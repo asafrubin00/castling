@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-12T00:50:37.230201+00:00",
+  "updatedAt": "2026-12-15T03:21:50.353881+00:00",
   "candidates": [
+    {
+      "id": "mtln-0f79d880f5695f90",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/lxbovnkk/pdmr_notification_kilteo_lse_-11-12-2026.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-15T03:21:50.353881+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
+    {
+      "id": "ith-72b2bbb9f09a25a6",
+      "ticker": "ITH",
+      "companyName": "Ithaca Energy",
+      "title": "14 Dec 2026 Chief Executive Officer Appointment",
+      "url": "https://www.ithacaenergy.com/press-releases/chief-executive-officer-appointment",
+      "signalTypes": [
+        "succession"
+      ],
+      "detectedAt": "2026-12-15T03:21:50.353881+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
+    {
+      "id": "stj-cfd2d236421e99bf",
+      "ticker": "STJ",
+      "companyName": "St. James's Place",
+      "title": "Retirement and later life",
+      "url": "https://www.sjp.co.uk/retirement-and-later-life",
+      "signalTypes": [
+        "succession"
+      ],
+      "detectedAt": "2026-12-15T03:21:50.353881+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "mtln-da2d2ed9e481d71c",
       "ticker": "MTLN",

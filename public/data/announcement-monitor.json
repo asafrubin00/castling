@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-12T00:50:37.230201+00:00",
+    "generatedAt": "2026-12-15T03:21:50.353881+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 100,
-    "activeSourceCount": 46,
-    "reachableSourceCount": 84,
-    "unavailableSourceCount": 16,
+    "activeSourceCount": 45,
+    "reachableSourceCount": 78,
+    "unavailableSourceCount": 22,
     "unavailableSourceCountByCategory": {
-      "access-blocked": 14,
-      "not-found": 1,
+      "access-blocked": 20,
+      "fetch-error": 1,
       "timeout": 1
     },
-    "newCandidateCount": 2,
-    "pendingCandidateCount": 121,
+    "newCandidateCount": 3,
+    "pendingCandidateCount": 124,
     "pendingCandidateCountBySignal": {
-      "earnings": 98,
-      "succession": 24
+      "earnings": 99,
+      "succession": 26
     },
     "validation": {
       "status": "pass",
@@ -233,12 +233,9 @@
     },
     {
       "ticker": "ABF",
-      "status": "reachable-no-matches",
-      "matchedLinkCount": 0,
-      "matchedLinkCountBySignal": {
-        "earnings": 0,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.abf.co.uk/media/news: 403 Client Error: Forbidden for url: https://www.abf.co.uk/media/news"
     },
     {
       "ticker": "AV",
@@ -287,11 +284,11 @@
     },
     {
       "ticker": "BLND",
-      "status": "active",
-      "matchedLinkCount": 6,
+      "status": "reachable-no-matches",
+      "matchedLinkCount": 0,
       "matchedLinkCountBySignal": {
-        "earnings": 5,
-        "succession": 1
+        "earnings": 0,
+        "succession": 0
       }
     },
     {
@@ -314,30 +311,21 @@
     },
     {
       "ticker": "BRBY",
-      "status": "reachable-no-matches",
-      "matchedLinkCount": 0,
-      "matchedLinkCountBySignal": {
-        "earnings": 0,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.burberryplc.com/investors/results-reports-presentations: 403 Client Error: Forbidden for url: https://www.burberryplc.com/investors/results-reports-presentations"
     },
     {
       "ticker": "CCH",
-      "status": "reachable-no-matches",
-      "matchedLinkCount": 0,
-      "matchedLinkCountBySignal": {
-        "earnings": 0,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.coca-colahellenic.com/en/media/news/corporate_news: 403 Client Error: Forbidden for url: https://www.coca-colahellenic.com/en/media/news/corporate_news"
     },
     {
       "ticker": "CPG",
-      "status": "reachable-no-matches",
-      "matchedLinkCount": 0,
-      "matchedLinkCountBySignal": {
-        "earnings": 0,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.compass-group.com/en/media/news.html: 403 Client Error: Forbidden for url: https://www.compass-group.com/en/media/news.html"
     },
     {
       "ticker": "CRDA",
@@ -395,12 +383,9 @@
     },
     {
       "ticker": "HLN",
-      "status": "reachable-no-matches",
-      "matchedLinkCount": 0,
-      "matchedLinkCountBySignal": {
-        "earnings": 0,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.haleon.com/news/press-releases: 403 Client Error: Forbidden for url: https://www.haleon.com/news/press-releases"
     },
     {
       "ticker": "IAG",
@@ -590,12 +575,9 @@
     },
     {
       "ticker": "IMB",
-      "status": "reachable-no-matches",
-      "matchedLinkCount": 0,
-      "matchedLinkCountBySignal": {
-        "earnings": 0,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.imperialbrandsplc.com/news: 403 Client Error: Forbidden for url: https://www.imperialbrandsplc.com/news"
     },
     {
       "ticker": "INF",
@@ -699,10 +681,10 @@
     {
       "ticker": "ITH",
       "status": "active",
-      "matchedLinkCount": 38,
+      "matchedLinkCount": 39,
       "matchedLinkCountBySignal": {
         "earnings": 33,
-        "succession": 5
+        "succession": 6
       }
     },
     {
@@ -837,10 +819,10 @@
     {
       "ticker": "STJ",
       "status": "active",
-      "matchedLinkCount": 8,
+      "matchedLinkCount": 9,
       "matchedLinkCountBySignal": {
         "earnings": 8,
-        "succession": 0
+        "succession": 1
       }
     },
     {
@@ -873,8 +855,8 @@
     {
       "ticker": "WTB",
       "status": "unavailable",
-      "failureCategory": "not-found",
-      "error": "https://www.whitbread.co.uk/media/press-releases/: 404 Client Error: Not Found for url: https://www.whitbread.co.uk/media/press-releases/"
+      "failureCategory": "fetch-error",
+      "error": "https://www.whitbread.co.uk/media/press-releases/: HTTPSConnectionPool(host='www.whitbread.co.uk', port=443): Max retries exceeded with url: /media/press-releases/ (Caused by ResponseError('too many 504 error responses'))"
     }
   ]
 }
