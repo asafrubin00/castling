@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T09:06:56.258010+00:00",
-  "filedSince": "2025-11-09",
+  "generatedAt": "2026-12-15T10:17:00.845142+00:00",
+  "filedSince": "2025-11-10",
   "universe": "100-issuer research cohort derived from fund holdings and SEC issuer IDs",
   "universeName": "S&P 100",
   "rosterSourceUrl": "https://www.ishares.com/us/products/239723/ishares-sp-100-etf/latest-holdings.csv",
@@ -1282,6 +1282,17 @@
         {
           "status": "pending-review",
           "form": "8-K",
+          "filedDate": "2026-12-14",
+          "reportDate": "2026-12-14",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000200406-26-000221",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
           "filedDate": "2026-08-04",
           "reportDate": "2026-08-04",
           "items": [
@@ -1925,6 +1936,17 @@
         {
           "status": "pending-review",
           "form": "8-K",
+          "filedDate": "2026-12-14",
+          "reportDate": "2026-12-09",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001552781-26-000573",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
           "filedDate": "2026-11-23",
           "reportDate": "2026-11-17",
           "items": [
@@ -2491,6 +2513,17 @@
       "cik": "0001413329",
       "companyName": "Philip Morris International Inc.",
       "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-12-14",
+          "reportDate": "2026-12-10",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001628280-26-078899",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm"
+        },
         {
           "status": "pending-review",
           "form": "8-K",

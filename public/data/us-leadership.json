@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-14T09:06:56.319129+00:00",
-    "asOfDate": "2026-12-14",
-    "filingsGeneratedAt": "2026-12-14T09:06:56.258010+00:00",
+    "generatedAt": "2026-12-15T10:17:00.902997+00:00",
+    "asOfDate": "2026-12-15",
+    "filingsGeneratedAt": "2026-12-15T10:17:00.845142+00:00",
     "reviewPolicyDays": 30,
     "universeCount": 100,
     "universeName": "S&P 100",
@@ -864,7 +864,7 @@
           "sourceUrl": "https://investor.lilly.com/news-releases/news-release-details/john-c-lechleiter-retire-lilly-ceo-board-elects-david-ricks",
           "datePrecision": "day",
           "chartStartDate": "2017-01-01",
-          "tenureYears": 9.9,
+          "tenureYears": 10.0,
           "reviewedAt": "2026-11-19",
           "reviewDue": "2026-12-19",
           "status": "verified",
@@ -1837,6 +1837,17 @@
         {
           "status": "pending-review",
           "form": "8-K",
+          "filedDate": "2026-12-14",
+          "reportDate": "2026-12-14",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000200406-26-000221",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
           "filedDate": "2026-08-04",
           "reportDate": "2026-08-04",
           "items": [
@@ -2532,6 +2543,17 @@
         {
           "status": "pending-review",
           "form": "8-K",
+          "filedDate": "2026-12-14",
+          "reportDate": "2026-12-09",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001552781-26-000573",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm"
+        },
+        {
+          "status": "pending-review",
+          "form": "8-K",
           "filedDate": "2026-11-23",
           "reportDate": "2026-11-17",
           "items": [
@@ -3112,6 +3134,17 @@
       "cik": "0001413329",
       "companyName": "Philip Morris International Inc.",
       "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-12-14",
+          "reportDate": "2026-12-10",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0001628280-26-078899",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm"
+        },
         {
           "status": "pending-review",
           "form": "8-K",
