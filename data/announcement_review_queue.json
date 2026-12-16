@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-16T03:13:19.326200+00:00",
+  "updatedAt": "2026-12-16T18:23:57.929984+00:00",
   "candidates": [
+    {
+      "id": "icg-eff0df46336443ff",
+      "ticker": "ICG",
+      "companyName": "ICG",
+      "title": "2027 Macro and Private Markets Outlook: Macro resilience continues, but micro risks rising",
+      "url": "https://www.icgam.com/2026/12/16/2027-macro-private-markets-outlook",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-16T18:23:57.929984+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "mtln-0f79d880f5695f90",
       "ticker": "MTLN",
