@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-16T18:23:57.929984+00:00",
+    "generatedAt": "2026-12-17T14:38:23.738032+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 100,
-    "activeSourceCount": 48,
-    "reachableSourceCount": 78,
-    "unavailableSourceCount": 22,
+    "activeSourceCount": 49,
+    "reachableSourceCount": 79,
+    "unavailableSourceCount": 21,
     "unavailableSourceCountByCategory": {
-      "access-blocked": 20,
+      "access-blocked": 19,
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 1,
+    "newCandidateCount": 0,
     "pendingCandidateCount": 125,
     "pendingCandidateCountBySignal": {
       "earnings": 100,
@@ -140,9 +140,12 @@
     },
     {
       "ticker": "CCC",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://investors.computacenter.com/regulatory-news: 403 Client Error: Forbidden for url: https://investors.computacenter.com/regulatory-news"
+      "status": "active",
+      "matchedLinkCount": 3,
+      "matchedLinkCountBySignal": {
+        "earnings": 3,
+        "succession": 0
+      }
     },
     {
       "ticker": "IMI",
@@ -303,9 +306,9 @@
     {
       "ticker": "BNZL",
       "status": "active",
-      "matchedLinkCount": 5,
+      "matchedLinkCount": 4,
       "matchedLinkCountBySignal": {
-        "earnings": 5,
+        "earnings": 4,
         "succession": 0
       }
     },
@@ -443,9 +446,12 @@
     },
     {
       "ticker": "ADM",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://admiralgroup.co.uk/media/news-releases-and-media-contacts: 403 Client Error: Forbidden for url: https://admiralgroup.co.uk/media/news-releases-and-media-contacts"
+      "status": "active",
+      "matchedLinkCount": 1,
+      "matchedLinkCountBySignal": {
+        "earnings": 1,
+        "succession": 0
+      }
     },
     {
       "ticker": "AAF",
@@ -581,18 +587,18 @@
     },
     {
       "ticker": "INF",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.informa.com/investors/results-presentations/: 403 Client Error: Forbidden for url: https://www.informa.com/investors/results-presentations/"
-    },
-    {
-      "ticker": "ITRK",
       "status": "reachable-no-matches",
       "matchedLinkCount": 0,
       "matchedLinkCountBySignal": {
         "earnings": 0,
         "succession": 0
       }
+    },
+    {
+      "ticker": "ITRK",
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.intertek.com/news/: 403 Client Error: Forbidden for url: https://www.intertek.com/news/"
     },
     {
       "ticker": "INVP",
@@ -791,12 +797,9 @@
     },
     {
       "ticker": "SSE",
-      "status": "active",
-      "matchedLinkCount": 1,
-      "matchedLinkCountBySignal": {
-        "earnings": 1,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.sse.com/news-and-views/: 403 Client Error: Forbidden for url: https://www.sse.com/news-and-views/"
     },
     {
       "ticker": "STAN",
