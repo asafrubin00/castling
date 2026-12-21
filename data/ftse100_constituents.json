@@ -20,6 +20,11 @@
     "sector": "GB00BKDRYJ47"
   },
   {
+    "companyName": "Airtel Mobile Commerce",
+    "ticker": "AMC",
+    "sector": "NL0015074C60"
+  },
+  {
     "companyName": "Alliance Witan",
     "ticker": "ALW",
     "sector": "GB00B11V7W98"
@@ -228,11 +233,6 @@
     "companyName": "ICG",
     "ticker": "ICG",
     "sector": "GB00BYT1DJ19"
-  },
-  {
-    "companyName": "IG Group",
-    "ticker": "IGG",
-    "sector": "JE00C08DXT95"
   },
   {
     "companyName": "IHG Hotels & Resorts",
