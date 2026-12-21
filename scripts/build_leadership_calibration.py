@@ -343,8 +343,13 @@ def main() -> None:
     active_keys = {(case["ticker"], case["role"]) for case in outcome_cases if case["cohort"] == "active"}
     comparisons: list[dict[str, Any]] = []
     for company in radar["companies"]:
+        curated = leadership_by_ticker.get(company["ticker"])
+        if curated is None:
+            # New FTSE 100 entrants stay visible but unrated on the radar until
+            # leadership evidence is curated, so they have no comparison record.
+            continue
         for role_name in ("ceo", "chair"):
-            role = role_at_date(leadership_by_ticker[company["ticker"]], role_name, as_of)
+            role = role_at_date(curated, role_name, as_of)
             if not role or role.get("status") == "not-applicable" or (company["ticker"], role_name) in active_keys:
                 continue
             comparisons.append(enrich({
