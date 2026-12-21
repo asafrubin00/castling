@@ -81,6 +81,7 @@
     { "ticker": "ABDN", "companyName": "Aberdeen Group", "url": "https://www.aberdeenplc.com/en-gb/news/all-news" },
     { "ticker": "ADM", "companyName": "Admiral Group", "url": "https://admiralgroup.co.uk/media/news-releases-and-media-contacts" },
     { "ticker": "AAF", "companyName": "Airtel Africa", "url": "https://www.airtel.africa/results-and-presentations" },
+    { "ticker": "AMC", "companyName": "Airtel Money", "url": "https://www.investegate.co.uk/company/AMC" },
     { "ticker": "ALW", "companyName": "Alliance Witan", "url": "https://www.alliancewitan.com/news-insights-hub" },
     { "ticker": "AUTO", "companyName": "Auto Trader", "url": "https://plc.autotrader.co.uk/news-views/company-news/" },
     { "ticker": "DCC", "companyName": "DCC", "url": "https://www.dcc.ie/investors/results-data-and-presentations" },

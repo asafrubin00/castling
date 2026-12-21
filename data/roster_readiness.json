@@ -1,23 +1,9 @@
 {
-  "lastChangedAt": "2026-12-21T14:59:00.534846+00:00",
-  "status": "evidence-pending",
+  "lastChangedAt": "2026-12-21T17:12:35.820058+00:00",
+  "status": "ready",
   "currentRosterCount": 100,
-  "sourceVerifiedCurrentCount": 99,
-  "pendingEntrants": [
-    {
-      "companyName": "Airtel Mobile Commerce",
-      "ticker": "AMC",
-      "sector": "NL0015074C60",
-      "firstDetectedAt": "2026-12-21T14:59:00.534846+00:00",
-      "requiredEvidence": [
-        "CEO appointment and start date",
-        "Chair appointment and start date",
-        "profit-warning review",
-        "succession review",
-        "announcement-monitor source"
-      ]
-    }
-  ],
+  "sourceVerifiedCurrentCount": 100,
+  "pendingEntrants": [],
   "departedEvidence": [
     {
       "ticker": "IGG",

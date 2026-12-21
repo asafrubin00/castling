@@ -2,8 +2,25 @@
   "asOfDate": "2026-08-15",
   "methodologyVersion": "0.4",
   "definition": "An active succession case requires an official issuer announcement that an incumbent CEO or Chair will leave, that a search is underway, or that a named successor has not yet taken office.",
-  "reviewedTickers": ["SHEL", "NXT", "MKS", "CNA", "LSEG", "ULVR", "IHG", "RIO", "HSBA", "MRO", "CTEC", "CCEP", "AAL", "BP", "CCC", "IMI", "RTO", "KGF", "ANTO", "NWG", "AZN", "BARC", "TSCO", "BA", "NG", "III", "ABF", "AV", "BAB", "BTRW", "BBY", "BATS", "BLND", "BT.A", "BNZL", "BRBY", "CCH", "CPG", "CRDA", "DGE", "EZJ", "EXPN", "GLEN", "GSK", "HLN", "IAG", "LLOY", "REL", "RR", "VOD", "ABDN", "ADM", "AAF", "ALW", "AUTO", "DCC", "DPLM", "EDV", "FCIT", "FRES", "GAW", "HLMA", "HSX", "HWDN", "ICG", "IGG", "IMB", "INF", "ITRK", "INVP", "JD", "BGEO", "LAND", "LGEN", "LMP", "MNG", "MTLN", "PSON", "PSH", "ITH", "PCT", "PRU", "RKT", "SGE", "SBRY", "WPP", "SMT", "SGRO", "SVT", "SMIN", "SN", "SPX", "SSE", "STAN", "SDLF", "STJ", "BBOX", "UU", "WEIR", "WTB"],
+  "reviewedTickers": ["SHEL", "NXT", "MKS", "CNA", "LSEG", "ULVR", "IHG", "RIO", "HSBA", "MRO", "CTEC", "CCEP", "AAL", "BP", "CCC", "IMI", "RTO", "KGF", "ANTO", "NWG", "AZN", "BARC", "TSCO", "BA", "NG", "III", "ABF", "AV", "BAB", "BTRW", "BBY", "BATS", "BLND", "BT.A", "BNZL", "BRBY", "CCH", "CPG", "CRDA", "DGE", "EZJ", "EXPN", "GLEN", "GSK", "HLN", "IAG", "LLOY", "REL", "RR", "VOD", "ABDN", "ADM", "AAF", "AMC", "ALW", "AUTO", "DCC", "DPLM", "EDV", "FCIT", "FRES", "GAW", "HLMA", "HSX", "HWDN", "ICG", "IGG", "IMB", "INF", "ITRK", "INVP", "JD", "BGEO", "LAND", "LGEN", "LMP", "MNG", "MTLN", "PSON", "PSH", "ITH", "PCT", "PRU", "RKT", "SGE", "SBRY", "WPP", "SMT", "SGRO", "SVT", "SMIN", "SN", "SPX", "SSE", "STAN", "SDLF", "STJ", "BBOX", "UU", "WEIR", "WTB"],
   "cases": [
+    {
+      "id": "aaf-chair-2026-03-25-successor-announced",
+      "completedAt": "2026-07-09",
+      "verifiedAt": "2026-12-21",
+      "completionSourceUrl": "https://data.fca.org.uk/artefacts/NSM/RNS/1d7f45e6-938f-4a04-b4d7-e104676520e5.html",
+      "ticker": "AAF",
+      "role": "chair",
+      "status": "successor-announced",
+      "announcedDate": "2026-03-25",
+      "incumbentName": "Sunil Bharti Mittal",
+      "successorName": "Gopal Vittal",
+      "incumbentDepartureDate": "2026-07-09",
+      "successorStartDate": "2026-07-09",
+      "summary": "Sunil Bharti Mittal told the Board he would retire as Chair after the July 2026 AGM, with non-executive director Gopal Vittal succeeding him. Vittal became Chair on 9 July 2026.",
+      "sourceUrl": "https://www.londonstockexchange.com/en/news/article/AAF/directorate-change/17518361",
+      "sourceLabel": "Airtel Africa directorate change (RNS, 25 March 2026)"
+    },
     {
       "id": "jd-chair-2026-04-22-search-underway",
       "ticker": "JD",
