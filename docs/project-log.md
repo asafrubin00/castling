@@ -1,5 +1,13 @@
 # Project log
 
+## Weekly UK evidence batch, 21 December 2026
+
+- ISO week 52: British Land and Barratt Redrow only, four official source documents and no targeted searches. The apparent past-due successor cases were already correctly archived via completedAt; no additional handover was inferred or reopened.
+- Substantively rechecked both current roles at British Land against its Board page, CEO start-date confirmation and Chair appointment announcement: Joanne (Jo) McNamara, CEO from 14 September 2026, and William Rucker, Chair from 9 July 2024. Rechecked Barratt Redrow's current Board profiles: Dean Banks, CEO from September 2026, and Caroline Silver, Chair from July 2023. Both Barratt appointment dates retain month precision, not invented exact days.
+- Publication blocked: npm run data:leadership fetched a changed public roster (AMC entering, IGG leaving), then calibration stopped with KeyError: 'AMC' because it assumes every current constituent has curated leadership evidence. This roster change is only a detected public-source candidate, not an independently verified index change. Fixing roster/calibration handling or researching a third company is outside the bounded batch.
+- The proposed four role verification-date renewals and two completed-case verification renewals remain unpublished. Restored only this run's evidence and partial generated outputs to their original contents; this dated log retains the substantive checks for a later safe publication. Original process details, completed dates, outgoing roles, global cutoff, calibration, price observations and download timestamps remain unchanged. No queue entries were assessed or changed, and no market download or all-company monitor was run.
+- Validation: all 14 UK regression tests and the production build passed on the restored datasets; the leadership data build failed as described above. Only this log is committed; no failed or partial dataset is published. A separate roster/calibration compatibility fix is needed before the next safe UK refresh.
+
 ## Weekly US evidence batch, 14 December 2026
 
 - ISO week 51: NVIDIA and AMD only; zero targeted searches and six official documents. NVIDIA's current management page and reinstatement 8-K reconfirm Huang as CEO from 22 November; the issuer release confirms Jones remains Chair. The new 9 December 8-K is compensation-related, not a further appointment. AMD's current biography confirms Su holds both roles; its new 8-K concerns President/CTO Papermaster and Norrod's planned retirement, not a CEO/Chair change.
