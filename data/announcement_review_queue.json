@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-18T14:26:07.484048+00:00",
+  "updatedAt": "2026-12-21T17:13:45.100369+00:00",
   "candidates": [
+    {
+      "id": "mtln-46cae34fcdf64295",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/omhlfbby/metlen_buyback_weekly_transaction_announcement_-21-12-26.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-21T17:13:45.100369+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "icg-eff0df46336443ff",
       "ticker": "ICG",
