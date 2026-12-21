@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "FTSE 100 Leadership Pressure Radar",
-    "generatedAt": "2026-12-18T14:59:40.015197+00:00",
+    "generatedAt": "2026-12-21T17:53:58.892639+00:00",
     "asOfDate": "2026-08-15",
     "methodologyVersion": "0.6",
     "rosterSource": {
@@ -10,22 +10,42 @@
       "mode": "live-public-snapshot",
       "note": "Used only as a reproducible public constituent snapshot; FTSE Russell remains the index authority."
     },
-    "sourceVerifiedCompanyCount": 100,
-    "ratedCompanyCount": 94,
+    "sourceVerifiedCompanyCount": 99,
+    "ratedCompanyCount": 93,
     "constituentCount": 100,
     "rosterReadiness": {
-      "lastChangedAt": "2026-10-06T09:08:43.621028+00:00",
-      "status": "ready",
+      "lastChangedAt": "2026-12-21T14:59:00.534846+00:00",
+      "status": "evidence-pending",
       "currentRosterCount": 100,
-      "sourceVerifiedCurrentCount": 100,
-      "pendingEntrants": [],
-      "departedEvidence": [],
+      "sourceVerifiedCurrentCount": 99,
+      "pendingEntrants": [
+        {
+          "companyName": "Airtel Mobile Commerce",
+          "ticker": "AMC",
+          "sector": "NL0015074C60",
+          "firstDetectedAt": "2026-12-21T14:59:00.534846+00:00",
+          "requiredEvidence": [
+            "CEO appointment and start date",
+            "Chair appointment and start date",
+            "profit-warning review",
+            "succession review",
+            "announcement-monitor source"
+          ]
+        }
+      ],
+      "departedEvidence": [
+        {
+          "ticker": "IGG",
+          "companyName": "IG Group",
+          "treatment": "Excluded from the current radar; retained in historical evidence where applicable."
+        }
+      ],
       "policy": "New entrants remain visible but unrated until official leadership evidence and governance reviews are curated. No score is inferred automatically."
     },
     "profitWarningCoverage": {
       "eventCount": 17,
       "companyCount": 12,
-      "reviewedCompanyCount": 100,
+      "reviewedCompanyCount": 99,
       "asOfDate": "2026-08-15",
       "lookbackMonths": 36,
       "definition": "A qualifying event is an official issuer announcement that either cuts full-year earnings guidance or quantifies a material prospective adverse impact on profit. Routine earnings misses, unquantified caution, and reductions to operating metrics without a clear profit implication are excluded.",
@@ -34,7 +54,7 @@
     "successionCoverage": {
       "activeCaseCount": 4,
       "completedCaseCount": 3,
-      "reviewedCompanyCount": 100,
+      "reviewedCompanyCount": 99,
       "asOfDate": "2026-08-15",
       "definition": "An active succession case requires an official issuer announcement that an incumbent CEO or Chair will leave, that a search is underway, or that a named successor has not yet taken office.",
       "scoreTreatment": "Displayed as a source-verified status and excluded from the pressure score."
@@ -56,16 +76,18 @@
     },
     "limitations": [
       "This is a research prioritisation score, not a prediction that an individual will leave office.",
-      "100 of 100 current constituents have source-verified leadership records in methodology 0.6; any newly detected entrant remains visible but unrated until evidence onboarding is complete.",
+      "99 of 100 current constituents have source-verified leadership records in methodology 0.6; any newly detected entrant remains visible but unrated until evidence onboarding is complete.",
       "The dissent uplift uses the narrow 2025 significant-dissent dataset and is not a complete voting-history measure.",
-      "The profit-warning review covers 100 of 100 current constituents; a no-event outcome means no qualifying issuer announcement was identified under the stated definition and review window.",
+      "The profit-warning review covers 99 of 100 current constituents; a no-event outcome means no qualifying issuer announcement was identified under the stated definition and review window.",
       "Succession status reflects official announcements found by the evidence date and may change between refreshes.",
       "Profit warnings do not yet affect the pressure score; share-price stress, activism, and broader news signals remain excluded."
     ],
     "validation": {
       "status": "pass",
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Leadership evidence onboarding is pending for the current FTSE 100 roster (missing evidence: AMC; no longer in roster: IGG)."
+      ]
     },
     "calibration": {
       "methodologyVersion": "1.2",
@@ -73,7 +95,7 @@
       "completedOutcomeCount": 50,
       "activeOutcomeCount": 6,
       "alignedCompletedOutcomeCount": 49,
-      "comparisonObservationCount": 188,
+      "comparisonObservationCount": 186,
       "decision": "retain-current-weights",
       "note": "All 50 completed-transition cases now have complete aligned warning windows. The locked evaluation sample still shows no incremental capture from warning or performance uplifts, so production weights remain unchanged."
     }
@@ -353,6 +375,35 @@
           "sourceUrl": "https://www.airtel.africa/investors/financial-results",
           "reviewNote": "Results reviewed; currency and operating-metric movements were excluded without an explicit Group earnings warning."
         }
+      },
+      "successionEvidence": {
+        "count": 0,
+        "cases": []
+      }
+    },
+    {
+      "companyName": "Airtel Mobile Commerce",
+      "ticker": "AMC",
+      "sector": "NL0015074C60",
+      "roles": {
+        "ceo": {
+          "rated": false,
+          "score": null,
+          "band": "Unrated",
+          "reason": "Leadership evidence not yet researched for this release."
+        },
+        "chair": {
+          "rated": false,
+          "score": null,
+          "band": "Unrated",
+          "reason": "Leadership evidence not yet researched for this release."
+        }
+      },
+      "profitWarningEvidence": {
+        "count": 0,
+        "latestDate": null,
+        "events": [],
+        "review": null
       },
       "successionEvidence": {
         "count": 0,
@@ -3709,76 +3760,6 @@
           "outcome": "reviewed-no-qualifying-event",
           "sourceUrl": "https://www.icgam.com/news-insights/",
           "reviewNote": "Results and fund updates reviewed; no explicit Group earnings guidance cut captured."
-        }
-      },
-      "successionEvidence": {
-        "count": 0,
-        "cases": []
-      }
-    },
-    {
-      "companyName": "IG Group",
-      "ticker": "IGG",
-      "sector": "JE00C08DXT95",
-      "roles": {
-        "ceo": {
-          "name": "Breon Corcoran",
-          "roleStartDate": "2024-01-29",
-          "sourceUrl": "https://www.iggroup.com/investor-relations/press-releases/2023/appointment-of-chief-executive-officer",
-          "sourceLabel": "IG CEO appointment",
-          "datePrecision": "day",
-          "rated": true,
-          "calculatedAsOf": "2026-08-15",
-          "tenureYears": 2.5,
-          "score": 20.0,
-          "band": "Lower",
-          "components": {
-            "tenurePressure": 20.0,
-            "registeredDissentUplift": 0
-          },
-          "dissentEvidence": {
-            "count": 0,
-            "maxManagementDissentPct": null,
-            "scoredCount": 0,
-            "maxScoredManagementDissentPct": null,
-            "records": []
-          },
-          "reason": "2.5 years in role; no qualifying management-resolution dissent signal is added in the current tracker window."
-        },
-        "chair": {
-          "name": "Andrew Barron",
-          "roleStartDate": "2026-04-01",
-          "sourceUrl": "https://www.iggroup.com/investor-relations/press-releases/2026/appointment-of-board-chair-march-31",
-          "sourceLabel": "IG Chair appointment",
-          "datePrecision": "day",
-          "rated": true,
-          "calculatedAsOf": "2026-08-15",
-          "tenureYears": 0.4,
-          "score": 3.6,
-          "band": "Lower",
-          "components": {
-            "tenurePressure": 3.6,
-            "registeredDissentUplift": 0
-          },
-          "dissentEvidence": {
-            "count": 0,
-            "maxManagementDissentPct": null,
-            "scoredCount": 0,
-            "maxScoredManagementDissentPct": null,
-            "records": []
-          },
-          "reason": "0.4 years in role; no qualifying management-resolution dissent signal is added in the current tracker window."
-        }
-      },
-      "profitWarningEvidence": {
-        "count": 0,
-        "latestDate": null,
-        "events": [],
-        "review": {
-          "ticker": "IGG",
-          "outcome": "reviewed-no-qualifying-event",
-          "sourceUrl": "https://www.iggroup.com/investor-relations/press-releases",
-          "reviewNote": "Results and trading updates reviewed; softer market conditions and cost actions did not include a qualifying Group earnings cut."
         }
       },
       "successionEvidence": {
