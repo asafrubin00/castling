@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T17:13:45.100369+00:00",
+    "generatedAt": "2026-12-22T15:18:16.140834+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
-    "sourceCount": 100,
+    "sourceCount": 101,
     "activeSourceCount": 47,
     "reachableSourceCount": 78,
-    "unavailableSourceCount": 22,
+    "unavailableSourceCount": 23,
     "unavailableSourceCountByCategory": {
-      "access-blocked": 20,
+      "access-blocked": 21,
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 1,
+    "newCandidateCount": 0,
     "pendingCandidateCount": 126,
     "pendingCandidateCountBySignal": {
       "earnings": 101,
@@ -140,9 +140,12 @@
     },
     {
       "ticker": "CCC",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://investors.computacenter.com/regulatory-news: 403 Client Error: Forbidden for url: https://investors.computacenter.com/regulatory-news"
+      "status": "active",
+      "matchedLinkCount": 3,
+      "matchedLinkCountBySignal": {
+        "earnings": 3,
+        "succession": 0
+      }
     },
     {
       "ticker": "IMI",
@@ -329,12 +332,9 @@
     },
     {
       "ticker": "CRDA",
-      "status": "active",
-      "matchedLinkCount": 2,
-      "matchedLinkCountBySignal": {
-        "earnings": 2,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.croda.com/en-gb/media-hub/news: 403 Client Error: Forbidden for url: https://www.croda.com/en-gb/media-hub/news"
     },
     {
       "ticker": "DGE",
@@ -443,9 +443,12 @@
     },
     {
       "ticker": "ADM",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://admiralgroup.co.uk/media/news-releases-and-media-contacts: 403 Client Error: Forbidden for url: https://admiralgroup.co.uk/media/news-releases-and-media-contacts"
+      "status": "active",
+      "matchedLinkCount": 1,
+      "matchedLinkCountBySignal": {
+        "earnings": 1,
+        "succession": 0
+      }
     },
     {
       "ticker": "AAF",
@@ -453,6 +456,15 @@
       "matchedLinkCount": 0,
       "matchedLinkCountBySignal": {
         "earnings": 0,
+        "succession": 0
+      }
+    },
+    {
+      "ticker": "AMC",
+      "status": "active",
+      "matchedLinkCount": 1,
+      "matchedLinkCountBySignal": {
+        "earnings": 1,
         "succession": 0
       }
     },
@@ -581,18 +593,18 @@
     },
     {
       "ticker": "INF",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.informa.com/investors/results-presentations/: 403 Client Error: Forbidden for url: https://www.informa.com/investors/results-presentations/"
-    },
-    {
-      "ticker": "ITRK",
       "status": "reachable-no-matches",
       "matchedLinkCount": 0,
       "matchedLinkCountBySignal": {
         "earnings": 0,
         "succession": 0
       }
+    },
+    {
+      "ticker": "ITRK",
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.intertek.com/news/: 403 Client Error: Forbidden for url: https://www.intertek.com/news/"
     },
     {
       "ticker": "INVP",
@@ -656,12 +668,9 @@
     },
     {
       "ticker": "MTLN",
-      "status": "active",
-      "matchedLinkCount": 4,
-      "matchedLinkCountBySignal": {
-        "earnings": 4,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.metlengroup.com/news/: 403 Client Error: Forbidden for url: https://www.metlengroup.com/news/"
     },
     {
       "ticker": "PSON",
@@ -791,12 +800,9 @@
     },
     {
       "ticker": "SSE",
-      "status": "active",
-      "matchedLinkCount": 1,
-      "matchedLinkCountBySignal": {
-        "earnings": 1,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.sse.com/news-and-views/: 403 Client Error: Forbidden for url: https://www.sse.com/news-and-views/"
     },
     {
       "ticker": "STAN",
