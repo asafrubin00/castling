@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T21:15:45.976045+00:00",
-    "asOfDate": "2026-12-21",
-    "filingsGeneratedAt": "2026-12-21T21:15:45.918230+00:00",
+    "generatedAt": "2026-12-22T19:35:19.904174+00:00",
+    "asOfDate": "2026-12-22",
+    "filingsGeneratedAt": "2026-12-22T19:35:19.847191+00:00",
     "reviewPolicyDays": 30,
     "universeCount": 100,
     "universeName": "S&P 100",
@@ -1512,7 +1512,7 @@
           "sourceUrl": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-22-000031/amdboardappointmentspressr.htm",
           "datePrecision": "day",
           "chartStartDate": "2022-02-14",
-          "tenureYears": 4.8,
+          "tenureYears": 4.9,
           "reviewedAt": "2026-11-19",
           "reviewDue": "2026-12-19",
           "status": "review-required",
