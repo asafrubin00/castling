@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "FTSE 100 Leadership Pressure Radar",
-    "generatedAt": "2026-12-21T17:53:58.892639+00:00",
+    "generatedAt": "2026-12-22T15:51:39.665646+00:00",
     "asOfDate": "2026-08-15",
     "methodologyVersion": "0.6",
     "rosterSource": {
@@ -10,29 +10,15 @@
       "mode": "live-public-snapshot",
       "note": "Used only as a reproducible public constituent snapshot; FTSE Russell remains the index authority."
     },
-    "sourceVerifiedCompanyCount": 99,
-    "ratedCompanyCount": 93,
+    "sourceVerifiedCompanyCount": 100,
+    "ratedCompanyCount": 94,
     "constituentCount": 100,
     "rosterReadiness": {
-      "lastChangedAt": "2026-12-21T14:59:00.534846+00:00",
-      "status": "evidence-pending",
+      "lastChangedAt": "2026-12-21T17:12:35.820058+00:00",
+      "status": "ready",
       "currentRosterCount": 100,
-      "sourceVerifiedCurrentCount": 99,
-      "pendingEntrants": [
-        {
-          "companyName": "Airtel Mobile Commerce",
-          "ticker": "AMC",
-          "sector": "NL0015074C60",
-          "firstDetectedAt": "2026-12-21T14:59:00.534846+00:00",
-          "requiredEvidence": [
-            "CEO appointment and start date",
-            "Chair appointment and start date",
-            "profit-warning review",
-            "succession review",
-            "announcement-monitor source"
-          ]
-        }
-      ],
+      "sourceVerifiedCurrentCount": 100,
+      "pendingEntrants": [],
       "departedEvidence": [
         {
           "ticker": "IGG",
@@ -45,7 +31,7 @@
     "profitWarningCoverage": {
       "eventCount": 17,
       "companyCount": 12,
-      "reviewedCompanyCount": 99,
+      "reviewedCompanyCount": 100,
       "asOfDate": "2026-08-15",
       "lookbackMonths": 36,
       "definition": "A qualifying event is an official issuer announcement that either cuts full-year earnings guidance or quantifies a material prospective adverse impact on profit. Routine earnings misses, unquantified caution, and reductions to operating metrics without a clear profit implication are excluded.",
@@ -53,8 +39,8 @@
     },
     "successionCoverage": {
       "activeCaseCount": 4,
-      "completedCaseCount": 3,
-      "reviewedCompanyCount": 99,
+      "completedCaseCount": 4,
+      "reviewedCompanyCount": 100,
       "asOfDate": "2026-08-15",
       "definition": "An active succession case requires an official issuer announcement that an incumbent CEO or Chair will leave, that a search is underway, or that a named successor has not yet taken office.",
       "scoreTreatment": "Displayed as a source-verified status and excluded from the pressure score."
@@ -76,9 +62,9 @@
     },
     "limitations": [
       "This is a research prioritisation score, not a prediction that an individual will leave office.",
-      "99 of 100 current constituents have source-verified leadership records in methodology 0.6; any newly detected entrant remains visible but unrated until evidence onboarding is complete.",
+      "100 of 100 current constituents have source-verified leadership records in methodology 0.6; any newly detected entrant remains visible but unrated until evidence onboarding is complete.",
       "The dissent uplift uses the narrow 2025 significant-dissent dataset and is not a complete voting-history measure.",
-      "The profit-warning review covers 99 of 100 current constituents; a no-event outcome means no qualifying issuer announcement was identified under the stated definition and review window.",
+      "The profit-warning review covers 100 of 100 current constituents; a no-event outcome means no qualifying issuer announcement was identified under the stated definition and review window.",
       "Succession status reflects official announcements found by the evidence date and may change between refreshes.",
       "Profit warnings do not yet affect the pressure score; share-price stress, activism, and broader news signals remain excluded."
     ],
@@ -86,7 +72,7 @@
       "status": "pass",
       "errors": [],
       "warnings": [
-        "Leadership evidence onboarding is pending for the current FTSE 100 roster (missing evidence: AMC; no longer in roster: IGG)."
+        "Leadership evidence onboarding is pending for the current FTSE 100 roster (missing evidence: none; no longer in roster: IGG)."
       ]
     },
     "calibration": {
@@ -95,7 +81,7 @@
       "completedOutcomeCount": 50,
       "activeOutcomeCount": 6,
       "alignedCompletedOutcomeCount": 49,
-      "comparisonObservationCount": 186,
+      "comparisonObservationCount": 187,
       "decision": "retain-current-weights",
       "note": "All 50 completed-transition cases now have complete aligned warning windows. The locked evaluation sample still shows no incremental capture from warning or performance uplifts, so production weights remain unchanged."
     }
@@ -341,18 +327,20 @@
           "reason": "2.1 years in role; no qualifying management-resolution dissent signal is added in the current tracker window."
         },
         "chair": {
-          "name": "Sunil Bharti Mittal",
-          "roleStartDate": "2018-07-01",
-          "sourceUrl": "https://www.airtel.africa/leadership",
-          "sourceLabel": "Airtel Africa leadership",
-          "datePrecision": "month",
+          "name": "Gopal Vittal",
+          "roleStartDate": "2026-07-09",
+          "sourceUrl": "https://data.fca.org.uk/artefacts/NSM/RNS/1d7f45e6-938f-4a04-b4d7-e104676520e5.html",
+          "sourceLabel": "Airtel Africa half-year results confirm Chair appointment from 9 July 2026",
+          "datePrecision": "day",
+          "currentSourceUrl": "https://www.airtel.africa/leadership",
+          "verifiedAt": "2026-12-21",
           "rated": true,
-          "calculatedAsOf": "2026-08-15",
-          "tenureYears": 8.1,
-          "score": 72.0,
-          "band": "Acute",
+          "calculatedAsOf": "2026-12-21",
+          "tenureYears": 0.5,
+          "score": 4.4,
+          "band": "Lower",
           "components": {
-            "tenurePressure": 72.0,
+            "tenurePressure": 4.4,
             "registeredDissentUplift": 0
           },
           "dissentEvidence": {
@@ -362,7 +350,7 @@
             "maxScoredManagementDissentPct": null,
             "records": []
           },
-          "reason": "8.1 years in role; no qualifying management-resolution dissent signal is added in the current tracker window."
+          "reason": "0.5 years in role; no qualifying management-resolution dissent signal is added in the current tracker window."
         }
       },
       "profitWarningEvidence": {
@@ -387,23 +375,66 @@
       "sector": "NL0015074C60",
       "roles": {
         "ceo": {
-          "rated": false,
-          "score": null,
-          "band": "Unrated",
-          "reason": "Leadership evidence not yet researched for this release."
+          "name": "Ian Ferrao",
+          "roleStartDate": "2022-01-01",
+          "sourceUrl": "https://www.airtel.africa/leadership",
+          "sourceLabel": "Airtel Africa leadership confirms Airtel Money CEO since 2022",
+          "datePrecision": "year",
+          "verifiedAt": "2026-12-21",
+          "rated": true,
+          "calculatedAsOf": "2026-12-21",
+          "tenureYears": 5.0,
+          "score": 40.0,
+          "band": "Watch",
+          "components": {
+            "tenurePressure": 40.0,
+            "registeredDissentUplift": 0
+          },
+          "dissentEvidence": {
+            "count": 0,
+            "maxManagementDissentPct": null,
+            "scoredCount": 0,
+            "maxScoredManagementDissentPct": null,
+            "records": []
+          },
+          "reason": "5.0 years in role; no qualifying management-resolution dissent signal is added in the current tracker window."
         },
         "chair": {
-          "rated": false,
-          "score": null,
-          "band": "Unrated",
-          "reason": "Leadership evidence not yet researched for this release."
+          "name": "Arijit Ranjan Sarker",
+          "roleStartDate": "2026-09-01",
+          "sourceUrl": "https://thedailycircular.ng/2026/09/23/airtel-money-announces-plans/",
+          "sourceLabel": "IPO coverage confirms independent Non-Executive Chair from September 2026",
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-21",
+          "rated": true,
+          "calculatedAsOf": "2026-12-21",
+          "tenureYears": 0.3,
+          "score": 2.7,
+          "band": "Lower",
+          "components": {
+            "tenurePressure": 2.7,
+            "registeredDissentUplift": 0
+          },
+          "dissentEvidence": {
+            "count": 0,
+            "maxManagementDissentPct": null,
+            "scoredCount": 0,
+            "maxScoredManagementDissentPct": null,
+            "records": []
+          },
+          "reason": "0.3 years in role; no qualifying management-resolution dissent signal is added in the current tracker window."
         }
       },
       "profitWarningEvidence": {
         "count": 0,
         "latestDate": null,
         "events": [],
-        "review": null
+        "review": {
+          "ticker": "AMC",
+          "outcome": "reviewed-no-qualifying-event",
+          "sourceUrl": "https://www.investegate.co.uk/announcement/rns/airtel-mobile-commerce-n-v---amc/half-year-financial-results/9839984",
+          "reviewNote": "Listed 14 October 2026; all announcements since admission reviewed. Half-year results reaffirmed FY27 guidance, so no qualifying event captured."
+        }
       },
       "successionEvidence": {
         "count": 0,
