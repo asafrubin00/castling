@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-23T15:13:41.558339+00:00",
+    "generatedAt": "2026-12-23T18:48:16.551927+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 101,
@@ -12,11 +12,11 @@
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 2,
-    "pendingCandidateCount": 128,
+    "newCandidateCount": 0,
+    "pendingCandidateCount": 0,
     "pendingCandidateCountBySignal": {
-      "earnings": 102,
-      "succession": 27
+      "earnings": 0,
+      "succession": 0
     },
     "validation": {
       "status": "pass",
@@ -45,9 +45,9 @@
     {
       "ticker": "MKS",
       "status": "active",
-      "matchedLinkCount": 8,
+      "matchedLinkCount": 4,
       "matchedLinkCountBySignal": {
-        "earnings": 8,
+        "earnings": 4,
         "succession": 0
       }
     },
@@ -63,9 +63,9 @@
     {
       "ticker": "LSEG",
       "status": "active",
-      "matchedLinkCount": 188,
+      "matchedLinkCount": 8,
       "matchedLinkCountBySignal": {
-        "earnings": 188,
+        "earnings": 8,
         "succession": 0
       }
     },
@@ -110,9 +110,12 @@
     },
     {
       "ticker": "CTEC",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.convatecgroup.com/investors/results-centre/: 403 Client Error: Forbidden for url: https://www.convatecgroup.com/investors/results-centre/"
+      "status": "active",
+      "matchedLinkCount": 6,
+      "matchedLinkCountBySignal": {
+        "earnings": 6,
+        "succession": 0
+      }
     },
     {
       "ticker": "CCEP",
@@ -168,9 +171,9 @@
     {
       "ticker": "ANTO",
       "status": "active",
-      "matchedLinkCount": 22,
+      "matchedLinkCount": 11,
       "matchedLinkCountBySignal": {
-        "earnings": 19,
+        "earnings": 8,
         "succession": 3
       }
     },
@@ -237,10 +240,10 @@
     {
       "ticker": "AV",
       "status": "active",
-      "matchedLinkCount": 3,
+      "matchedLinkCount": 2,
       "matchedLinkCountBySignal": {
         "earnings": 2,
-        "succession": 1
+        "succession": 0
       }
     },
     {
@@ -354,9 +357,9 @@
     {
       "ticker": "EXPN",
       "status": "active",
-      "matchedLinkCount": 3,
+      "matchedLinkCount": 2,
       "matchedLinkCountBySignal": {
-        "earnings": 2,
+        "earnings": 1,
         "succession": 1
       }
     },
@@ -414,10 +417,10 @@
     {
       "ticker": "RR",
       "status": "active",
-      "matchedLinkCount": 45,
+      "matchedLinkCount": 9,
       "matchedLinkCountBySignal": {
-        "earnings": 37,
-        "succession": 8
+        "earnings": 9,
+        "succession": 0
       }
     },
     {
@@ -456,10 +459,10 @@
     {
       "ticker": "AMC",
       "status": "active",
-      "matchedLinkCount": 2,
+      "matchedLinkCount": 1,
       "matchedLinkCountBySignal": {
         "earnings": 1,
-        "succession": 1
+        "succession": 0
       }
     },
     {
@@ -492,9 +495,9 @@
     {
       "ticker": "DPLM",
       "status": "active",
-      "matchedLinkCount": 53,
+      "matchedLinkCount": 25,
       "matchedLinkCountBySignal": {
-        "earnings": 53,
+        "earnings": 25,
         "succession": 0
       }
     },
@@ -555,9 +558,9 @@
     {
       "ticker": "HWDN",
       "status": "active",
-      "matchedLinkCount": 7,
+      "matchedLinkCount": 1,
       "matchedLinkCountBySignal": {
-        "earnings": 7,
+        "earnings": 1,
         "succession": 0
       }
     },
@@ -587,12 +590,9 @@
     },
     {
       "ticker": "INF",
-      "status": "reachable-no-matches",
-      "matchedLinkCount": 0,
-      "matchedLinkCountBySignal": {
-        "earnings": 0,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.informa.com/investors/results-presentations/: 403 Client Error: Forbidden for url: https://www.informa.com/investors/results-presentations/"
     },
     {
       "ticker": "ITRK",
@@ -638,11 +638,11 @@
     },
     {
       "ticker": "LGEN",
-      "status": "active",
-      "matchedLinkCount": 8,
+      "status": "reachable-no-matches",
+      "matchedLinkCount": 0,
       "matchedLinkCountBySignal": {
         "earnings": 0,
-        "succession": 8
+        "succession": 0
       }
     },
     {
@@ -657,18 +657,18 @@
     {
       "ticker": "MNG",
       "status": "active",
-      "matchedLinkCount": 2,
+      "matchedLinkCount": 1,
       "matchedLinkCountBySignal": {
         "earnings": 1,
-        "succession": 1
+        "succession": 0
       }
     },
     {
       "ticker": "MTLN",
       "status": "active",
-      "matchedLinkCount": 4,
+      "matchedLinkCount": 3,
       "matchedLinkCountBySignal": {
-        "earnings": 4,
+        "earnings": 3,
         "succession": 0
       }
     },
@@ -690,10 +690,10 @@
     {
       "ticker": "ITH",
       "status": "active",
-      "matchedLinkCount": 39,
+      "matchedLinkCount": 6,
       "matchedLinkCountBySignal": {
-        "earnings": 33,
-        "succession": 6
+        "earnings": 4,
+        "succession": 2
       }
     },
     {
@@ -708,10 +708,10 @@
     {
       "ticker": "PRU",
       "status": "active",
-      "matchedLinkCount": 54,
+      "matchedLinkCount": 11,
       "matchedLinkCountBySignal": {
-        "earnings": 23,
-        "succession": 31
+        "earnings": 5,
+        "succession": 6
       }
     },
     {
@@ -819,15 +819,6 @@
     {
       "ticker": "SDLF",
       "status": "active",
-      "matchedLinkCount": 42,
-      "matchedLinkCountBySignal": {
-        "earnings": 8,
-        "succession": 34
-      }
-    },
-    {
-      "ticker": "STJ",
-      "status": "active",
       "matchedLinkCount": 9,
       "matchedLinkCountBySignal": {
         "earnings": 8,
@@ -835,21 +826,30 @@
       }
     },
     {
+      "ticker": "STJ",
+      "status": "active",
+      "matchedLinkCount": 5,
+      "matchedLinkCountBySignal": {
+        "earnings": 5,
+        "succession": 0
+      }
+    },
+    {
       "ticker": "BBOX",
       "status": "active",
-      "matchedLinkCount": 2,
+      "matchedLinkCount": 1,
       "matchedLinkCountBySignal": {
-        "earnings": 2,
+        "earnings": 1,
         "succession": 0
       }
     },
     {
       "ticker": "UU",
       "status": "active",
-      "matchedLinkCount": 6,
+      "matchedLinkCount": 5,
       "matchedLinkCountBySignal": {
         "earnings": 4,
-        "succession": 2
+        "succession": 1
       }
     },
     {
