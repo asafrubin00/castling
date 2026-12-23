@@ -12,14 +12,16 @@
           "roleStartDate": "2023-01-01",
           "sourceUrl": "https://www.shell.com/who-we-are/leadership/board-of-directors/wael-sawan.html",
           "sourceLabel": "Shell leadership profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Sir Andrew Mackenzie",
           "roleStartDate": "2021-05-18",
           "sourceUrl": "https://www.shell.com/who-we-are/leadership/board-of-directors/andrew-mackenzie.html",
           "sourceLabel": "Shell leadership profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -33,14 +35,18 @@
           "roleStartDate": "2001-01-01",
           "sourceUrl": "https://www.nextplc.co.uk/about-next/our-board",
           "sourceLabel": "Next board profile",
-          "datePrecision": "year"
+          "datePrecision": "year",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.nextplc.co.uk/about-next/our-board"
         },
         "chair": {
           "name": "Michael Roney",
           "roleStartDate": "2017-08-01",
           "sourceUrl": "https://www.nextplc.co.uk/about-next/our-board",
           "sourceLabel": "Next board profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.nextplc.co.uk/about-next/our-board"
         }
       }
     },
@@ -54,14 +60,18 @@
           "roleStartDate": "2022-05-25",
           "sourceUrl": "https://corporate.marksandspencer.com/newsroom/press-releases/ms-appoints-strong-new-leadership-team-accelerate-progress-transformation",
           "sourceLabel": "M&S leadership announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://corporate.marksandspencer.com/about-us/our-leadership"
         },
         "chair": {
           "name": "Archie Norman",
           "roleStartDate": "2017-09-01",
           "sourceUrl": "https://corporate.marksandspencer.com/newsroom/press-releases/marks-and-spencer-chairmanship",
           "sourceLabel": "M&S chair tenure announcement",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://corporate.marksandspencer.com/about-us/our-leadership"
         }
       }
     },
@@ -75,16 +85,29 @@
           "roleStartDate": "2020-04-14",
           "sourceUrl": "https://www.centrica.com/media-centre/news/2020/group-chief-executive-appointment/",
           "sourceLabel": "Centrica CEO appointment announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
+          "name": "Kevin O'Byrne",
+          "roleStartDate": "2024-12-16",
+          "sourceUrl": "https://www.centrica.com/media-centre/news/2024/kevin-o-byrne-to-succeed-scott-wheway-as-chair-of-centrica-plc-in-december-2024/",
+          "sourceLabel": "Centrica Chair succession announcement",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
+        }
+      },
+      "previousRoles": [
+        {
+          "role": "chair",
           "name": "Scott Wheway",
           "roleStartDate": "2020-03-17",
+          "roleEndDate": "2024-12-16",
           "sourceUrl": "https://www.centrica.com/media-centre/news/2020/board-changes/",
           "sourceLabel": "Centrica board changes announcement",
           "datePrecision": "day"
         }
-      }
+      ]
     },
     {
       "companyName": "London Stock Exchange Group",
@@ -96,14 +119,18 @@
           "roleStartDate": "2018-08-01",
           "sourceUrl": "https://www.lseg.com/en/about-us/board-of-directors",
           "sourceLabel": "LSEG board profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.lseg.com/en/about-us/board-of-directors"
         },
         "chair": {
           "name": "Don Robert CBE",
           "roleStartDate": "2019-05-01",
           "sourceUrl": "https://www.lseg.com/en/about-us/board-of-directors",
           "sourceLabel": "LSEG board profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.lseg.com/en/about-us/board-of-directors"
         }
       }
     },
@@ -117,14 +144,18 @@
           "roleStartDate": "2025-03-01",
           "sourceUrl": "https://www.unilever.com/files/unilever-annual-report-on-form-20-f-2025.pdf",
           "sourceLabel": "Unilever 2025 Annual Report",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-10-27",
+          "currentSourceUrl": "https://www.unilever.com/our-company/our-leadership/"
         },
         "chair": {
           "name": "Ian Meakins",
           "roleStartDate": "2023-12-01",
           "sourceUrl": "https://www.unilever.com/files/unilever-annual-report-on-form-20-f-2025.pdf",
           "sourceLabel": "Unilever 2025 Annual Report",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-10-27",
+          "currentSourceUrl": "https://www.unilever.com/our-company/our-leadership/"
         }
       }
     },
@@ -138,14 +169,18 @@
           "roleStartDate": "2023-07-01",
           "sourceUrl": "https://www.ihgplc.com/about-us/our-leadership/executive-committee/elie-maalouf",
           "sourceLabel": "IHG executive profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.ihgplc.com/en/about-us/our-leadership/our-board/elie-maalouf"
         },
         "chair": {
           "name": "Deanna Oppenheimer",
           "roleStartDate": "2022-09-01",
           "sourceUrl": "https://www.ihgplc.com/en/news-and-media/news-releases/2022/retirement-of-patrick-cescau-as-chair-to-be-succeeded-by-deanna-oppenheimer",
           "sourceLabel": "IHG chair succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.ihgplc.com/en/about-us/our-leadership/our-board/deanna-oppenheimer"
         }
       }
     },
@@ -159,14 +194,18 @@
           "roleStartDate": "2025-08-25",
           "sourceUrl": "https://www.riotinto.com/news/releases/2025/rio-tinto-appoints-simon-trott-as-chief-executive",
           "sourceLabel": "Rio Tinto CEO appointment announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.riotinto.com/about/executive-committee/simon-trott"
         },
         "chair": {
           "name": "Dominic Barton",
           "roleStartDate": "2022-05-05",
           "sourceUrl": "https://www.riotinto.com/news/releases/2021/dominic-barton-to-succeed-simon-thompson-as-chair",
           "sourceLabel": "Rio Tinto chair appointment announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.riotinto.com/about/board-of-directors"
         }
       }
     },
@@ -180,14 +219,18 @@
           "roleStartDate": "2024-09-02",
           "sourceUrl": "https://www.hsbc.com/who-we-are/our-people/board-of-directors/georges-elhedery",
           "sourceLabel": "HSBC Group Chief Executive profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.hsbc.com/who-we-are/our-people/board-of-directors/georges-elhedery"
         },
         "chair": {
           "name": "Brendan Nelson",
           "roleStartDate": "2025-10-01",
           "sourceUrl": "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/brendan-nelson-appointed-as-group-chair",
           "sourceLabel": "HSBC Group Chair appointment announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.hsbc.com/who-we-are/our-people/board-of-directors/brendan-nelson"
         }
       }
     },
@@ -201,14 +244,16 @@
           "roleStartDate": "2024-03-06",
           "sourceUrl": "https://www.melroseplc.net/media/qc0eu5o1/melrose-annual-report25.pdf",
           "sourceLabel": "Melrose 2025 Annual Report",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Chris Grigg",
           "roleStartDate": "2025-03-30",
           "sourceUrl": "https://www.melroseplc.net/governance/board-committees/",
           "sourceLabel": "Melrose Board and Committees profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -222,14 +267,17 @@
           "roleStartDate": "2025-11-06",
           "sourceUrl": "https://www.convatecgroup.com/media/press-releases/2025/chief-executive-officer-and-chief-financial-officer-appointments/",
           "sourceLabel": "Convatec CEO appointment announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.convatecgroup.com/about-us/our-leadership-team/"
         },
         "chair": {
           "name": "Dr John McAdam CBE",
           "roleStartDate": "2019-09-30",
           "sourceUrl": "https://www.convatecgroup.com/media-articles/press-releases/2019/john-mcadam-appointed-chairman-of-convatec/",
           "sourceLabel": "Convatec Chair appointment announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -243,14 +291,18 @@
           "roleStartDate": "2016-12-28",
           "sourceUrl": "https://ir.cocacolaep.com/news-releases/news-release-details/damian-gammell-succeed-john-f-brock-chief-executive-officer-coca",
           "sourceLabel": "CCEP CEO succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.cocacolaep.com/who-we-are/governance/board-of-directors/"
         },
         "chair": {
           "name": "Sol Daurella",
           "roleStartDate": "2016-05-01",
           "sourceUrl": "https://www.cocacolaep.com/who-we-are/governance/board-of-directors/",
           "sourceLabel": "CCEP Board of Directors profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.cocacolaep.com/who-we-are/governance/board-of-directors/"
         }
       }
     },
@@ -264,14 +316,18 @@
           "roleStartDate": "2022-04-19",
           "sourceUrl": "https://www.angloamerican.com/media/press-releases/2021/03-11-2021",
           "sourceLabel": "Anglo American CEO succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.angloamerican.com/about-us/leadership-team"
         },
         "chair": {
           "name": "Stuart Chambers",
           "roleStartDate": "2017-11-01",
           "sourceUrl": "https://www.angloamerican.com/about-us/leadership-team",
           "sourceLabel": "Anglo American leadership profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.angloamerican.com/about-us/leadership-team"
         }
       }
     },
@@ -285,17 +341,38 @@
           "roleStartDate": "2026-04-01",
           "sourceUrl": "https://www.bp.com/en-GB/about-us/our-organization/global-leadership-team/meg-oneill",
           "sourceLabel": "BP Chief Executive appointment announcement",
-          "verifiedAt": "2026-11-19",
+          "verifiedAt": "2026-12-23",
           "datePrecision": "day"
         },
         "chair": {
+          "name": "Ian Tyler",
+          "roleStartDate": "2026-09-02",
+          "sourceUrl": "https://www.bp.com/press-and-publications/press-releases/ian-tyler-appointed-bp-chair",
+          "sourceLabel": "BP Chair appointment (2 September 2026)",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
+        }
+      },
+      "previousRoles": [
+        {
+          "role": "chair",
           "name": "Albert Manifold",
           "roleStartDate": "2025-10-01",
+          "roleEndDate": "2026-05-26",
           "sourceUrl": "https://www.bp.com/content/dam/bp/business-sites/en/global/corporate/pdfs/news-and-insights/press-releases/albert-manifold-appointed-bp-plc-chair.pdf",
           "sourceLabel": "BP Chair appointment announcement",
           "datePrecision": "day"
+        },
+        {
+          "role": "chair",
+          "name": "Ian Tyler (interim)",
+          "roleStartDate": "2026-05-26",
+          "roleEndDate": "2026-09-02",
+          "sourceUrl": "https://www.bp.com/press-and-publications/press-releases/bp-chair-2026",
+          "sourceLabel": "BP interim Chair announcement (26 May 2026)",
+          "datePrecision": "day"
         }
-      }
+      ]
     },
     {
       "companyName": "Computacenter",
@@ -307,16 +384,31 @@
           "roleStartDate": "1994-12-01",
           "sourceUrl": "https://investors.computacenter.com/static-files/59e43309-7544-4c44-9b85-9f9cef8b83d2",
           "sourceLabel": "Computacenter AGM director profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://investors.computacenter.com/board-member/mike-norris"
         },
         "chair": {
+          "name": "Pauline Campbell",
+          "roleStartDate": "2024-05-14",
+          "sourceUrl": "https://investors.computacenter.com/news-releases/news-release-details/computacenter-change-chair",
+          "sourceLabel": "Computacenter change of Chair",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://investors.computacenter.com/corporate-governance"
+        }
+      },
+      "previousRoles": [
+        {
+          "role": "chair",
           "name": "Peter Ryan",
           "roleStartDate": "2019-05-16",
+          "roleEndDate": "2024-05-14",
           "sourceUrl": "https://investors.computacenter.com/news-releases/news-release-details/computacenter-appointment-chairman",
           "sourceLabel": "Computacenter Chair appointment announcement",
           "datePrecision": "day"
         }
-      }
+      ]
     },
     {
       "companyName": "IMI",
@@ -328,14 +420,16 @@
           "roleStartDate": "2019-05-09",
           "sourceUrl": "https://www.imiplc.com/en/news-insights/ceo-succession/",
           "sourceLabel": "IMI CEO succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Jamie Pike",
           "roleStartDate": "2025-01-01",
           "sourceUrl": "https://www.imiplc.com/en/news-insights/jamie-pike-to-succeed-lord-smith-of-kelvin-as-chair/",
           "sourceLabel": "IMI Chair succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -349,16 +443,31 @@
           "roleStartDate": "2026-03-16",
           "sourceUrl": "https://www.rentokil-initial.com/media/news-releases/2026/13-01-2026.aspx",
           "sourceLabel": "Rentokil Initial CEO appointment announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.rentokil-initial.com/about-us/leadership/board-of-directors.aspx"
         },
         "chair": {
+          "name": "Thérèse Esperdy",
+          "roleStartDate": "2026-09-01",
+          "sourceUrl": "https://www.investegate.co.uk/announcement/rns/rentokil-initial--rto/directorate-change/9520341",
+          "sourceLabel": "Rentokil Initial Chair succession (RNS)",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.rentokil-initial.com/about-us/leadership/board-of-directors.aspx"
+        }
+      },
+      "previousRoles": [
+        {
+          "role": "chair",
           "name": "Richard Solomons",
           "roleStartDate": "2019-05-01",
+          "roleEndDate": "2026-09-01",
           "sourceUrl": "https://www.rentokil-initial.com/about-us/leadership/board-of-directors.aspx",
           "sourceLabel": "Rentokil Initial Board profile",
           "datePrecision": "month"
         }
-      }
+      ]
     },
     {
       "companyName": "Kingfisher plc",
@@ -367,12 +476,12 @@
       "roles": {
         "ceo": {
           "name": "Thierry Garnier",
-          "roleStartDate": "2019-09-01",
+          "roleStartDate": "2019-09-25",
           "sourceUrl": "https://www.kingfisher.com/media/news/2026/directorate-change",
           "sourceLabel": "Kingfisher CEO transition announcement",
-          "datePrecision": "month",
+          "datePrecision": "day",
           "currentSourceUrl": "https://www.kingfisher.com/about-us/our-leadership",
-          "verifiedAt": "2026-12-08"
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Claudia Arney",
@@ -381,7 +490,7 @@
           "sourceLabel": "Kingfisher Chair succession announcement",
           "datePrecision": "day",
           "currentSourceUrl": "https://www.kingfisher.com/about-us/our-leadership",
-          "verifiedAt": "2026-12-08"
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -395,14 +504,18 @@
           "roleStartDate": "2016-04-08",
           "sourceUrl": "https://www.antofagasta.co.uk/investors/news/2016/iv%C3%A1n-arriagada-succeeds-diego-hern%C3%A1ndez-as-ceo-of-antofagasta-plc/",
           "sourceLabel": "Antofagasta CEO succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.antofagasta.co.uk/about-us/leadership-team/senior-management/"
         },
         "chair": {
           "name": "Jean-Paul Luksic",
           "roleStartDate": "2004-01-01",
           "sourceUrl": "https://www.antofagasta.co.uk/about-us/leadership-team/board/",
           "sourceLabel": "Antofagasta Board profile",
-          "datePrecision": "year"
+          "datePrecision": "year",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.antofagasta.co.uk/about-us/leadership-team/board/"
         }
       }
     },
@@ -416,14 +529,18 @@
           "roleStartDate": "2023-07-25",
           "sourceUrl": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/our-updates/2024/feb/natwest-group-ceo-appointment.html",
           "sourceLabel": "NatWest Group CEO appointment announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.natwestgroup.com/who-we-are/board-and-governance/group-board.html"
         },
         "chair": {
           "name": "Rick Haythornthwaite",
           "roleStartDate": "2024-04-15",
           "sourceUrl": "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/documents/agm-display-documents/2026/2026-agm-letter-to-shareholders.pdf",
           "sourceLabel": "NatWest Group 2026 AGM circular",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.natwestgroup.com/who-we-are/board-and-governance/group-board.html"
         }
       }
     },
@@ -437,14 +554,16 @@
           "roleStartDate": "2012-10-01",
           "sourceUrl": "https://www.astrazeneca.com/content/dam/az/Investor_Relations/Annual-report-2015/AZ_Corporate_Governance_2015.pdf",
           "sourceLabel": "AstraZeneca Corporate Governance report",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Michel Demaré",
           "roleStartDate": "2023-04-27",
           "sourceUrl": "https://www.astrazeneca.com/content/dam/az/PDF/2025/Notice-of-Meeting-2025.pdf",
           "sourceLabel": "AstraZeneca AGM notice and Board profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -458,14 +577,18 @@
           "roleStartDate": "2021-11-01",
           "sourceUrl": "https://home.barclays/who-we-are/structure-and-leadership/leadership/c-s-venkatakrishnan/",
           "sourceLabel": "Barclays Group Chief Executive profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://home.barclays/who-we-are/structure-and-leadership/leadership/c-s-venkatakrishnan/"
         },
         "chair": {
           "name": "Nigel Higgins",
           "roleStartDate": "2019-05-02",
           "sourceUrl": "https://home.barclays/who-we-are/structure-and-leadership/leadership/nigel-higgins/",
           "sourceLabel": "Barclays Group Chair profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://home.barclays/who-we-are/structure-and-leadership/leadership/nigel-higgins/"
         }
       }
     },
@@ -479,14 +602,16 @@
           "roleStartDate": "2020-10-01",
           "sourceUrl": "https://www.tescoplc.com/about/board-board-committees-and-executive-committee/executive-committee/",
           "sourceLabel": "Tesco Executive Committee profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-10-07"
         },
         "chair": {
           "name": "Dr Gerry Murphy",
           "roleStartDate": "2023-09-01",
           "sourceUrl": "https://www.tescoplc.com/AGM2025",
           "sourceLabel": "Tesco 2025 AGM notice",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-10-07"
         }
       }
     },
@@ -500,14 +625,16 @@
           "roleStartDate": "2017-07-01",
           "sourceUrl": "https://www.baesystems.com/en/article/notice-of-directorate-change",
           "sourceLabel": "BAE Systems CEO succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Cressida Hogg",
           "roleStartDate": "2023-05-04",
           "sourceUrl": "https://www.baesystems.com/en-us/article/chair-designate",
           "sourceLabel": "BAE Systems Chair succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -521,14 +648,16 @@
           "roleStartDate": "2025-11-17",
           "sourceUrl": "https://www.nationalgrid.com/media-centre/press-releases/john-pettigrew-announces-chief-executive-succession-plan",
           "sourceLabel": "National Grid CEO succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Paula Rosput Reynolds",
           "roleStartDate": "2021-05-31",
           "sourceUrl": "https://www.nationalgrid.com/about-us/our-leadership-team/the-board/paula-rosput-reynolds",
           "sourceLabel": "National Grid Chair profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -542,14 +671,18 @@
           "roleStartDate": "2012-05-01",
           "sourceUrl": "https://www.3i.com/about-us/our-team/executive-committee/simon-borrows/",
           "sourceLabel": "3i Chief Executive profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.3i.com/about-us/our-team/executive-committee/simon-borrows/"
         },
         "chair": {
           "name": "David Hutchison OBE",
           "roleStartDate": "2021-11-01",
           "sourceUrl": "https://www.3i.com/about-us/our-team/board-of-directors/david-hutchison-obe/",
           "sourceLabel": "3i Chair profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.3i.com/about-us/our-team/board-of-directors/david-hutchison-obe/"
         }
       }
     },
@@ -563,14 +696,16 @@
           "roleStartDate": "2005-04-01",
           "sourceUrl": "https://www.abf.co.uk/about-us/corporate-governance/board-of-directors",
           "sourceLabel": "ABF Board profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Michael McLintock",
           "roleStartDate": "2018-04-11",
           "sourceUrl": "https://www.abf.co.uk/media/news/2018/2018-directorate-change",
           "sourceLabel": "ABF directorate change",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -584,14 +719,18 @@
           "roleStartDate": "2020-07-06",
           "sourceUrl": "https://www.aviva.com/about-us/our-board-and-executives-overview/leader-profiles/amanda-blanc/",
           "sourceLabel": "Aviva Group CEO profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.aviva.com/about-us/our-board-and-executives-overview/leader-profiles/amanda-blanc/"
         },
         "chair": {
           "name": "George Culmer",
           "roleStartDate": "2020-05-27",
           "sourceUrl": "https://www.aviva.com/about-us/leader-profiles/george-culmer/",
           "sourceLabel": "Aviva Chair profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.aviva.com/about-us/our-board-and-executives-overview/leader-profiles/george-culmer/"
         }
       }
     },
@@ -601,20 +740,35 @@
       "trackerAliases": [],
       "roles": {
         "ceo": {
-          "name": "David Lockwood OBE",
-          "roleStartDate": "2020-09-14",
-          "sourceUrl": "https://www.babcockinternational.com/news/babcock-appoints-new-chief-executive/",
-          "sourceLabel": "Babcock Chief Executive appointment",
-          "datePrecision": "day"
+          "name": "Harry Holt",
+          "roleStartDate": "2026-07-31",
+          "sourceUrl": "https://www.investegate.co.uk/announcement/rns/babcock-international-group--bab/directorate-change/9652657",
+          "sourceLabel": "Babcock CEO handover (RNS, 3 July 2026)",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.babcockinternational.com/who-we-are/leadership-and-governance/the-board/harry-holt-dso-obe/"
         },
         "chair": {
           "name": "Dame Ruth Cairnie DBE",
           "roleStartDate": "2019-07-18",
           "sourceUrl": "https://www.babcockinternational.com/who-we-are/leadership-and-governance/the-board/ruth-cairnie/",
           "sourceLabel": "Babcock Chair profile",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.babcockinternational.com/who-we-are/leadership-and-governance/the-board/ruth-cairnie/"
+        }
+      },
+      "previousRoles": [
+        {
+          "role": "ceo",
+          "name": "David Lockwood OBE",
+          "roleStartDate": "2020-09-14",
+          "roleEndDate": "2026-07-31",
+          "sourceUrl": "https://www.babcockinternational.com/news/babcock-appoints-new-chief-executive/",
+          "sourceLabel": "Babcock Chief Executive appointment",
           "datePrecision": "day"
         }
-      }
+      ]
     },
     {
       "companyName": "Barratt Redrow",
@@ -633,11 +787,12 @@
       "roles": {
         "ceo": {
           "name": "Dean Banks",
-          "roleStartDate": "2026-09-01",
-          "sourceUrl": "https://www.barrattredrow.co.uk/about-us/leadership/the-board",
-          "sourceLabel": "Current Board profile confirms Chief Executive appointment in September 2026",
-          "datePrecision": "month",
-          "verifiedAt": "2026-11-22"
+          "roleStartDate": "2026-09-21",
+          "sourceUrl": "https://www.investegate.co.uk/announcement/rns/barratt-redrow--btrw/confirmation-of-chief-executive-officer-start-date/9638046",
+          "sourceLabel": "Barratt Redrow CEO start-date confirmation (RNS)",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.barrattredrow.co.uk/about-us/leadership/the-board"
         },
         "chair": {
           "name": "Caroline Silver",
@@ -645,30 +800,33 @@
           "sourceUrl": "https://www.barrattredrow.co.uk/about-us/leadership/the-board",
           "sourceLabel": "Current Board profile confirms Chair appointment in July 2023",
           "datePrecision": "month",
-          "verifiedAt": "2026-11-22"
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.barrattredrow.co.uk/about-us/leadership/the-board"
         }
       }
     },
     {
       "companyName": "Balfour Beatty",
       "ticker": "BBY",
-      "trackerAliases": [
-        "BALFOUR BEATTY PLC"
-      ],
+      "trackerAliases": ["BALFOUR BEATTY PLC"],
       "roles": {
         "ceo": {
           "name": "Philip Hoare",
           "roleStartDate": "2025-09-08",
           "sourceUrl": "https://www.balfourbeatty.com/media/mbpdohql/balfour-beatty-annual-general-meeting-2026.pdf",
           "sourceLabel": "Balfour Beatty 2026 AGM notice",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.balfourbeatty.com/about-us/leadership/"
         },
         "chair": {
           "name": "Charles Allen, Lord Allen of Kensington",
           "roleStartDate": "2021-07-20",
           "sourceUrl": "https://www.balfourbeatty.com/media-centre/latest/chairman-succession/",
           "sourceLabel": "Balfour Beatty Chair succession announcement",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.balfourbeatty.com/about-us/leadership/"
         }
       }
     },
@@ -682,14 +840,16 @@
           "roleStartDate": "2023-05-15",
           "sourceUrl": "https://www.bat.com/media/press-releases/_2023/may/may-15---bat-announces-tadeu-marroco-as-chief-executive",
           "sourceLabel": "BAT Chief Executive appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Luc Jobin",
           "roleStartDate": "2021-04-28",
           "sourceUrl": "https://www.bat.com/media/press-releases/_2026/february/board-update-chair-extension-and-senior-independent-director-appointment",
           "sourceLabel": "BAT Chair extension and succession update",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -716,7 +876,7 @@
           "sourceLabel": "Confirmed CEO start date; current Board lists Jo McNamara",
           "currentSourceUrl": "https://www.britishland.com/about-us/board-and-leadership/",
           "datePrecision": "day",
-          "verifiedAt": "2026-11-22"
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "William Rucker",
@@ -725,7 +885,7 @@
           "sourceLabel": "British Land Chair appointment",
           "datePrecision": "day",
           "currentSourceUrl": "https://www.britishland.com/about-us/board-and-leadership/",
-          "verifiedAt": "2026-11-22"
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -739,14 +899,18 @@
           "roleStartDate": "2024-02-01",
           "sourceUrl": "https://www.bt.com/about/bt/our-board",
           "sourceLabel": "BT Group Board profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.bt.com/about/bt/our-board/allison-kirkby"
         },
         "chair": {
           "name": "Adam Crozier",
           "roleStartDate": "2021-12-01",
           "sourceUrl": "https://www.bt.com/about/bt/our-board/adam-crozier",
           "sourceLabel": "BT Group Chair profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.bt.com/about/bt/our-board/adam-crozier"
         }
       }
     },
@@ -760,14 +924,18 @@
           "roleStartDate": "2016-04-20",
           "sourceUrl": "https://www.bunzl.com/newsroom/retirement-of-michael-roney-and-appointment-of-frank-van-zanten-as-chief-executive/",
           "sourceLabel": "Bunzl Chief Executive appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.bunzl.com/about-us/our-leadership/"
         },
         "chair": {
           "name": "Peter Ventress",
           "roleStartDate": "2020-04-01",
           "sourceUrl": "https://www.bunzl.com/about-us/our-leadership/",
           "sourceLabel": "Bunzl leadership profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.bunzl.com/about-us/our-leadership/"
         }
       }
     },
@@ -794,7 +962,7 @@
           "sourceLabel": "Burberry 2024/25 Annual Report; current leadership page rechecked",
           "currentSourceUrl": "https://www.burberryplc.com/company/leadership-team",
           "datePrecision": "day",
-          "verifiedAt": "2026-11-23"
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "William Jackson",
@@ -802,7 +970,7 @@
           "sourceUrl": "https://www.burberryplc.com/company/leadership-team",
           "sourceLabel": "Current leadership page confirms Chair appointment on 12 November 2026",
           "datePrecision": "day",
-          "verifiedAt": "2026-11-23"
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -813,17 +981,19 @@
       "roles": {
         "ceo": {
           "name": "Zoran Bogdanovic",
-          "roleStartDate": "2017-12-01",
-          "sourceUrl": "https://www.coca-colahellenic.com/en/about-us/corporate-governance/executive-leadership-team",
-          "sourceLabel": "Coca-Cola HBC Executive Leadership profile",
-          "datePrecision": "month"
+          "roleStartDate": "2017-12-07",
+          "sourceUrl": "https://www.lse.co.uk/rns/appointment-of-chief-executive-officer-pi3e05k0oxyl2qh.html",
+          "sourceLabel": "Coca-Cola HBC CEO appointment (RNS)",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Anastassis G. David",
-          "roleStartDate": "2016-01-01",
-          "sourceUrl": "https://www.coca-colahellenic.com/en/about-us/corporate-governance/the-board",
-          "sourceLabel": "Coca-Cola HBC Board profile",
-          "datePrecision": "month"
+          "roleStartDate": "2016-01-27",
+          "sourceUrl": "https://ie.coca-colahellenic.com/content/dam/cch/ie/documents/a-more-sustainable-future/landing-page/coca-cola-hbc_2015-integrated-annual-report-1.pdf.downloadasset.pdf",
+          "sourceLabel": "Coca-Cola HBC 2015 annual report",
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -837,14 +1007,16 @@
           "roleStartDate": "2018-01-01",
           "sourceUrl": "https://www.compass-group.com/en/media/news/2018/dominic-blakemore.html",
           "sourceLabel": "Compass Group Chief Executive appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Ian Meakins",
           "roleStartDate": "2020-12-01",
           "sourceUrl": "https://www.compass-group.com/en/who-we-are/ourleadership/leadership.html",
           "sourceLabel": "Compass Group Board profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -858,14 +1030,18 @@
           "roleStartDate": "2012-01-01",
           "sourceUrl": "https://www.croda.com/en-gb/about-us/leadership",
           "sourceLabel": "Croda leadership profile",
-          "datePrecision": "year"
+          "datePrecision": "year",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.croda.com/en-gb/about-us/leadership"
         },
         "chair": {
           "name": "Danuta Gray",
           "roleStartDate": "2024-04-24",
           "sourceUrl": "https://www.croda.com/en-gb/media-hub/news/appointments/appointment-of-chair-designate",
           "sourceLabel": "Croda Chair appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.croda.com/en-gb/about-us/leadership"
         }
       }
     },
@@ -879,14 +1055,18 @@
           "roleStartDate": "2026-01-01",
           "sourceUrl": "https://www.diageo.com/en/news-and-media/press-releases/2025/sir-dave-lewis-appointed-diageo-plc-ceo",
           "sourceLabel": "Diageo Chief Executive appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.diageo.com/en/our-business/board-of-directors"
         },
         "chair": {
           "name": "Sir John Manzoni",
           "roleStartDate": "2025-02-05",
           "sourceUrl": "https://www.diageo.com/en/our-business/corporate-governance/remuneration-at-diageo.",
           "sourceLabel": "Diageo Chair terms",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.diageo.com/en/our-business/board-of-directors"
         }
       }
     },
@@ -900,14 +1080,18 @@
           "roleStartDate": "2025-01-01",
           "sourceUrl": "https://corporate.easyjet.com/about/leadership/person-details/default.aspx?ItemId=30ccfb35-5867-4e42-9588-aea959215f63",
           "sourceLabel": "easyJet Chief Executive profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://corporate.easyjet.com/about/leadership/person-details/default.aspx?ItemId=30ccfb35-5867-4e42-9588-aea959215f63"
         },
         "chair": {
           "name": "Sir Stephen Hester",
           "roleStartDate": "2021-12-01",
           "sourceUrl": "https://corporate.easyjet.com/about/leadership/person-details/default.aspx",
           "sourceLabel": "easyJet Chair profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://corporate.easyjet.com/about/leadership/person-details/default.aspx?ItemId=dce2e179-1c3c-405f-a0e9-7adce52ff033"
         }
       }
     },
@@ -921,14 +1105,18 @@
           "roleStartDate": "2014-07-16",
           "sourceUrl": "https://www.experianplc.com/newsroom/press-releases/2014/16-07-2014",
           "sourceLabel": "Experian Chief Executive appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.experianplc.com/about-us/board-and-senior-management/brian-cassin"
         },
         "chair": {
           "name": "Adam Crozier",
           "roleStartDate": "2026-07-22",
           "sourceUrl": "https://www.experianplc.com/about-us/board-and-senior-management/adam-crozier",
           "sourceLabel": "Experian Chair profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.experianplc.com/about-us/board-and-senior-management/adam-crozier"
         }
       }
     },
@@ -942,14 +1130,17 @@
           "roleStartDate": "2021-07-01",
           "sourceUrl": "https://www.glencore.com/who-we-are/our-leadership",
           "sourceLabel": "Glencore leadership profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.glencore.com/who-we-are/our-leadership"
         },
         "chair": {
           "name": "Kalidas Madhavpeddi",
           "roleStartDate": "2021-07-30",
           "sourceUrl": "https://www.glencore.com/media-and-insights/news/appointment-of-new-chairman",
           "sourceLabel": "Glencore Chair appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -963,14 +1154,18 @@
           "roleStartDate": "2026-01-01",
           "sourceUrl": "https://www.gsk.com/en-gb/media/press-releases/luke-miels-appointed-ceo-designate-for-gsk/",
           "sourceLabel": "GSK Chief Executive appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.gsk.com/en-gb/company/board-of-directors-and-leadership-team/luke-miels/"
         },
         "chair": {
           "name": "Sir Jonathan Symonds CBE",
           "roleStartDate": "2019-09-01",
           "sourceUrl": "https://www.gsk.com/en-gb/company/board-of-directors-and-leadership-team/sir-jonathan-symonds/",
           "sourceLabel": "GSK Chair profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.gsk.com/en-gb/company/board-of-directors-and-leadership-team/sir-jonathan-symonds/"
         }
       }
     },
@@ -984,14 +1179,16 @@
           "roleStartDate": "2022-07-18",
           "sourceUrl": "https://www.haleon.com/content/dam/haleon/corporate/documents/investors/agm/Haleon-notice-of-meeting-2026.pdf.downloadasset.pdf",
           "sourceLabel": "Haleon 2026 AGM notice",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         },
         "chair": {
           "name": "Manvinder Singh Banga",
           "roleStartDate": "2026-01-01",
           "sourceUrl": "https://www.haleon.com/investors/annual-report-2025",
           "sourceLabel": "Haleon 2025 Annual Report",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23"
         }
       }
     },
@@ -1005,14 +1202,18 @@
           "roleStartDate": "2020-09-08",
           "sourceUrl": "https://www.iairgroup.com/governance/board-of-directors/luis-gallego/",
           "sourceLabel": "IAG Chief Executive profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.iairgroup.com/governance/board-of-directors/"
         },
         "chair": {
           "name": "Javier Ferrán",
           "roleStartDate": "2021-01-07",
           "sourceUrl": "https://www.iairgroup.com/press-releases/2021/iag-chairman/",
           "sourceLabel": "IAG Chair appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.iairgroup.com/governance/board-of-directors/"
         }
       }
     },
@@ -1026,14 +1227,18 @@
           "roleStartDate": "2021-08-16",
           "sourceUrl": "https://www.lloydsbankinggroup.com/who-we-are/group-overview/directors-and-governance.html",
           "sourceLabel": "Lloyds Banking Group Board profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.lloydsbankinggroup.com/who-we-are/group-overview/directors-and-governance.html"
         },
         "chair": {
           "name": "Sir Robin Budenberg CBE",
           "roleStartDate": "2021-01-01",
           "sourceUrl": "https://www.lloydsbankinggroup.com/assets/pdfs/investors/shareholder-information/shareholder-meetings/2025-agm/2025-lbg-notice-of-agm.pdf",
           "sourceLabel": "Lloyds Banking Group AGM notice",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.lloydsbankinggroup.com/who-we-are/group-overview/directors-and-governance.html"
         }
       }
     },
@@ -1047,14 +1252,18 @@
           "roleStartDate": "2009-11-01",
           "sourceUrl": "https://www.relx.com/investors/corporate-governance/board-of-directors",
           "sourceLabel": "RELX Board profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.relx.com/investors/corporate-governance/board-of-directors"
         },
         "chair": {
           "name": "Paul Walker",
           "roleStartDate": "2021-03-01",
           "sourceUrl": "https://www.relx.com/investors/corporate-governance/board-of-directors",
           "sourceLabel": "RELX Board profile",
-          "datePrecision": "month"
+          "datePrecision": "month",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.relx.com/investors/corporate-governance/board-of-directors"
         }
       }
     },
@@ -1068,14 +1277,18 @@
           "roleStartDate": "2023-01-01",
           "sourceUrl": "https://www.rolls-royce.com/media/press-releases/2022/26-07-2022-rr-appoints-tufan-erginbilgic-as-chief-executive-officer.aspx",
           "sourceLabel": "Rolls-Royce Chief Executive appointment",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.rolls-royce.com/about/leadership/board.aspx"
         },
         "chair": {
           "name": "Dame Anita Frew",
           "roleStartDate": "2021-10-01",
           "sourceUrl": "https://www.rolls-royce.com/about/leadership/board.aspx",
           "sourceLabel": "Rolls-Royce Board profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.rolls-royce.com/about/leadership/board.aspx"
         }
       }
     },
@@ -1089,14 +1302,18 @@
           "roleStartDate": "2023-04-27",
           "sourceUrl": "https://www.vodafone.com/our-company/leadership/board-of-directors/margherita-della-valle",
           "sourceLabel": "Vodafone Group Chief Executive profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.vodafone.com/our-company/leadership/board-of-directors/margherita-della-valle"
         },
         "chair": {
           "name": "Jean-François van Boxmeer",
           "roleStartDate": "2020-11-03",
           "sourceUrl": "https://www.vodafone.com/our-company/leadership/board-of-directors/jean-francois-van-boxmeer",
           "sourceLabel": "Vodafone Group Chair profile",
-          "datePrecision": "day"
+          "datePrecision": "day",
+          "verifiedAt": "2026-12-23",
+          "currentSourceUrl": "https://www.vodafone.com/our-company/leadership/board-of-directors/jean-francois-van-boxmeer"
         }
       }
     }

@@ -11,8 +11,9 @@
         "succession"
       ],
       "detectedAt": "2026-12-23T15:13:41.558339+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "This announcement belongs to Oxford Metrics, not Airtel Money.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-458feccf41cd280e",
@@ -24,8 +25,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-23T15:13:41.558339+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-46cae34fcdf64295",
@@ -37,8 +39,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-21T17:13:45.100369+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "icg-eff0df46336443ff",
@@ -50,8 +53,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-16T18:23:57.929984+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-0f79d880f5695f90",
@@ -63,8 +67,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-15T03:21:50.353881+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ith-72b2bbb9f09a25a6",
@@ -76,8 +81,9 @@
         "succession"
       ],
       "detectedAt": "2026-12-15T03:21:50.353881+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "promoted",
+      "reviewNote": "Successor added to the open CEO succession; the start date is still unconfirmed.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "stj-cfd2d236421e99bf",
@@ -89,8 +95,9 @@
         "succession"
       ],
       "detectedAt": "2026-12-15T03:21:50.353881+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-da2d2ed9e481d71c",
@@ -102,8 +109,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-12T00:50:37.230201+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "stan-4d184fbb32b769d2",
@@ -115,8 +123,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-12T00:50:37.230201+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "expn-276ea1ddca89e8c1",
@@ -128,8 +137,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-11T00:42:17.090825+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-eed6a1a81cd3735b",
@@ -141,8 +151,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-11T00:42:17.090825+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-3a3088df7d51ea43",
@@ -154,8 +165,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-11T00:42:17.090825+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-8de50630f1e58258",
@@ -167,8 +179,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-08T19:47:56.111136+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-48947c0e37b62282",
@@ -180,8 +193,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-07T20:38:44.138209+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "stan-d7410fbea64e782c",
@@ -193,8 +207,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-07T20:38:44.138209+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-82d8cd6a2635ddf3",
@@ -206,8 +221,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-04T16:25:34.498300+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "lgen-b2c6358ca972f3d1",
@@ -219,8 +235,9 @@
         "succession"
       ],
       "detectedAt": "2026-12-02T04:59:43.282774+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-631189030dd5e665",
@@ -232,8 +249,9 @@
         "earnings"
       ],
       "detectedAt": "2026-12-02T04:59:43.282774+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "lgen-9da13c766c5e11d8",
@@ -245,8 +263,9 @@
         "succession"
       ],
       "detectedAt": "2026-11-30T20:03:29.224024+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-4650b3aab60f60e2",
@@ -258,8 +277,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-30T20:03:29.224024+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "lseg-d8239a44ade530d3",
@@ -271,8 +291,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-26T17:54:05.398857+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "jd-f2de8f10dbeca079",
@@ -298,8 +319,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-26T17:54:05.398857+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-e6e65062b9bc14ba",
@@ -311,8 +333,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-23T19:05:51.305247+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "bab-ceo-2026-11-23-calibration-reconciliation",
@@ -324,9 +347,9 @@
         "succession"
       ],
       "detectedAt": "2026-11-23T15:38:58+00:00",
-      "reviewedAt": "2026-11-23",
-      "status": "pending",
-      "reviewNote": "The annual-report landing page explicitly states Harry Holt becomes CEO on 1 August 2026, and his current Board profile confirms he is Group Chief Executive. Ruth Cairnie remains Chair; the current profile supports July 2019 but not the stored exact day. Publishing the CEO correction and completedAt=2026-08-01 would remove a process labelled active at the frozen 15 August calibration cutoff and change the historical comparison cohort. Held for dedicated audit reconciliation, outside this bounded batch; neither Babcock role was marked newly verified. Current profile: https://www.babcockinternational.com/who-we-are/leadership-and-governance/the-board/harry-holt-dso-obe/ ; Chair: https://www.babcockinternational.com/who-we-are/leadership-and-governance/the-board/ruth-cairnie/"
+      "reviewedAt": "2026-12-23",
+      "status": "promoted",
+      "reviewNote": "The calibration cohort is now frozen in its own snapshot, so the correction no longer changes it. Harry Holt recorded as CEO from 31 July 2026."
     },
     {
       "id": "mtln-bde65ae4e156d736",
@@ -338,8 +361,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-22T12:10:56.748549+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-71c5d68cc38e11ec",
@@ -351,8 +375,9 @@
         "succession"
       ],
       "detectedAt": "2026-11-20T16:23:13.754718+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "hlma-2f0f19abaf357af3",
@@ -364,8 +389,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T16:48:56.123149+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "jd-598dd2b2344d96da",
@@ -377,8 +403,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T16:48:56.123149+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "promoted",
+      "reviewNote": "FY27 guidance cut recorded.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ctec-dbe4424b098b0b77",
@@ -390,8 +417,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T06:48:11.353416+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Full-year earnings guidance was maintained; the currency and InnovaMatrix headwinds are inside it.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "blnd-08e000b189a129a7",
@@ -403,8 +431,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T06:48:11.353416+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was raised, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "expn-25b4deca76a9b39a",
@@ -416,8 +445,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T06:48:11.353416+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: the revenue growth range narrowed from 6-8% to 6-7%, but the earnings outlook held and margin guidance improved.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "dplm-6d186dc9074a4b96",
@@ -429,8 +459,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T06:48:11.353416+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: first guidance for the new financial year; no earlier guidance was cut.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "dplm-bbe5bc77989aae34",
@@ -442,8 +473,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T06:48:11.353416+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: first guidance for the new financial year; no earlier guidance was cut.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "dplm-b4b59d02ebfab647",
@@ -455,8 +487,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T06:48:11.353416+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: first guidance for the new financial year; no earlier guidance was cut.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "dplm-02fbea2c25855838",
@@ -468,8 +501,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-19T06:48:11.353416+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: first guidance for the new financial year; no earlier guidance was cut.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "lgen-b93cb6e24ab8f225",
@@ -481,8 +515,9 @@
         "succession"
       ],
       "detectedAt": "2026-11-19T06:48:11.353416+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "av-d66d4f629a017872",
@@ -494,8 +529,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "blnd-6a741730f6a46cf4",
@@ -507,8 +543,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "blnd-e5f6aab76c35084f",
@@ -534,8 +571,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "blnd-403cd13657ee470c",
@@ -547,8 +585,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "blnd-3a90886698687e3c",
@@ -560,8 +599,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "blnd-edf9bbdeb61a9110",
@@ -573,8 +613,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was raised, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "rr-bd2e93a4d4e198c6",
@@ -586,8 +627,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "dcc-030eeb6794328063",
@@ -599,8 +641,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: trading update with no cut to guidance and no quantified future profit impact.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "icg-e09d9f396045d761",
@@ -612,8 +655,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "icg-4ab51361dea21ed0",
@@ -625,8 +669,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "lgen-de01d091e6c8e77f",
@@ -638,8 +683,9 @@
         "succession"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-615739d92d7f1d33",
@@ -651,8 +697,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-16T16:52:40.161318+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-dabc3c1e34061def",
@@ -664,8 +711,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-09T17:18:23.187039+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-28dce49a47f70bf4",
@@ -677,8 +725,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-09T17:18:23.187039+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ihg-f69290fade2776e0",
@@ -690,8 +739,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Guidance was maintained. A higher 2027 interest cost was quantified, which is financing rather than a cut to profit guidance.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-16ba38a97e585f6f",
@@ -703,8 +753,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-19f65c9f61c0cc44",
@@ -716,8 +767,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-c905d9e59bd474b9",
@@ -729,8 +781,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-f4562033c2d2741d",
@@ -742,8 +795,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-dc304ce983ff7e29",
@@ -755,8 +809,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-0b86f7a681bae250",
@@ -768,8 +823,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-012fe9e982dde059",
@@ -781,8 +837,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-d3e444795af4555f",
@@ -794,8 +851,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-bb26f16c239e7c09",
@@ -807,8 +865,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-9e6402a324db781f",
@@ -820,8 +879,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-d1db50c628718e07",
@@ -833,8 +893,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-c9fa5c77c06af573",
@@ -846,8 +907,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-cdf358de8049644c",
@@ -859,8 +921,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-c70520b0bb22c2c5",
@@ -872,8 +935,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-eb7c63d03cd6b612",
@@ -885,8 +949,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-246f913a57fe45a9",
@@ -898,8 +963,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-b43b9620dab1648c",
@@ -911,8 +977,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-907a2c1bcfc8fd98",
@@ -924,8 +991,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-d5c19f52b95cee7f",
@@ -937,8 +1005,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-7db617851dff534d",
@@ -950,8 +1019,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-326e51d1643aa4b9",
@@ -963,8 +1033,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-06417c96f63d26c9",
@@ -976,8 +1047,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-3d0835fe68eabc19",
@@ -989,8 +1061,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Archived results document or transcript, not a new announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-c6c527a7567f201b",
@@ -1002,8 +1075,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccep-2fef69c0c4e1c913",
@@ -1015,8 +1089,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccc-8cd5f85742ce0ecc",
@@ -1028,8 +1103,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was raised, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "hsx-f3793d1b562c3c77",
@@ -1041,8 +1117,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "hsx-7325799886e357d7",
@@ -1054,8 +1131,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-35693e50baac80a5",
@@ -1067,8 +1145,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "wpp-491defe348e0145f",
@@ -1080,8 +1159,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "stan-6f4a425d823f228f",
@@ -1093,8 +1173,9 @@
         "earnings"
       ],
       "detectedAt": "2026-11-03T08:11:47.930541+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was raised, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "lseg-015172e61b40120a",
@@ -1106,8 +1187,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-26T14:02:06.011947+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was raised, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ihg-557fa18cb75112f3",
@@ -1119,8 +1201,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-26T14:02:06.011947+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Guidance was maintained. A higher 2027 interest cost was quantified, which is financing rather than a cut to profit guidance.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ihg-6ba45b85a886fc60",
@@ -1132,8 +1215,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-26T14:02:06.011947+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "bnzl-886233d330b40209",
@@ -1145,8 +1229,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-26T14:02:06.011947+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "rel-a7009b3899831af3",
@@ -1158,8 +1243,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-26T14:02:06.011947+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-a48f79330f85132b",
@@ -1171,8 +1257,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-26T14:02:06.011947+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sgro-492de7011a73a627",
@@ -1184,8 +1271,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-26T14:02:06.011947+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: trading update with no cut to guidance and no quantified future profit impact.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sgro-b5b805b103d416f0",
@@ -1197,8 +1285,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-26T14:02:06.011947+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: trading update with no cut to guidance and no quantified future profit impact.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "kgf-1e8fc758c5235450",
@@ -1224,8 +1313,9 @@
         "succession"
       ],
       "detectedAt": "2026-10-19T14:28:37.001102+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Non-executive and Senior Independent Director changes only.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "blnd-2b6185dbfbb68225",
@@ -1237,8 +1327,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-19T14:28:37.001102+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-93057c5d3c52a7ba",
@@ -1250,8 +1341,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-19T14:28:37.001102+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ith-b079207ed99450a2",
@@ -1263,8 +1355,9 @@
         "succession"
       ],
       "detectedAt": "2026-10-19T14:28:37.001102+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "promoted",
+      "reviewNote": "Recorded as an open CEO succession.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-aa634f6d7b3f9937",
@@ -1276,8 +1369,9 @@
         "succession"
       ],
       "detectedAt": "2026-10-19T14:28:37.001102+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "lgen-291f83d45bc55d14",
@@ -1289,8 +1383,9 @@
         "succession"
       ],
       "detectedAt": "2026-10-12T16:36:42.382254+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-9ce81bbe2a1aa986",
@@ -1302,8 +1397,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-12T16:36:42.382254+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-2d2e2afd33e71122",
@@ -1315,8 +1411,9 @@
         "succession"
       ],
       "detectedAt": "2026-10-12T16:36:42.382254+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-c52723437acd74df",
@@ -1328,8 +1425,9 @@
         "succession"
       ],
       "detectedAt": "2026-10-12T16:36:42.382254+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ihg-dd5322792f036612",
@@ -1341,8 +1439,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-06T08:54:05.210599+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "igg-0aaa0f2dea6e1315",
@@ -1354,8 +1453,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-06T08:54:05.210599+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Margin guidance was lowered, so this would qualify, but IG has left the FTSE 100 and is outside the live radar. Add it if IG returns.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-f8221cadf98c3c8f",
@@ -1367,8 +1467,9 @@
         "earnings"
       ],
       "detectedAt": "2026-10-06T08:54:05.210599+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "jd-f418c8bd873b6423",
@@ -1380,8 +1481,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-28T15:08:34.769169+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Repeats the \u00a3700m to \u00a3800m range already recorded from 20 August; no new cut.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-5c022b33032d7eb4",
@@ -1393,8 +1495,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-28T15:08:34.769169+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "pru-b7b62d3a99511cca",
@@ -1406,8 +1509,9 @@
         "succession"
       ],
       "detectedAt": "2026-09-28T15:08:34.769169+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "A regional or subsidiary CEO, not the group CEO or Chair.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "pru-fba874ce2acee5fa",
@@ -1419,8 +1523,9 @@
         "succession"
       ],
       "detectedAt": "2026-09-28T15:08:34.769169+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "A regional or subsidiary CEO, not the group CEO or Chair.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "smin-f2d63cc60cbef1e6",
@@ -1432,8 +1537,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-28T15:08:34.769169+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: first guidance for the new financial year; no earlier guidance was cut.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "uu-fb49fcd2c61547c2",
@@ -1445,8 +1551,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-28T15:08:34.769169+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ccc-7e31a94d44808019",
@@ -1458,8 +1565,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-22T03:29:03.671734+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was raised, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "jd-6e477a5effdf66b4",
@@ -1471,8 +1579,9 @@
         "succession"
       ],
       "detectedAt": "2026-09-22T03:29:03.671734+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "A regional CEO and group marketing chief, not the group CEO or Chair.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-afa3b052384ac190",
@@ -1484,8 +1593,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-22T03:29:03.671734+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Not an earnings announcement: research, financing, appointment or logistics page.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-0a8dd6bbc5a377f4",
@@ -1497,8 +1607,9 @@
         "succession"
       ],
       "detectedAt": "2026-09-22T03:29:03.671734+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-bda4350a60fd92b8",
@@ -1510,8 +1621,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-14T13:46:54.487368+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "rkt-3ea11012f72c23c0",
@@ -1524,8 +1636,9 @@
         "succession"
       ],
       "detectedAt": "2026-09-14T13:46:54.487368+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Operating margin guidance was maintained. A higher 2027 finance cost was quantified, which is financing rather than a cut to profit guidance. No CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-7959aa10daf59b2f",
@@ -1537,8 +1650,9 @@
         "succession"
       ],
       "detectedAt": "2026-09-14T13:46:54.487368+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "bnzl-0fa5a55f1306214c",
@@ -1550,8 +1664,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-07T13:23:28.058649+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was raised, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-867b164170b5efa2",
@@ -1563,8 +1678,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-07T13:23:28.058649+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-b6cee293033bc173",
@@ -1576,8 +1692,9 @@
         "earnings"
       ],
       "detectedAt": "2026-09-07T13:23:28.058649+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "mtln-342045c4fcb4b217",
@@ -1589,8 +1706,9 @@
         "earnings"
       ],
       "detectedAt": "2026-08-31T14:57:23.489748+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Share buyback, voting-rights or dealing notice under a results heading; not an earnings announcement.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "pru-d45657e6cde90090",
@@ -1602,8 +1720,9 @@
         "earnings"
       ],
       "detectedAt": "2026-08-31T14:57:23.489748+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "pru-d623c80aded77495",
@@ -1615,8 +1734,9 @@
         "earnings"
       ],
       "detectedAt": "2026-08-31T14:57:23.489748+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Reviewed: guidance was maintained, so there is no profit warning.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-ebabfe90190fa219",
@@ -1628,8 +1748,9 @@
         "succession"
       ],
       "detectedAt": "2026-08-31T14:57:23.489748+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-7856c399c3bc8d1c",
@@ -1641,8 +1762,9 @@
         "succession"
       ],
       "detectedAt": "2026-08-31T14:57:23.489748+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-3fa0d79149bcf8c1",
@@ -1654,8 +1776,9 @@
         "succession"
       ],
       "detectedAt": "2026-08-31T14:57:23.489748+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-ce1f47a1031ddc89",
@@ -1667,8 +1790,9 @@
         "succession"
       ],
       "detectedAt": "2026-08-31T14:57:23.489748+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "sdlf-0829c2b655d61bcb",
@@ -1680,8 +1804,9 @@
         "succession"
       ],
       "detectedAt": "2026-08-31T14:57:23.489748+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Matched the word retirement in pensions material; no CEO or Chair change.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "dge-469dfa1e076a0b75",
@@ -1693,8 +1818,9 @@
         "succession"
       ],
       "detectedAt": "2026-08-24T08:00:08.128822+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "dismissed",
+      "reviewNote": "Annual report statement from the current Chief Executive; no change announced.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "jd-f51c30f675387e9b",
@@ -1706,8 +1832,9 @@
         "earnings"
       ],
       "detectedAt": "2026-08-24T08:00:08.128822+00:00",
-      "status": "pending",
-      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+      "status": "promoted",
+      "reviewNote": "FY27 guidance cut recorded.",
+      "reviewedAt": "2026-12-23"
     },
     {
       "id": "ihg-901557669011489b",

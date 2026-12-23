@@ -1,0 +1,141 @@
+{
+  "note": "Wikipedia disagreements a person has checked against the issuer and found Castling to be right. An entry stops matching as soon as the Wikipedia text or our record changes.",
+  "reviews": [
+    {
+      "ticker": "AAF",
+      "role": "chair",
+      "recordedName": "Gopal Vittal",
+      "wikipediaText": "Sunil Bharti Mittal ( chairman ) Sunil Taldar ( CEO )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.airtel.africa/leadership"
+    },
+    {
+      "ticker": "ABDN",
+      "role": "chair",
+      "recordedName": "Torbjörn Magnusson",
+      "wikipediaText": "Sir Douglas Flint (chair) Jason Windsor (CEO)",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.aberdeenplc.com/en-gb/about-us/our-leadership-team"
+    },
+    {
+      "ticker": "BBOX",
+      "role": "chair",
+      "recordedName": "Aubrey Adams",
+      "wikipediaText": "Richard Jewson ( Chairman )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.tritaxbigbox.co.uk/about-us/board/"
+    },
+    {
+      "ticker": "BRBY",
+      "role": "chair",
+      "recordedName": "William Jackson",
+      "wikipediaText": "Gerry Murphy ( chairperson ) Joshua Schulman ( CEO ) Daniel Lee ( CCO )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.burberryplc.com/company/leadership-team"
+    },
+    {
+      "ticker": "EXPN",
+      "role": "chair",
+      "recordedName": "Adam Crozier",
+      "wikipediaText": "Mike Rogers ( Chairperson ) Brian Cassin ( CEO )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.experianplc.com/about-us/board-and-senior-management/adam-crozier"
+    },
+    {
+      "ticker": "FCIT",
+      "role": "chair",
+      "recordedName": "James Williams",
+      "wikipediaText": "Beatrice Hollond ( Chair ) Paul Niven ( Fund manager )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.fandc.com/meet-the-board-landing-page/"
+    },
+    {
+      "ticker": "HLMA",
+      "role": "ceo",
+      "recordedName": "Marc Ronchetti",
+      "wikipediaText": "Louise Makin (Chair) Andrew Williams ( CEO )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.halma.com/who-we-are/our-leadership"
+    },
+    {
+      "ticker": "HSX",
+      "role": "chair",
+      "recordedName": "Peter Clarke",
+      "wikipediaText": "Robert Hiscox ( Honorary President ) Colin Keogh (Interim chairman) Aki Hussain (CEO)",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.hiscoxgroup.com/about-hiscox/management"
+    },
+    {
+      "ticker": "IMB",
+      "role": "ceo",
+      "recordedName": "Lukas Paravicini",
+      "wikipediaText": "List Mark Williamson ( Chairperson ) Alison Cooper ( CEO ) Sir William Henry Wills , Bt. (first Chairman) Sir George Alfred Wills , Bt. (former President) The 1st Baron Dulverton (former President)",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.imperialbrandsplc.com/news/key-announcements/2025/stefan-bomhard-to-retire-as-chief-executive-officer-of-imperial-"
+    },
+    {
+      "ticker": "IMB",
+      "role": "chair",
+      "recordedName": "John Rishton",
+      "wikipediaText": "List Mark Williamson ( Chairperson ) Alison Cooper ( CEO ) Sir William Henry Wills , Bt. (first Chairman) Sir George Alfred Wills , Bt. (former President) The 1st Baron Dulverton (former President)",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.imperialbrandsplc.com/news/Stories-and-insights/2026/imperial-brands-chair-succession--john-rishton"
+    },
+    {
+      "ticker": "INVP",
+      "role": "chair",
+      "recordedName": "Henrietta Baldock",
+      "wikipediaText": "Philip Hourquebie, Chairman Fani Titi, CEO",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/investec--invp/directorate-change/9580680"
+    },
+    {
+      "ticker": "ITH",
+      "role": "ceo",
+      "recordedName": "Luciano Vasques",
+      "wikipediaText": "Yaniv Friedman ( Chairman ) Iain Lewis ( Interim CEO )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.ithacaenergy.com/press-releases/completion-of-business-combination-with-eni-uk"
+    },
+    {
+      "ticker": "JD",
+      "role": "chair",
+      "recordedName": "Peter Agnefjäll",
+      "wikipediaText": "Andy Higginson ( chairman ) Régis Schultz ( CEO )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.jdplc.com/corporate-governance/our-board/"
+    },
+    {
+      "ticker": "MRO",
+      "role": "chair",
+      "recordedName": "Chris Grigg",
+      "wikipediaText": "Justin Dowley ( Chairperson ) Peter Dilnot (CEO)",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.melroseplc.net/governance/board-committees/"
+    },
+    {
+      "ticker": "RTO",
+      "role": "chair",
+      "recordedName": "Thérèse Esperdy",
+      "wikipediaText": "Richard Solomons ( chairman ) Mike Duffy ( CEO )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.rentokil-initial.com/about-us/leadership/board-of-directors.aspx"
+    },
+    {
+      "ticker": "SGE",
+      "role": "chair",
+      "recordedName": "Andrew Duff",
+      "wikipediaText": "Donald Brydon ( Chairperson ) Steve Hare ( CEO )",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.sage.com/en-us/company/about-sage/leadership/board-of-directors/"
+    },
+    {
+      "ticker": "SMT",
+      "role": "chair",
+      "recordedName": "Christopher Samuel",
+      "wikipediaText": "Justin Dowley ( Chairperson ) Tom Slater (manager) Lawrence Burns (deputy manager)",
+      "reviewedAt": "2026-12-23",
+      "sourceUrl": "https://www.scottishmortgage.com/en/uk/individual-investors/about-us/our-directors"
+    }
+  ]
+}

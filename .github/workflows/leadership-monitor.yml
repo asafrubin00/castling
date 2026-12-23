@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: uk-leadership-monitor
@@ -23,12 +24,67 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -r requirements.txt
       - run: python scripts/monitor_issuer_announcements.py
+      - name: Check for out-of-date CEO and Chair facts
+        id: freshness
+        continue-on-error: true
+        run: python scripts/check_leadership_freshness.py
       - name: Save monitoring results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/announcement_monitor_snapshot.json data/announcement_review_queue.json public/data/announcement-monitor.json
+          git add data/announcement_monitor_snapshot.json data/announcement_review_queue.json public/data/announcement-monitor.json data/leadership_freshness.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Refresh UK leadership announcement monitoring"
           git pull --rebase origin main
           git push
+      - name: Open, update or close the recheck issue
+        if: steps.freshness.outcome == 'success' && github.ref == 'refs/heads/main'
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require('fs');
+            const { flags } = JSON.parse(fs.readFileSync('data/leadership_freshness.json', 'utf8'));
+            const title = '[Data] CEO and Chair facts to recheck';
+            const headings = {
+              'held-correction': 'Known corrections being held back',
+              'handover-passed': 'Handover date has passed',
+              'left-official-page': 'No longer on the company page',
+              'wikipedia-disagrees': 'Wikipedia names someone else',
+              'announcement-unread': 'Succession headlines nobody has read',
+              'succession-recheck-due': 'Open successions due a recheck',
+              'recheck-due': 'Not confirmed for 90 days',
+            };
+            // The page text comes from other sites, so stop it notifying people or adding markup.
+            const plain = text => text.replace(/[<>`|[\]*_#@]/g, ' ').replace(/\s+/g, ' ').slice(0, 300);
+            const sections = Object.entries(headings).flatMap(([kind, heading]) => {
+              const rows = flags.filter(flag => flag.kind === kind);
+              if (!rows.length) return [];
+              const lines = rows.slice(0, 25).map(flag => `- **${flag.ticker} ${flag.role}** ${plain(flag.detail)}`);
+              if (rows.length > 25) lines.push(`- and ${rows.length - 25} more in data/leadership_freshness.json`);
+              return [`## ${heading} (${rows.length})`, ...lines, ''];
+            });
+            const body = [
+              'Castling may be showing an out-of-date CEO or Chair. Check each one against the company, then correct the record or mark it reviewed. Nothing is changed automatically.',
+              '', ...sections,
+            ].join('\n');
+            const repo = { owner: context.repo.owner, repo: context.repo.repo };
+            const { data: issues } = await github.rest.issues.listForRepo({ ...repo, state: 'open', per_page: 100 });
+            const existing = issues.find(issue => issue.title === title && issue.user.type === 'Bot');
+            if (!flags.length) {
+              if (existing) await github.rest.issues.update({ ...repo, issue_number: existing.number, state: 'closed' });
+              return;
+            }
+            if (!existing) {
+              await github.rest.issues.create({ ...repo, title, body });
+              return;
+            }
+            // Editing is silent, so comment only when something new has appeared.
+            const listed = flags.filter(flag => flag.kind !== 'recheck-due' && !existing.body.includes(plain(flag.detail))).slice(0, 10);
+            await github.rest.issues.update({ ...repo, issue_number: existing.number, body });
+            if (listed.length) {
+              await github.rest.issues.createComment({ ...repo, issue_number: existing.number,
+                body: ['New since the last check:', ...listed.map(flag => `- **${flag.ticker} ${flag.role}** ${plain(flag.detail)}`)].join('\n') });
+            }
+      - name: Report a broken freshness check
+        if: steps.freshness.outcome == 'failure'
+        run: exit 1

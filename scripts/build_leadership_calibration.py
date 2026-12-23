@@ -9,16 +9,13 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from statistics import median
 from typing import Any
-from leadership_dates import role_at_date, succession_active_at
 
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTCOME_PATH = ROOT / "data" / "leadership_transition_outcomes.json"
-LEADERSHIP_PATH = ROOT / "data" / "leadership_sources.json"
-LEADERSHIP_EXPANSION_PATH = ROOT / "data" / "leadership_sources_expansion.json"
+COHORT_SNAPSHOT_PATH = ROOT / "data" / "calibration_cohort_snapshot.json"
 WARNING_PATH = ROOT / "data" / "profit_warning_sources.json"
 HISTORICAL_EVIDENCE_PATH = ROOT / "data" / "calibration_historical_evidence.json"
-SUCCESSION_PATH = ROOT / "data" / "succession_sources.json"
 TRACKER_PATH = ROOT / "public" / "data" / "tracker-data.json"
 RADAR_PATH = ROOT / "public" / "data" / "leadership-radar.json"
 MARKET_PATH = ROOT / "public" / "data" / "market-performance.json"
@@ -114,33 +111,30 @@ def group_summary(records: list[dict[str, Any]]) -> dict[str, Any]:
 
 def main() -> None:
     outcome_source = json.loads(OUTCOME_PATH.read_text(encoding="utf-8"))
-    leadership = json.loads(LEADERSHIP_PATH.read_text(encoding="utf-8"))
-    expansion = json.loads(LEADERSHIP_EXPANSION_PATH.read_text(encoding="utf-8"))
+    # People come from a frozen snapshot, so correcting a current CEO or Chair never changes this audit.
+    cohort = json.loads(COHORT_SNAPSHOT_PATH.read_text(encoding="utf-8"))
     warnings = json.loads(WARNING_PATH.read_text(encoding="utf-8"))
     historical = json.loads(HISTORICAL_EVIDENCE_PATH.read_text(encoding="utf-8"))
-    successions = json.loads(SUCCESSION_PATH.read_text(encoding="utf-8"))
     tracker = json.loads(TRACKER_PATH.read_text(encoding="utf-8"))
     radar = json.loads(RADAR_PATH.read_text(encoding="utf-8"))
     market = json.loads(MARKET_PATH.read_text(encoding="utf-8"))
-    companies = [*leadership["companies"], *expansion["companies"]]
+    companies = cohort["companies"]
     leadership_by_ticker = {company["ticker"]: company for company in companies}
     market_by_ticker = {company["ticker"]: company for company in market["companies"]}
     benchmark_by_month = {point["date"][:7]: point for point in market["benchmark"]["points"]}
     as_of = outcome_source["asOfDate"]
     errors: list[str] = []
     excluded_active: list[dict[str, str]] = []
+    if cohort.get("asOfDate") != as_of:
+        errors.append("Cohort snapshot date does not match the outcome cohort.")
     if historical.get("asOfDate") != as_of:
         errors.append("Historical evidence date does not match the outcome cohort.")
     if historical.get("lookbackMonths") != 36:
         errors.append("Historical evidence must use an exact 36-month lookback.")
 
     outcome_cases = [dict(case, cohort="completed") for case in outcome_source["completedCases"]]
-    for case in successions["cases"]:
-        if not succession_active_at(case, as_of):
-            continue
-        role = role_at_date(leadership_by_ticker[case["ticker"]], case["role"], case["announcedDate"])
-        role = role or {}
-        role_start = role.get("roleStartDate")
+    for case in cohort["activeCases"]:
+        role_start = case["incumbentRoleStartDate"]
         if not role_start or role_start >= case["announcedDate"]:
             excluded_active.append({
                 "id": case["id"],
@@ -349,7 +343,7 @@ def main() -> None:
             # leadership evidence is curated, so they have no comparison record.
             continue
         for role_name in ("ceo", "chair"):
-            role = role_at_date(curated, role_name, as_of)
+            role = curated["roles"].get(role_name)
             if not role or role.get("status") == "not-applicable" or (company["ticker"], role_name) in active_keys:
                 continue
             comparisons.append(enrich({

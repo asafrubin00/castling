@@ -18,7 +18,6 @@ Profit-warning and succession evidence are visible but not scored. Share-price s
 - The public FTSE 100 constituent table on Wikipedia is used as a reproducible 100-company roster snapshot.
 - FTSE Russell remains the index authority; the public table is not presented as an official licensed index feed.
 - All 100 companies have source-verified leadership records across `data/leadership_sources.json` and `data/leadership_sources_expansion.json`.
-- The evidence cutoff for the current cohort is 8 August 2026.
 - The baseline cohort was subsequently reviewed to 15 August 2026. A later `verifiedAt` applies only to the role explicitly rechecked, not to the other companies. `calculatedAsOf` is the later of that role's verification and the baseline date; an ordinary rebuild cannot renew a review. Future verification dates and verifications before appointment are rejected.
 - November's first incremental review covers British Land and Barratt Redrow, including both CEO and Chair records. Their completed CEO successions are archived with issuer evidence and excluded from the live overlay. Month-only appointments retain month precision rather than claiming an exact day.
 - Former role records are retained in `previousRoles`. Calibration resolves the incumbent at its original cutoff, rather than substituting a newly appointed CEO into an older observation. The evaluation cohort and production weights are unchanged.
@@ -58,7 +57,7 @@ The initial overlay uses a 36-month lookback and includes only official issuer a
 
 Routine earnings misses, unquantified caution, and reductions to operating metrics without a clear profit implication are excluded. Each event records its announcement date, affected period, event type, severity, concise summary, principal drivers, and primary-source link.
 
-The same review protocol was applied to all 100 companies for the 36 months to 15 August 2026. Sixteen high-confidence events were captured across 12 issuers. Review outcomes and source hubs are recorded in `data/profit_warning_reviews.json`.
+The same review protocol was applied to all 100 companies for the 36 months to 15 August 2026. Including events added since, 20 are captured across 12 issuers. An event after 15 August 2026 is accepted only if it carries its own `verifiedAt` date. Review outcomes and source hubs are recorded in `data/profit_warning_reviews.json`.
 
 For companies inside the reviewed subset, no warning badge means no qualifying event was captured under this protocol, not proof that no adverse announcement occurred. The overlay does not alter the 0-100 pressure score in methodology `v0.6`; any score contribution requires stronger calibration evidence first.
 
@@ -85,11 +84,17 @@ The result does not support changing production weights. It suggests warnings ma
 
 The market build validates all 100 company series and the FTSE 100 benchmark. Isolated approximately 100x switches between pounds and pence are aligned to the preceding observation before returns are calculated. Each correction is counted, and the build fails if an extreme discontinuity remains. This does not smooth ordinary market movements.
 
+## Keeping facts current
+
+The December 2026 recheck found 12 companies with the wrong CEO or Chair. Eight were already wrong on the 15 August review date (Babcock, BP, Centrica, Computacenter, F&C, Investec, Weir and Whitbread), so review dates alone were not a sufficient safeguard. `scripts/check_leadership_freshness.py` now compares each name with the company's own page and Wikipedia on weekdays and opens a GitHub issue when something needs a person to look. It never changes a published fact by itself.
+
+The calibration audit was left as recorded. Rerunning it with the corrected names and dates changed the medians slightly but left the locked evaluation result the same (16.7% capture for every variant), so the decision to retain current weights stands.
+
 ## Active succession overlay
 
 An active succession case requires an official issuer announcement that an incumbent CEO or Chair will leave, that a search is underway, or that a named successor has not yet taken office. Informal speculation, general succession-planning language, and completed appointments are excluded.
 
-The original cohort captured seven processes: CEO transitions at Babcock International, Barratt Redrow, British Land, and Kingfisher, plus Chair processes at British American Tobacco, Burberry, and JD Sports. The 22 November review confirmed the British Land and Barratt Redrow CEO handovers as completed. Those two cases remain in the historical ledger but not the live overlay; the other five captured cases retain their original review dates. The exact incumbent, status, dates, named successor where available, and primary-source link are stored in `data/succession_sources.json`.
+The December 2026 review holds eight open cases (Kingfisher and Ithaca Energy CEOs; British American Tobacco, Informa, Tritax Big Box, Sainsbury's, Weir and Anglo American Chairs) and ten completed ones. Where a company has not given an exact handover date, the date is left blank and the summary says so.
 
 Succession status is displayed as live evidence and does not alter the pressure score. Absence means no qualifying official announcement was captured by the evidence date, not proof that a board is not planning succession privately.
 
