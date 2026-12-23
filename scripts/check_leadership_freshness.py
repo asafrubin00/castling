@@ -16,10 +16,12 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
-from urllib.parse import unquote
+from urllib.parse import quote, unquote
 
 import requests
 from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 from build_leadership_radar import ROSTER_URL
 
@@ -28,7 +30,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 REPORT_PATH = DATA / "leadership_freshness.json"
 REVIEWS_PATH = DATA / "leadership_freshness_reviews.json"
-WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php"
+WIKIPEDIA_PAGE = "https://en.wikipedia.org/wiki/"
 USER_AGENT = "ProxyWarsGovernanceResearch/1.0 (+leadership-freshness; review-only)"
 ROLES = ("ceo", "chair")
 RECHECK_DAYS = 90
@@ -151,12 +153,9 @@ def fetch_wikipedia_titles(session: requests.Session) -> dict[str, str]:
 
 
 def fetch_key_people(session: requests.Session, title: str) -> str | None:
-    response = session.get(WIKIPEDIA_API, timeout=30, params={
-        "action": "parse", "page": title, "prop": "text", "section": 0, "redirects": 1,
-        "format": "json", "formatversion": 2,
-    })
+    response = session.get(WIKIPEDIA_PAGE + quote(title), timeout=30)
     response.raise_for_status()
-    soup = BeautifulSoup(response.json()["parse"]["text"], "html.parser")
+    soup = BeautifulSoup(response.text, "html.parser")
     for row in soup.select("table.infobox tr"):
         header, cell = row.find("th"), row.find("td")
         if header and cell and normalise(header.get_text(" ")) == "key people":
@@ -231,6 +230,8 @@ def main() -> None:
     if not args.offline:
         session = requests.Session()
         session.headers["User-Agent"] = USER_AGENT
+        session.mount("https://", HTTPAdapter(max_retries=Retry(
+            total=4, backoff_factor=1, status_forcelist=(429, 500, 502, 503, 504), allowed_methods=("GET",))))
         titles = fetch_wikipedia_titles(session)
 
         def key_people_for(ticker: str) -> tuple[str, str | None]:
@@ -241,7 +242,7 @@ def main() -> None:
 
         urls = sorted({company["roles"][role]["currentSourceUrl"] for company in companies for role in ROLES
                        if company["roles"][role].get("currentSourceUrl")})
-        with ThreadPoolExecutor(max_workers=4) as executor:
+        with ThreadPoolExecutor(max_workers=3) as executor:
             key_people = {ticker: text for ticker, text in executor.map(key_people_for, sorted(roster)) if text}
         with ThreadPoolExecutor(max_workers=12) as executor:
             pages = dict(zip(urls, executor.map(fetch_page_text, urls)))
