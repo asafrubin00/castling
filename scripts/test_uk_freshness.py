@@ -59,6 +59,11 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(self.flags([company()], [{**case, "successorStartDate": "2026-12-24"}]), [])
         self.assertEqual(self.flags([company()], [{**case, "completedAt": "2026-12-23"}]), [])
 
+    def test_departure_before_the_successor_starts_is_flagged(self):
+        case = {"ticker": "TEST", "role": "ceo", "incumbentName": "David Lockwood OBE", "announcedDate": "2026-05-06",
+                "verifiedAt": "2026-12-20", "incumbentDepartureDate": "2026-12-23", "successorStartDate": "2027-02-01"}
+        self.assertEqual(kinds(self.flags([company()], [case])), ["handover-passed"])
+
     def test_held_correction_and_unread_announcement_are_flagged(self):
         item = {"ticker": "TEST", "status": "pending", "signalTypes": ["succession"], "title": "CEO succession",
                 "url": "https://example.com", "detectedAt": "2026-12-20T08:00:00+00:00"}

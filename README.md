@@ -41,15 +41,15 @@ Original site design, analytical frameworks, scoring methodology, governance tax
 - Universe: a 100-company FTSE 100 public constituent snapshot.
 - Leadership coverage: all 100 companies have official issuer sources for current CEO and Chair appointments or a sourced structural `not applicable` designation.
 - Signals in methodology `v0.6`: role tenure, qualifying registered dissent, source-verified profit-warning evidence, and officially announced live CEO or Chair succession processes.
-- Profit-warning audit: all 100 companies reviewed over 36 months, with 16 qualifying official events across 12 issuers as of 15 August 2026.
-- Succession review: the original 100-company window captured seven processes. Two CEO handovers were subsequently verified as completed and archived, leaving five unclosed captured cases with their original review dates.
+- Profit-warning audit: all 100 companies reviewed over the 36 months to 15 August 2026, with 20 qualifying official events across 12 issuers. Later events carry their own `verifiedAt` date; the latest is 19 November 2026.
+- Succession review: eight open CEO or Chair handovers and ten completed ones, each with its announcement, source and last-checked date.
 - Market-performance coverage: all 100 companies with monthly share-price and dividend-adjusted returns against the FTSE 100 price index.
 - Calibration audit: 50 completed transitions and six active processes compared with 188 current role observations; all 50 completed cases now have complete aligned warning windows, while live weights remain unchanged.
 - Leadership profiles: all 100 companies have source-backed CEO/Chair profile access. Thirty priority issuers have concise career biographies; the remaining 70 intentionally use appointment-only summaries from official evidence.
 - Excluded for now: activism, controversies, broader news, and any unlicensed claim to institutional-grade TSR.
 - Output: `public/data/leadership-radar.json`.
 
-The cohort-wide leadership review cutoff remains 15 August 2026. A bounded 22 November review updated British Land and Barratt Redrow's CEOs, rechecked both Chairs, and closed their completed CEO succession overlays. Individual verification dates do not imply a new review of the other 98 companies. Historical incumbents remain available to the frozen calibration audit.
+Every current CEO and Chair was rechecked in December 2026, and each role shows the date it was last confirmed. A role with no later date was not reconfirmed. `scripts/check_leadership_freshness.py` runs on weekdays and flags anyone who no longer matches the company's own page or Wikipedia, any handover date that has passed, and any role not confirmed for 90 days. The calibration audit keeps the people recorded on 15 August 2026 in `data/calibration_cohort_snapshot.json`, so corrections never rewrite it.
 
 The score is a research-prioritisation device, not a prediction that an individual will leave office. Full details are in [the radar methodology](docs/leadership-radar-methodology.md).
 

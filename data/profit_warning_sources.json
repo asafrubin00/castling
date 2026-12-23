@@ -298,6 +298,47 @@
       "sourceLabel": "JD Sports January 2025 trading update"
     },
     {
+      "id": "jd-2026-08-20-guidance-cut",
+      "ticker": "JD",
+      "companyName": "JD Sports",
+      "announcementDate": "2026-08-20",
+      "eventType": "guidance-cut",
+      "severity": "material",
+      "affectedPeriod": "FY 2026/27",
+      "metric": "Profit before tax and adjusting items",
+      "previousGuidance": "£750m-£850m",
+      "revisedGuidance": "£700m-£800m",
+      "changePct": -6.2,
+      "summary": "JD Sports cut FY27 adjusted profit before tax guidance, citing underlying sales trends and a promotional market.",
+      "drivers": [
+        "Weaker underlying sales trends",
+        "Promotional market conditions"
+      ],
+      "sourceUrl": "https://www.jdplc.com/q2-2026-27-trading-statement/",
+      "sourceLabel": "JD Sports Q2 2026/27 trading statement",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "id": "jd-2026-11-19-guidance-cut",
+      "ticker": "JD",
+      "companyName": "JD Sports",
+      "announcementDate": "2026-11-19",
+      "eventType": "guidance-cut",
+      "severity": "material",
+      "affectedPeriod": "FY 2026/27",
+      "metric": "Profit before tax and adjusting items",
+      "previousGuidance": "£700m-£800m",
+      "revisedGuidance": "£700m-£750m",
+      "changePct": -3.3,
+      "summary": "JD Sports lowered the top of its FY27 adjusted profit before tax range from £800m to £750m.",
+      "drivers": [
+        "Top of the guidance range lowered"
+      ],
+      "sourceUrl": "https://www.jdplc.com/q3-2026-27-trading-statement/",
+      "sourceLabel": "JD Sports Q3 2026/27 trading statement",
+      "verifiedAt": "2026-12-23"
+    },
+    {
       "id": "sn-2024-10-31-guidance-cut",
       "ticker": "SN",
       "companyName": "Smith & Nephew",
@@ -317,6 +358,26 @@
       ],
       "sourceUrl": "https://www.smith-nephew.com/en/news/2024/10/31/20241031-smithnephew-third-quarter-2024-trading-report",
       "sourceLabel": "Smith & Nephew October 2024 third-quarter trading report"
+    },
+    {
+      "id": "sn-2026-11-04-guidance-cut",
+      "ticker": "SN",
+      "companyName": "Smith & Nephew",
+      "announcementDate": "2026-11-04",
+      "eventType": "guidance-cut",
+      "severity": "material",
+      "affectedPeriod": "FY 2026",
+      "metric": "Trading profit",
+      "previousGuidance": "Around $1.3bn (about 8% growth)",
+      "revisedGuidance": "Around $1.25bn (about 4% growth)",
+      "changePct": -3.8,
+      "summary": "Smith+Nephew cut 2026 guidance for revenue growth, trading profit and free cash flow after weaker US Hips and Knees sales.",
+      "drivers": [
+        "Weaker US Hips and Knees sales"
+      ],
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/smith-nephew--sn./smith-nephew-third-quarter-2026-trading-update/9856829",
+      "sourceLabel": "Smith+Nephew third-quarter 2026 trading update (RNS)",
+      "verifiedAt": "2026-12-23"
     },
     {
       "id": "wpp-2025-07-09-guidance-cut",

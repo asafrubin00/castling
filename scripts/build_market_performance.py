@@ -17,6 +17,7 @@ from urllib.parse import urlencode
 ROOT = Path(__file__).resolve().parents[1]
 LEADERSHIP_PATH = ROOT / "public" / "data" / "leadership-radar.json"
 OUTCOME_PATH = ROOT / "data" / "leadership_transition_outcomes.json"
+COHORT_SNAPSHOT_PATH = ROOT / "data" / "calibration_cohort_snapshot.json"
 OUTPUT_PATH = ROOT / "public" / "data" / "market-performance.json"
 MARKET_SYMBOL_OVERRIDES = {"BT.A": "BT-A.L"}
 BENCHMARK = "^FTSE"
@@ -157,6 +158,12 @@ def main() -> None:
     for case in outcomes["completedCases"]:
         historical_starts.setdefault(case["ticker"], []).append(case["roleStartDate"])
         historical_cases.setdefault(case["ticker"], []).append(case)
+    audit_starts: dict[str, list[str]] = {}
+    # A new CEO or Chair must not shorten the price history the frozen audit relies on.
+    for company in json.loads(COHORT_SNAPSHOT_PATH.read_text(encoding="utf-8"))["companies"]:
+        for role in company["roles"].values():
+            if role.get("roleStartDate"):
+                audit_starts.setdefault(company["ticker"], []).append(role["roleStartDate"])
     errors = []
     series = []
     earliest_start = min(
@@ -176,7 +183,7 @@ def main() -> None:
             for role in ("ceo", "chair")
             if company["roles"][role].get("roleStartDate")
         ]
-        available_starts = [*role_dates, *historical_starts.get(ticker, [])]
+        available_starts = [*role_dates, *historical_starts.get(ticker, []), *audit_starts.get(ticker, [])]
         company_period1 = int(
             datetime.fromisoformat(min(available_starts) if available_starts else earliest_start)
             .replace(tzinfo=timezone.utc)

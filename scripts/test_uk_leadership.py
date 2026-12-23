@@ -59,11 +59,10 @@ class PublicationTests(unittest.TestCase):
                 self.assertNotIn(case["id"], live_ids)
 
     def test_month_precision_is_retained(self):
-        source = json.loads((ROOT / "data/leadership_sources.json").read_text())
-        barratt = next(row for row in source["companies"] if row["ticker"] == "BTRW")
-        roles = [barratt["roles"]["ceo"], *barratt.get("previousRoles", [])]
-        dean = next(role for role in roles if role["name"] == "Dean Banks")
-        self.assertEqual(dean["datePrecision"], "month")
+        # Airtel Money's prospectus gives only "October 2022" for its CEO.
+        source = json.loads((ROOT / "data/leadership_sources_expansion.json").read_text())
+        airtel_money = next(row for row in source["companies"] if row["ticker"] == "AMC")
+        self.assertEqual(airtel_money["roles"]["ceo"]["datePrecision"], "month")
 
     def test_invalid_future_role_start_still_fails_validation(self):
         company = {"ticker": "TEST", "roles": {"ceo": {"rated": True, "score": 0, "sourceUrl": "https://example.com", "roleStartDate": "2026-09-01"}}}

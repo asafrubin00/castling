@@ -1,5 +1,14 @@
 # Project log
 
+## Leadership recheck and freshness check, 23 December 2026
+
+- Rechecked every FTSE 100 CEO and Chair. Corrected 12 wrong names: the CEOs of Babcock and Weir, and the Chairs of Aberdeen, BP, Centrica, Computacenter, F&C, Imperial Brands, Investec, JD Sports, Rentokil Initial and Whitbread.
+- Corrected or sharpened start dates for people already recorded correctly, added eight open handovers, and recorded completed ones.
+- Added guidance cuts at JD Sports (20 August and 19 November) and Smith+Nephew (4 November). The monitor had missed the last one.
+- Cleared the 128-item review queue: five promoted, 123 dismissed with reasons. Narrowed the monitor so the same false matches do not return.
+- Not reconfirmed: the Chairs of Lion Finance, Smiths Group and Smith+Nephew, and both roles at Spirax. The freshness check keeps these flagged.
+- Froze the calibration cohort in its own file, and kept the price history it needs when a new leader is recorded.
+
 ## Weekly UK evidence batch, 21 December 2026
 
 - ISO week 52: British Land and Barratt Redrow only, four official source documents and no targeted searches. The apparent past-due successor cases were already correctly archived via completedAt; no additional handover was inferred or reopened.

@@ -43,6 +43,23 @@ def candidate_id(ticker: str, url: str) -> str:
     return f"{ticker.lower()}-{digest}"
 
 
+def is_noise(ticker: str, title: str, url: str, this_year: int) -> bool:
+    """Links that match a keyword but cannot be new CEO, Chair or guidance news."""
+    path = urlparse(url).path.lower()
+    text = f"{title} {path}".lower().replace("-", " ").replace("_", " ")
+    if any(term in text for term in ("pdmr", "transaction in own shares", "total voting rights")) or re.search(r"\btvr\b", text):
+        return True
+    path_text = path.replace("-", " ").replace("_", " ")
+    if ("buyback" in path_text or "buy back" in path_text) and "result" not in path_text:
+        return True
+    # Investegate lists other issuers on a company page; its links carry "--ticker".
+    issuer = re.search(r"--([a-z0-9.]+)/", path)
+    if "investegate.co.uk" in url and issuer and issuer.group(1).strip(".") != ticker.lower():
+        return True
+    years = [int(year) for year in re.findall(r"(?<!\d)20[0-4]\d(?!\d)", text)]
+    return bool(years) and max(years) < this_year - 1
+
+
 def validate_config(config: dict[str, Any], queue: dict[str, Any]) -> list[str]:
     errors: list[str] = []
     sources = config.get("sources", [])
@@ -140,6 +157,8 @@ def fetch_candidates(
         if host != source_host and not host.endswith(f".{source_host}") and not source_host.endswith(f".{host}"):
             continue
         url = canonical_url(href)
+        if is_noise(source["ticker"], title, url, datetime.now(timezone.utc).year):
+            continue
         matches[url] = {"title": title[:240], "url": url, "signalTypes": signal_types}
 
     return sorted(matches.values(), key=lambda item: item["url"]), response.url

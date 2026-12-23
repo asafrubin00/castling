@@ -216,6 +216,14 @@ def voting_evidence_by_company() -> dict[str, dict[str, Any]]:
     return grouped
 
 
+def evidence_cutoff(item: dict[str, Any], as_of: date) -> date:
+    """Latest date an item may carry: the cohort date, or its own later check."""
+    verified = date.fromisoformat(item["verifiedAt"]) if item.get("verifiedAt") else as_of
+    if verified > date.today():
+        raise ValueError("Evidence verification cannot be future-dated.")
+    return max(as_of, verified)
+
+
 def profit_warnings_by_company(
     warning_source: dict[str, Any],
     evidence_tickers: set[str],
@@ -245,10 +253,11 @@ def profit_warnings_by_company(
             errors.append(f"Missing required profit-warning evidence for {event_id}.")
         try:
             event_date = date.fromisoformat(event["announcementDate"])
+            cutoff = evidence_cutoff(event, as_of)
         except (KeyError, ValueError):
             errors.append(f"Invalid profit-warning date for {event_id}.")
             continue
-        if event_date > as_of:
+        if event_date > cutoff:
             errors.append(f"Future-dated profit-warning event: {event_id}.")
         if (as_of - event_date).days > lookback_days:
             errors.append(f"Profit-warning event falls outside the {lookback_months}-month window: {event_id}.")
@@ -326,7 +335,7 @@ def succession_by_company(
         if not case.get("sourceUrl") or not case.get("summary"):
             errors.append(f"Missing succession evidence for {case_id}.")
         try:
-            if date.fromisoformat(case["announcedDate"]) > as_of:
+            if date.fromisoformat(case["announcedDate"]) > evidence_cutoff(case, as_of):
                 errors.append(f"Future-dated succession case: {case_id}.")
         except (KeyError, ValueError):
             errors.append(f"Invalid succession announcement date for {case_id}.")

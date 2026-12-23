@@ -31,7 +31,9 @@ Succession terms include:
 - chief executive or CEO
 - chair succession, chair designate or chair appointment
 - directorate or board change
-- succession plan, step down or retire
+- succession plan, step down, or a CEO or Chair retiring (the bare word "retire" matched pension marketing)
+
+Links are skipped when they are share-dealing, buyback or voting-rights notices, belong to another issuer on a shared page, or are dated before last year.
 
 The first successful set of links for a source establishes a baseline. Later unseen links become review candidates in `data/announcement_review_queue.json`.
 

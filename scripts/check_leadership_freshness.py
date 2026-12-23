@@ -101,7 +101,8 @@ def calendar_flags(
     for case in successions["cases"]:
         if case.get("completedAt") or case["ticker"] not in tickers:
             continue
-        handover = case.get("successorStartDate") or case.get("incumbentDepartureDate")
+        # The earlier date matters: an interim may hold the role between the two.
+        handover = min(filter(None, (case.get("successorStartDate"), case.get("incumbentDepartureDate"))), default=None)
         if handover and handover <= today.isoformat():
             add("handover-passed", case["ticker"], case["role"],
                 f"{case['incumbentName']} is still shown, but the handover date was {handover}.")
