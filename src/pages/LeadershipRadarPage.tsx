@@ -74,6 +74,11 @@ export function LeadershipRadarPage({ data, marketData, profilesData }: {
   ).sort((a, b) => a.companyName.localeCompare(b.companyName))
   const canCompare = comparable.some((company) => company.ticker === selectedTicker)
   const methodology = data.metadata.scoreDefinition
+  const roleRecords = data.companies.flatMap((company) => Object.values(company.roles)).filter((item) => item.rated)
+  const checkedDates = roleRecords.map((item) => item.verifiedAt ?? data.metadata.asOfDate).sort()
+  const oldestCheck = checkedDates[0] ?? data.metadata.asOfDate
+  const recheckedCount = roleRecords.filter((item) => item.verifiedAt).length
+  const today = new Date().toISOString().slice(0, 10)
   const pendingCount = data.metadata.rosterReadiness?.pendingEntrants.length ?? 0
 
   if (market === 'us') return <USCoveragePage onUK={() => setMarket('uk')} />
@@ -138,7 +143,7 @@ export function LeadershipRadarPage({ data, marketData, profilesData }: {
         </section>
         <footer className="ws-footer">
           <button type="button" onClick={() => setFreshnessOpen(true)}>
-            Leadership review cutoff · {dateLabel.format(new Date(data.metadata.asOfDate))}
+            CEOs and Chairs checked · {oldestCheck === checkedDates.at(-1) ? '' : 'oldest '}{dateLabel.format(new Date(oldestCheck))}
             {' · Data built ' + dateLabel.format(new Date(data.metadata.generatedAt))}
             {pendingCount > 0 ? ' · ' + pendingCount + ' pending verification' : ''}
           </button>
@@ -149,11 +154,11 @@ export function LeadershipRadarPage({ data, marketData, profilesData }: {
         <RadarDialog title="Data freshness" onClose={() => setFreshnessOpen(false)}>
           <header className="radar-drawer-heading"><h2>Data freshness</h2></header>
           <div className="radar-method">
-            <p>Leadership review cutoff · {dateLabel.format(new Date(data.metadata.asOfDate))}. This is the original cohort-wide evidence date. Individually rechecked roles show their later verification and calculation dates; a dataset rebuild does not renew those reviews.</p>
+            <p>{recheckedCount} of {roleRecords.length} CEO and Chair records have been individually checked since the original {dateLabel.format(new Date(data.metadata.asOfDate))} review. The oldest check is {dateLabel.format(new Date(oldestCheck))}. Each company shows its own date; a dataset rebuild does not renew it.</p>
             <p>Radar dataset built · {dateLabel.format(new Date(data.metadata.generatedAt))}.</p>
             <p>Market series built · {dateLabel.format(new Date(marketData.metadata.generatedAt))}.</p>
             <p>The weekly refresh fetches configured voting sources and market observations. Announcement monitoring sends potential CEO and Chair changes to a review queue. Verified updates require a source review before publication.</p>
-            <p>CEO and Chair records are awaiting a cohort-wide review beyond the displayed cutoff.</p>
+            <p>Every weekday, each record is compared with Wikipedia and, where readable, the company's own leadership page. Disagreements, passed handover dates and records not confirmed for 90 days are flagged for a person to recheck.</p>
           </div>
         </RadarDialog>
       )}
@@ -186,7 +191,7 @@ export function LeadershipRadarPage({ data, marketData, profilesData }: {
           {view === 'evidence' ? (
             <div className="radar-evidence">
               <section><h3>Leadership</h3>
-                <p>{selectedRole.verifiedAt ? 'Role verified ' + dateLabel.format(new Date(selectedRole.verifiedAt)) : 'Cohort review cutoff ' + dateLabel.format(new Date(data.metadata.asOfDate))}{selectedRole.calculatedAsOf ? ' · Tenure calculated ' + dateLabel.format(new Date(selectedRole.calculatedAsOf)) : ''}</p>
+                <p>{selectedRole.verifiedAt ? 'Role verified ' + dateLabel.format(new Date(selectedRole.verifiedAt)) : 'Last reviewed ' + dateLabel.format(new Date(data.metadata.asOfDate))}{selectedRole.calculatedAsOf ? ' · Tenure calculated ' + dateLabel.format(new Date(selectedRole.calculatedAsOf)) : ''}</p>
                 {selectedRole.sourceUrl && <a href={selectedRole.sourceUrl} target="_blank" rel="noreferrer">Official leadership source</a>}
                 {profile && <details><summary>{profile.name} · profile</summary>
                   {profile.portraitPath && <img src={profile.portraitPath} alt={profile.name} />}
@@ -206,7 +211,8 @@ export function LeadershipRadarPage({ data, marketData, profilesData }: {
               {selected.successionEvidence.cases.filter((item) => item.role === role).map((item) => (
                 <section key={item.id}><h3>Succession · {dateLabel.format(new Date(item.announcedDate))}</h3>
                   <p>{item.summary}</p>
-                  {item.successorName && <p>Successor · {item.successorName}{item.successorStartDate ? ' · Starts ' + dateLabel.format(new Date(item.successorStartDate)) : ''}</p>}
+                  {item.successorName && <p>Successor · {item.successorName}{item.successorStartDate ? (item.successorStartDate <= today ? ' · Handover was due ' : ' · Starts ') + dateLabel.format(new Date(item.successorStartDate)) : ''}</p>}
+                  {item.successorStartDate && item.successorStartDate <= today && <p>The handover date has passed and is awaiting confirmation, so the name shown may be out of date.</p>}
                   {item.incumbentDepartureDate && <p>Departure · {dateLabel.format(new Date(item.incumbentDepartureDate))}</p>}
                   <a href={item.sourceUrl} target="_blank" rel="noreferrer">{item.sourceLabel}</a>
                 </section>
