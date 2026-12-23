@@ -44,7 +44,7 @@ POST_NOMINALS = {"cbe", "obe", "dbe", "mbe", "kbe", "dso", "am", "jr"}
 
 
 def normalise(value: str) -> str:
-    folded = unicodedata.normalize("NFKD", value.replace("ł", "l").replace("ø", "o"))
+    folded = unicodedata.normalize("NFKD", value.replace("ł", "l").replace("ø", "o").replace("’", "'"))
     return re.sub(r"[^a-z]+", " ", folded.encode("ascii", "ignore").decode().lower()).strip()
 
 

@@ -28,6 +28,7 @@ class NameTests(unittest.TestCase):
             "Charles Allen, Lord Allen of Kensington": "allen",
             "Peter Agnefjäll": "agnefjall",
             "Kevin O'Byrne": "byrne",
+            "Kevin O’Byrne": "byrne",
         }.items():
             self.assertEqual(surname(name), expected)
 
