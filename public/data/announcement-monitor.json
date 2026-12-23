@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-22T15:18:16.140834+00:00",
+    "generatedAt": "2026-12-23T15:13:41.558339+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 101,
     "activeSourceCount": 47,
-    "reachableSourceCount": 78,
-    "unavailableSourceCount": 23,
+    "reachableSourceCount": 79,
+    "unavailableSourceCount": 22,
     "unavailableSourceCountByCategory": {
-      "access-blocked": 21,
+      "access-blocked": 20,
       "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 0,
-    "pendingCandidateCount": 126,
+    "newCandidateCount": 2,
+    "pendingCandidateCount": 128,
     "pendingCandidateCountBySignal": {
-      "earnings": 101,
-      "succession": 26
+      "earnings": 102,
+      "succession": 27
     },
     "validation": {
       "status": "pass",
@@ -110,12 +110,9 @@
     },
     {
       "ticker": "CTEC",
-      "status": "active",
-      "matchedLinkCount": 6,
-      "matchedLinkCountBySignal": {
-        "earnings": 6,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://www.convatecgroup.com/investors/results-centre/: 403 Client Error: Forbidden for url: https://www.convatecgroup.com/investors/results-centre/"
     },
     {
       "ticker": "CCEP",
@@ -140,12 +137,9 @@
     },
     {
       "ticker": "CCC",
-      "status": "active",
-      "matchedLinkCount": 3,
-      "matchedLinkCountBySignal": {
-        "earnings": 3,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://investors.computacenter.com/regulatory-news: 403 Client Error: Forbidden for url: https://investors.computacenter.com/regulatory-news"
     },
     {
       "ticker": "IMI",
@@ -332,9 +326,12 @@
     },
     {
       "ticker": "CRDA",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.croda.com/en-gb/media-hub/news: 403 Client Error: Forbidden for url: https://www.croda.com/en-gb/media-hub/news"
+      "status": "active",
+      "matchedLinkCount": 2,
+      "matchedLinkCountBySignal": {
+        "earnings": 2,
+        "succession": 0
+      }
     },
     {
       "ticker": "DGE",
@@ -443,12 +440,9 @@
     },
     {
       "ticker": "ADM",
-      "status": "active",
-      "matchedLinkCount": 1,
-      "matchedLinkCountBySignal": {
-        "earnings": 1,
-        "succession": 0
-      }
+      "status": "unavailable",
+      "failureCategory": "access-blocked",
+      "error": "https://admiralgroup.co.uk/media/news-releases-and-media-contacts: 403 Client Error: Forbidden for url: https://admiralgroup.co.uk/media/news-releases-and-media-contacts"
     },
     {
       "ticker": "AAF",
@@ -462,10 +456,10 @@
     {
       "ticker": "AMC",
       "status": "active",
-      "matchedLinkCount": 1,
+      "matchedLinkCount": 2,
       "matchedLinkCountBySignal": {
         "earnings": 1,
-        "succession": 0
+        "succession": 1
       }
     },
     {
@@ -602,9 +596,12 @@
     },
     {
       "ticker": "ITRK",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.intertek.com/news/: 403 Client Error: Forbidden for url: https://www.intertek.com/news/"
+      "status": "reachable-no-matches",
+      "matchedLinkCount": 0,
+      "matchedLinkCountBySignal": {
+        "earnings": 0,
+        "succession": 0
+      }
     },
     {
       "ticker": "INVP",
@@ -668,9 +665,12 @@
     },
     {
       "ticker": "MTLN",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.metlengroup.com/news/: 403 Client Error: Forbidden for url: https://www.metlengroup.com/news/"
+      "status": "active",
+      "matchedLinkCount": 4,
+      "matchedLinkCountBySignal": {
+        "earnings": 4,
+        "succession": 0
+      }
     },
     {
       "ticker": "PSON",
@@ -800,9 +800,12 @@
     },
     {
       "ticker": "SSE",
-      "status": "unavailable",
-      "failureCategory": "access-blocked",
-      "error": "https://www.sse.com/news-and-views/: 403 Client Error: Forbidden for url: https://www.sse.com/news-and-views/"
+      "status": "active",
+      "matchedLinkCount": 1,
+      "matchedLinkCountBySignal": {
+        "earnings": 1,
+        "succession": 0
+      }
     },
     {
       "ticker": "STAN",
@@ -816,10 +819,10 @@
     {
       "ticker": "SDLF",
       "status": "active",
-      "matchedLinkCount": 45,
+      "matchedLinkCount": 42,
       "matchedLinkCountBySignal": {
         "earnings": 8,
-        "succession": 37
+        "succession": 34
       }
     },
     {

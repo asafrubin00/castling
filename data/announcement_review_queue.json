@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-22T15:18:16.140834+00:00",
+  "updatedAt": "2026-12-23T15:13:41.558339+00:00",
   "candidates": [
+    {
+      "id": "amc-376b4e2d801c1d8e",
+      "ticker": "AMC",
+      "companyName": "Airtel Money",
+      "title": "Oxford Metrics",
+      "url": "https://www.investegate.co.uk/announcement/rns/oxford-metrics--omg/grant-of-options-to-ceo/9941700",
+      "signalTypes": [
+        "succession"
+      ],
+      "detectedAt": "2026-12-23T15:13:41.558339+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
+    {
+      "id": "mtln-458feccf41cd280e",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/tkff4a2g/pdmr_notification_kilteo_lse_-21-12-2026.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-23T15:13:41.558339+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "mtln-46cae34fcdf64295",
       "ticker": "MTLN",
