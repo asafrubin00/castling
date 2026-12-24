@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-23T18:48:16.551927+00:00",
+  "updatedAt": "2026-12-24T15:07:21.486048+00:00",
   "candidates": [
+    {
+      "id": "mtln-57a68e877a538c49",
+      "ticker": "MTLN",
+      "companyName": "Metlen",
+      "title": "Nine Months 2026 Trading Update",
+      "url": "https://www.metlen.com/media/pzkdzrga/2026_12_23_metlen_ffh_tr1_announcement.pdf",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-24T15:07:21.486048+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "amc-376b4e2d801c1d8e",
       "ticker": "AMC",
