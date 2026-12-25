@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-24T15:07:21.486048+00:00",
+    "generatedAt": "2026-12-25T15:12:43.489730+00:00",
     "mode": "monitor",
     "publicationRule": "Detection creates a typed review candidate only. Nothing is added to warning or succession evidence without source verification.",
     "sourceCount": 101,
@@ -9,10 +9,10 @@
     "unavailableSourceCount": 22,
     "unavailableSourceCountByCategory": {
       "access-blocked": 20,
-      "fetch-error": 1,
+      "not-found": 1,
       "timeout": 1
     },
-    "newCandidateCount": 1,
+    "newCandidateCount": 0,
     "pendingCandidateCount": 1,
     "pendingCandidateCountBySignal": {
       "earnings": 1,
@@ -864,8 +864,8 @@
     {
       "ticker": "WTB",
       "status": "unavailable",
-      "failureCategory": "fetch-error",
-      "error": "https://www.whitbread.co.uk/media/press-releases/: HTTPSConnectionPool(host='www.whitbread.co.uk', port=443): Max retries exceeded with url: /media/press-releases/ (Caused by ResponseError('too many 504 error responses'))"
+      "failureCategory": "not-found",
+      "error": "https://www.whitbread.co.uk/media/press-releases/: 404 Client Error: Not Found for url: https://www.whitbread.co.uk/media/press-releases/"
     }
   ]
 }
