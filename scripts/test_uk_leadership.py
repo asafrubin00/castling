@@ -6,7 +6,7 @@ from pathlib import Path
 
 from leadership_dates import calculation_date, role_at_date, succession_active_at
 from build_market_performance import align_roles
-from build_leadership_radar import succession_by_company, validate
+from build_leadership_radar import is_sector_name, parse_roster, succession_by_company, validate
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -100,6 +100,35 @@ class CachedMarketTests(unittest.TestCase):
     def test_invalid_cached_snapshot_cannot_be_rebound(self):
         with self.assertRaises(ValueError):
             align_roles({**self.market, "metadata": {}}, self.leadership)
+
+
+class RosterSectorTests(unittest.TestCase):
+    def page(self, headers, cells):
+        head = "".join(f"<th>{header}</th>" for header in headers)
+        rows = "".join(
+            "<tr>" + "".join(f"<td>{cell.format(n=n)}</td>" for cell in cells) + "</tr>" for n in range(100)
+        )
+        return f"<table><tr>{head}</tr>{rows}</table>"
+
+    def test_sector_is_found_by_heading_when_an_isin_column_comes_first(self):
+        html = self.page(["Company", "Ticker", "ISIN", "FTSE sector [1]"], ["Company {n}", "T{n}", "GB00B1YW4409", "Mining"])
+        self.assertEqual(parse_roster(html)[0], {"companyName": "Company 0", "ticker": "T0", "sector": "Mining"})
+
+    def test_codes_or_blanks_in_the_sector_column_are_rejected(self):
+        for value in ("GB00B1YW4409", ""):
+            with self.subTest(value=value), self.assertRaises(RuntimeError):
+                parse_roster(self.page(["Company", "Ticker", "Sector"], ["Company {n}", "T{n}", value]))
+
+    def test_missing_sector_column_is_rejected(self):
+        with self.assertRaises(RuntimeError):
+            parse_roster(self.page(["Company", "Ticker", "ISIN"], ["Company {n}", "T{n}", "GB00B1YW4409"]))
+
+    def test_published_sectors_are_names(self):
+        roster = json.loads((ROOT / "data" / "ftse100_constituents.json").read_text())
+        radar = json.loads((ROOT / "public" / "data" / "leadership-radar.json").read_text())
+        for row in [*roster, *radar["companies"]]:
+            with self.subTest(ticker=row["ticker"]):
+                self.assertTrue(is_sector_name(row["sector"]))
 
 
 if __name__ == "__main__":
