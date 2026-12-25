@@ -90,7 +90,7 @@
     {
       "companyName": "3i",
       "ticker": "III",
-      "sector": "GB00B1YW4409",
+      "sector": "Investment Banking and Brokerage Services",
       "roles": {
         "ceo": {
           "name": "Simon Borrows",
@@ -164,7 +164,7 @@
     {
       "companyName": "Aberdeen Group",
       "ticker": "ABDN",
-      "sector": "GB00BF8Q6K64",
+      "sector": "Investment Banking and Brokerage Services",
       "roles": {
         "ceo": {
           "name": "Jason Windsor",
@@ -238,7 +238,7 @@
     {
       "companyName": "Admiral Group",
       "ticker": "ADM",
-      "sector": "GB00B02J6398",
+      "sector": "Non-life Insurance",
       "roles": {
         "ceo": {
           "name": "Milena Mondini de Focatiis",
@@ -312,7 +312,7 @@
     {
       "companyName": "Airtel Africa",
       "ticker": "AAF",
-      "sector": "GB00BKDRYJ47",
+      "sector": "Telecommunications Service Providers",
       "roles": {
         "ceo": {
           "name": "Sunil Taldar",
@@ -386,7 +386,7 @@
     {
       "companyName": "Airtel Mobile Commerce",
       "ticker": "AMC",
-      "sector": "NL0015074C60",
+      "sector": "Investment Banking and Brokerage Services",
       "roles": {
         "ceo": {
           "name": "Ian Ferrao",
@@ -459,7 +459,7 @@
     {
       "companyName": "Alliance Witan",
       "ticker": "ALW",
-      "sector": "GB00B11V7W98",
+      "sector": "Closed End Investments",
       "roles": {
         "ceo": {
           "status": "not-applicable",
@@ -517,7 +517,7 @@
     {
       "companyName": "Anglo American plc",
       "ticker": "AAL",
-      "sector": "GB00BTK05J60",
+      "sector": "Industrial Metals and Mining",
       "roles": {
         "ceo": {
           "name": "Duncan Wanblad",
@@ -633,7 +633,7 @@
     {
       "companyName": "Antofagasta plc",
       "ticker": "ANTO",
-      "sector": "GB0000456144",
+      "sector": "Industrial Metals and Mining",
       "roles": {
         "ceo": {
           "name": "Iv\u00e1n Arriagada",
@@ -707,7 +707,7 @@
     {
       "companyName": "Associated British Foods",
       "ticker": "ABF",
-      "sector": "GB0006731235",
+      "sector": "Food Producers",
       "roles": {
         "ceo": {
           "name": "George Weston",
@@ -779,7 +779,7 @@
     {
       "companyName": "AstraZeneca",
       "ticker": "AZN",
-      "sector": "GB0009895292",
+      "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
       "roles": {
         "ceo": {
           "name": "Pascal Soriot",
@@ -851,7 +851,7 @@
     {
       "companyName": "Autotrader Group",
       "ticker": "AUTO",
-      "sector": "GB00BVYVFW23",
+      "sector": "Software and Computer Services",
       "roles": {
         "ceo": {
           "name": "Nathan Coe",
@@ -925,7 +925,7 @@
     {
       "companyName": "Aviva",
       "ticker": "AV",
-      "sector": "GB00BPQY8M80",
+      "sector": "Life Insurance",
       "roles": {
         "ceo": {
           "name": "Dame Amanda Blanc",
@@ -1020,7 +1020,7 @@
     {
       "companyName": "Babcock International",
       "ticker": "BAB",
-      "sector": "GB0009697037",
+      "sector": "Aerospace and Defense",
       "roles": {
         "ceo": {
           "name": "Harry Holt",
@@ -1094,7 +1094,7 @@
     {
       "companyName": "BAE Systems",
       "ticker": "BA",
-      "sector": "GB0002634946",
+      "sector": "Aerospace and Defense",
       "roles": {
         "ceo": {
           "name": "Charles Woodburn",
@@ -1166,7 +1166,7 @@
     {
       "companyName": "Balfour Beatty",
       "ticker": "BBY",
-      "sector": "GB0000961622",
+      "sector": "Construction and Materials",
       "roles": {
         "ceo": {
           "name": "Philip Hoare",
@@ -1240,7 +1240,7 @@
     {
       "companyName": "Barclays",
       "ticker": "BARC",
-      "sector": "GB0031348658",
+      "sector": "Banks",
       "roles": {
         "ceo": {
           "name": "C.S. Venkatakrishnan",
@@ -1314,7 +1314,7 @@
     {
       "companyName": "Barratt Redrow",
       "ticker": "BTRW",
-      "sector": "GB0000811801",
+      "sector": "Household Goods and Home Construction",
       "roles": {
         "ceo": {
           "name": "Dean Banks",
@@ -1388,7 +1388,7 @@
     {
       "companyName": "BP",
       "ticker": "BP",
-      "sector": "GB0007980591",
+      "sector": "Non-Renewable Energy",
       "roles": {
         "ceo": {
           "name": "Meg O'Neill",
@@ -1550,7 +1550,7 @@
     {
       "companyName": "British American Tobacco",
       "ticker": "BATS",
-      "sector": "GB0002875804",
+      "sector": "Tobacco",
       "roles": {
         "ceo": {
           "name": "Tadeu Marroco",
@@ -1638,7 +1638,7 @@
     {
       "companyName": "British Land",
       "ticker": "BLND",
-      "sector": "GB0001367019",
+      "sector": "Real Estate Investment Trusts",
       "roles": {
         "ceo": {
           "name": "Joanne McNamara",
@@ -1712,7 +1712,7 @@
     {
       "companyName": "BT Group",
       "ticker": "BT.A",
-      "sector": "GB0030913577",
+      "sector": "Telecommunications Service Providers",
       "roles": {
         "ceo": {
           "name": "Allison Kirkby",
@@ -1786,7 +1786,7 @@
     {
       "companyName": "Bunzl",
       "ticker": "BNZL",
-      "sector": "GB00B0744B38",
+      "sector": "General Industrials",
       "roles": {
         "ceo": {
           "name": "Frank van Zanten",
@@ -1882,7 +1882,7 @@
     {
       "companyName": "Burberry Group",
       "ticker": "BRBY",
-      "sector": "GB0031743007",
+      "sector": "Personal Goods",
       "roles": {
         "ceo": {
           "name": "Joshua Schulman",
@@ -2019,7 +2019,7 @@
     {
       "companyName": "Centrica",
       "ticker": "CNA",
-      "sector": "GB00B033F229",
+      "sector": "Gas, Water and Multi-utilities",
       "roles": {
         "ceo": {
           "name": "Chris O'Shea",
@@ -2115,7 +2115,7 @@
     {
       "companyName": "Coca-Cola Europacific Partners",
       "ticker": "CCEP",
-      "sector": "GB00BDCPN049",
+      "sector": "Beverages",
       "roles": {
         "ceo": {
           "name": "Damian Gammell",
@@ -2213,7 +2213,7 @@
     {
       "companyName": "Coca-Cola HBC",
       "ticker": "CCH",
-      "sector": "CH0198251305",
+      "sector": "Beverages",
       "roles": {
         "ceo": {
           "name": "Zoran Bogdanovic",
@@ -2285,7 +2285,7 @@
     {
       "companyName": "Compass Group",
       "ticker": "CPG",
-      "sector": "GB00BD6K4575",
+      "sector": "Consumer Services",
       "roles": {
         "ceo": {
           "name": "Dominic Blakemore",
@@ -2357,7 +2357,7 @@
     {
       "companyName": "Computacenter",
       "ticker": "CCC",
-      "sector": "GB00BV9FP302",
+      "sector": "Software and Computer Services",
       "roles": {
         "ceo": {
           "name": "Mike Norris",
@@ -2477,7 +2477,7 @@
     {
       "companyName": "Convatec",
       "ticker": "CTEC",
-      "sector": "GB00BD3VFW73",
+      "sector": "Medical Equipment and Services",
       "roles": {
         "ceo": {
           "name": "Jonny Mason",
@@ -2596,7 +2596,7 @@
     {
       "companyName": "Croda International",
       "ticker": "CRDA",
-      "sector": "GB00BJFFLV09",
+      "sector": "Chemicals",
       "roles": {
         "ceo": {
           "name": "Steve Foots CBE",
@@ -2692,7 +2692,7 @@
     {
       "companyName": "DCC Energy",
       "ticker": "DCC",
-      "sector": "IE0002424939",
+      "sector": "Industrial Support Services",
       "roles": {
         "ceo": {
           "name": "Donal Murphy",
@@ -2766,7 +2766,7 @@
     {
       "companyName": "Diageo",
       "ticker": "DGE",
-      "sector": "GB0002374006",
+      "sector": "Beverages",
       "roles": {
         "ceo": {
           "name": "Sir Dave Lewis",
@@ -2862,7 +2862,7 @@
     {
       "companyName": "Diploma",
       "ticker": "DPLM",
-      "sector": "GB0001826634",
+      "sector": "Industrial Support Services",
       "roles": {
         "ceo": {
           "name": "Johnny Thomson",
@@ -2936,7 +2936,7 @@
     {
       "companyName": "EasyJet",
       "ticker": "EZJ",
-      "sector": "GB00B7KR2P84",
+      "sector": "Travel and Leisure",
       "roles": {
         "ceo": {
           "name": "Kenton Jarvis",
@@ -3010,7 +3010,7 @@
     {
       "companyName": "Endeavour Mining",
       "ticker": "EDV",
-      "sector": "GB00BL6K5J42",
+      "sector": "Precious Metals and Mining",
       "roles": {
         "ceo": {
           "name": "Ian Cockerill",
@@ -3084,7 +3084,7 @@
     {
       "companyName": "Experian",
       "ticker": "EXPN",
-      "sector": "GB00B19NLV48",
+      "sector": "Industrial Support Services",
       "roles": {
         "ceo": {
           "name": "Brian Cassin",
@@ -3158,7 +3158,7 @@
     {
       "companyName": "F & C Investment Trust",
       "ticker": "FCIT",
-      "sector": "GB00BS88V647",
+      "sector": "Closed End Investments",
       "roles": {
         "ceo": {
           "status": "not-applicable",
@@ -3216,7 +3216,7 @@
     {
       "companyName": "Fresnillo plc",
       "ticker": "FRES",
-      "sector": "GB00B2QPKJ12",
+      "sector": "Precious Metals and Mining",
       "roles": {
         "ceo": {
           "name": "Octavio Alvidrez",
@@ -3288,7 +3288,7 @@
     {
       "companyName": "Games Workshop",
       "ticker": "GAW",
-      "sector": "GB0003718474",
+      "sector": "Leisure Goods",
       "roles": {
         "ceo": {
           "name": "Kevin Rountree",
@@ -3361,7 +3361,7 @@
     {
       "companyName": "Glencore",
       "ticker": "GLEN",
-      "sector": "JE00B4T3BW64",
+      "sector": "Industrial Metals and Mining",
       "roles": {
         "ceo": {
           "name": "Gary Nagle",
@@ -3434,7 +3434,7 @@
     {
       "companyName": "GSK plc",
       "ticker": "GSK",
-      "sector": "GB00BN7SWP63",
+      "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
       "roles": {
         "ceo": {
           "name": "Luke Miels",
@@ -3508,7 +3508,7 @@
     {
       "companyName": "Haleon",
       "ticker": "HLN",
-      "sector": "GB00BMX86B70",
+      "sector": "Pharmaceuticals, Biotechnology and Marijuana Producers",
       "roles": {
         "ceo": {
           "name": "Brian McNamara",
@@ -3580,7 +3580,7 @@
     {
       "companyName": "Halma plc",
       "ticker": "HLMA",
-      "sector": "GB0004052071",
+      "sector": "Electronic and Electrical Equipment",
       "roles": {
         "ceo": {
           "name": "Marc Ronchetti",
@@ -3654,7 +3654,7 @@
     {
       "companyName": "Hiscox",
       "ticker": "HSX",
-      "sector": "BMG4593F1389",
+      "sector": "Non-life Insurance",
       "roles": {
         "ceo": {
           "name": "Aki Hussain",
@@ -3728,7 +3728,7 @@
     {
       "companyName": "Howdens Joinery",
       "ticker": "HWDN",
-      "sector": "GB0005576813",
+      "sector": "Retailers",
       "roles": {
         "ceo": {
           "name": "Andrew Livingston",
@@ -3802,7 +3802,7 @@
     {
       "companyName": "HSBC",
       "ticker": "HSBA",
-      "sector": "GB0005405286",
+      "sector": "Banks",
       "roles": {
         "ceo": {
           "name": "Georges Elhedery",
@@ -3876,7 +3876,7 @@
     {
       "companyName": "ICG",
       "ticker": "ICG",
-      "sector": "GB00BYT1DJ19",
+      "sector": "Investment Banking and Brokerage Services",
       "roles": {
         "ceo": {
           "name": "Benoit Durteste",
@@ -3950,7 +3950,7 @@
     {
       "companyName": "IHG Hotels & Resorts",
       "ticker": "IHG",
-      "sector": "GB00BHJYC057",
+      "sector": "Travel and Leisure",
       "roles": {
         "ceo": {
           "name": "Elie Maalouf",
@@ -4158,7 +4158,7 @@
     {
       "companyName": "IMI",
       "ticker": "IMI",
-      "sector": "GB00BGLP8L22",
+      "sector": "Electronic and Electrical Equipment",
       "roles": {
         "ceo": {
           "name": "Roy Twite",
@@ -4254,7 +4254,7 @@
     {
       "companyName": "Imperial Brands",
       "ticker": "IMB",
-      "sector": "GB0004544929",
+      "sector": "Tobacco",
       "roles": {
         "ceo": {
           "name": "Lukas Paravicini",
@@ -4326,7 +4326,7 @@
     {
       "companyName": "Informa",
       "ticker": "INF",
-      "sector": "GB00BMJ6DW54",
+      "sector": "Media",
       "roles": {
         "ceo": {
           "name": "Stephen Carter",
@@ -4416,7 +4416,7 @@
     {
       "companyName": "International Airlines Group",
       "ticker": "IAG",
-      "sector": "ES0177542018",
+      "sector": "Travel and Leisure",
       "roles": {
         "ceo": {
           "name": "Luis Gallego",
@@ -4490,7 +4490,7 @@
     {
       "companyName": "Intertek",
       "ticker": "ITRK",
-      "sector": "GB0031638363",
+      "sector": "Industrial Support Services",
       "roles": {
         "ceo": {
           "name": "Andre Lacroix",
@@ -4564,7 +4564,7 @@
     {
       "companyName": "Investec",
       "ticker": "INVP",
-      "sector": "GB00B17BBQ50",
+      "sector": "Banks",
       "roles": {
         "ceo": {
           "name": "Fani Titi",
@@ -4636,7 +4636,7 @@
     {
       "companyName": "Ithaca Energy",
       "ticker": "ITH",
-      "sector": "GB00BPJHV584",
+      "sector": "Non-Renewable Energy",
       "roles": {
         "ceo": {
           "name": "Luciano Vasques",
@@ -4726,7 +4726,7 @@
     {
       "companyName": "JD Sports",
       "ticker": "JD",
-      "sector": "GB00BM8Q5M07",
+      "sector": "Retailers",
       "roles": {
         "ceo": {
           "name": "Regis Schultz",
@@ -4905,7 +4905,7 @@
     {
       "companyName": "Lion Finance Group",
       "ticker": "BGEO",
-      "sector": "GB00BF4HYT85",
+      "sector": "Banks",
       "roles": {
         "ceo": {
           "name": "Archil Gachechiladze",
@@ -4976,7 +4976,7 @@
     {
       "companyName": "Kingfisher plc",
       "ticker": "KGF",
-      "sector": "GB0033195214",
+      "sector": "Retailers",
       "roles": {
         "ceo": {
           "name": "Thierry Garnier",
@@ -5114,7 +5114,7 @@
     {
       "companyName": "Land Securities",
       "ticker": "LAND",
-      "sector": "GB00BYW0PQ60",
+      "sector": "Real Estate Investment Trusts",
       "roles": {
         "ceo": {
           "name": "Mark Allan",
@@ -5188,7 +5188,7 @@
     {
       "companyName": "Legal & General",
       "ticker": "LGEN",
-      "sector": "GB0005603997",
+      "sector": "Life Insurance",
       "roles": {
         "ceo": {
           "name": "Antonio Simoes",
@@ -5262,7 +5262,7 @@
     {
       "companyName": "Lloyds Banking Group",
       "ticker": "LLOY",
-      "sector": "GB0008706128",
+      "sector": "Banks",
       "roles": {
         "ceo": {
           "name": "Charlie Nunn",
@@ -5336,7 +5336,7 @@
     {
       "companyName": "LondonMetric Property",
       "ticker": "LMP",
-      "sector": "GB00B4WFW713",
+      "sector": "Real Estate Investment Trusts",
       "roles": {
         "ceo": {
           "name": "Andrew Jones",
@@ -5410,7 +5410,7 @@
     {
       "companyName": "London Stock Exchange Group",
       "ticker": "LSEG",
-      "sector": "GB00B0SWJX34",
+      "sector": "Finance and Credit Services",
       "roles": {
         "ceo": {
           "name": "David Schwimmer",
@@ -5508,7 +5508,7 @@
     {
       "companyName": "M&G",
       "ticker": "MNG",
-      "sector": "GB00BKFB1C65",
+      "sector": "Investment Banking and Brokerage Services",
       "roles": {
         "ceo": {
           "name": "Andrea Rossi",
@@ -5581,7 +5581,7 @@
     {
       "companyName": "Marks & Spencer",
       "ticker": "MKS",
-      "sector": "GB0031274896",
+      "sector": "Personal Care, Drug and Grocery Stores",
       "roles": {
         "ceo": {
           "name": "Stuart Machin",
@@ -5701,7 +5701,7 @@
     {
       "companyName": "Melrose Industries",
       "ticker": "MRO",
-      "sector": "GB00BNGDN821",
+      "sector": "Aerospace and Defense",
       "roles": {
         "ceo": {
           "name": "Peter Dilnot",
@@ -5797,7 +5797,7 @@
     {
       "companyName": "Metlen Energy & Metals",
       "ticker": "MTLN",
-      "sector": "GB00BTQGS779",
+      "sector": "Gas, Water and Multi-utilities",
       "roles": {
         "ceo": {
           "name": "Christos Gavalas",
@@ -5871,7 +5871,7 @@
     {
       "companyName": "National Grid plc",
       "ticker": "NG",
-      "sector": "GB00BDR05C01",
+      "sector": "Gas, Water and Multi-utilities",
       "roles": {
         "ceo": {
           "name": "Zo\u00eb Yujnovich",
@@ -5943,7 +5943,7 @@
     {
       "companyName": "NatWest Group",
       "ticker": "NWG",
-      "sector": "GB00BM8PJY71",
+      "sector": "Banks",
       "roles": {
         "ceo": {
           "name": "Paul Thwaite",
@@ -6017,7 +6017,7 @@
     {
       "companyName": "Next plc",
       "ticker": "NXT",
-      "sector": "GB0032089863",
+      "sector": "Retailers",
       "roles": {
         "ceo": {
           "name": "Lord Wolfson of Aspley Guise",
@@ -6115,7 +6115,7 @@
     {
       "companyName": "Pearson plc",
       "ticker": "PSON",
-      "sector": "GB0006776081",
+      "sector": "Media",
       "roles": {
         "ceo": {
           "name": "Omar Abbosh",
@@ -6189,7 +6189,7 @@
     {
       "companyName": "Pershing Square Holdings",
       "ticker": "PSH",
-      "sector": "GG00BPFJTF46",
+      "sector": "Closed End Investments",
       "roles": {
         "ceo": {
           "status": "not-applicable",
@@ -6246,7 +6246,7 @@
     {
       "companyName": "Polar Capital Technology Trust",
       "ticker": "PCT",
-      "sector": "GB00BR3YV268",
+      "sector": "Closed End Investments",
       "roles": {
         "ceo": {
           "status": "not-applicable",
@@ -6304,7 +6304,7 @@
     {
       "companyName": "Prudential plc",
       "ticker": "PRU",
-      "sector": "GB0007099541",
+      "sector": "Life Insurance",
       "roles": {
         "ceo": {
           "name": "Anil Wadhwani",
@@ -6378,7 +6378,7 @@
     {
       "companyName": "Reckitt",
       "ticker": "RKT",
-      "sector": "GB00BSZBP530",
+      "sector": "Personal Care, Drug and Grocery Stores",
       "roles": {
         "ceo": {
           "name": "Kris Licht",
@@ -6452,7 +6452,7 @@
     {
       "companyName": "RELX",
       "ticker": "REL",
-      "sector": "GB00B2B0DG97",
+      "sector": "Software and Computer Services",
       "roles": {
         "ceo": {
           "name": "Erik Engstrom",
@@ -6526,7 +6526,7 @@
     {
       "companyName": "Rentokil Initial",
       "ticker": "RTO",
-      "sector": "GB00B082RF11",
+      "sector": "Industrial Support Services",
       "roles": {
         "ceo": {
           "name": "Mike Duffy",
@@ -6646,7 +6646,7 @@
     {
       "companyName": "Rio Tinto",
       "ticker": "RIO",
-      "sector": "GB0007188757",
+      "sector": "Industrial Metals and Mining",
       "roles": {
         "ceo": {
           "name": "Simon Trott",
@@ -6744,7 +6744,7 @@
     {
       "companyName": "Rolls-Royce Holdings",
       "ticker": "RR",
-      "sector": "GB00B63H8491",
+      "sector": "Aerospace and Defense",
       "roles": {
         "ceo": {
           "name": "Tufan Erginbilgic",
@@ -6818,7 +6818,7 @@
     {
       "companyName": "Sage Group",
       "ticker": "SGE",
-      "sector": "GB00B8C3BL03",
+      "sector": "Software and Computer Services",
       "roles": {
         "ceo": {
           "name": "Steve Hare",
@@ -6891,7 +6891,7 @@
     {
       "companyName": "Sainsbury's",
       "ticker": "SBRY",
-      "sector": "GB00B019KW72",
+      "sector": "Personal Care, Drug and Grocery Stores",
       "roles": {
         "ceo": {
           "name": "Simon Roberts",
@@ -6981,7 +6981,7 @@
     {
       "companyName": "Scottish Mortgage Investment Trust",
       "ticker": "SMT",
-      "sector": "GB00BLDYK618",
+      "sector": "Closed End Investments",
       "roles": {
         "ceo": {
           "status": "not-applicable",
@@ -7039,7 +7039,7 @@
     {
       "companyName": "Segro",
       "ticker": "SGRO",
-      "sector": "GB00B5ZN1N88",
+      "sector": "Real Estate Investment Trusts",
       "roles": {
         "ceo": {
           "name": "David Sleath",
@@ -7113,7 +7113,7 @@
     {
       "companyName": "Severn Trent",
       "ticker": "SVT",
-      "sector": "GB00B1FH8J72",
+      "sector": "Gas, Water and Multi-utilities",
       "roles": {
         "ceo": {
           "name": "James Jesic",
@@ -7185,7 +7185,7 @@
     {
       "companyName": "Shell plc",
       "ticker": "SHEL",
-      "sector": "GB00BP6MXD84",
+      "sector": "Non-Renewable Energy",
       "roles": {
         "ceo": {
           "name": "Wael Sawan",
@@ -7281,7 +7281,7 @@
     {
       "companyName": "Smiths Group",
       "ticker": "SMIN",
-      "sector": "GB00B1WY2338",
+      "sector": "General Industrials",
       "roles": {
         "ceo": {
           "name": "Roland Carter",
@@ -7352,7 +7352,7 @@
     {
       "companyName": "Smith & Nephew",
       "ticker": "SN",
-      "sector": "GB0009223206",
+      "sector": "Medical Equipment and Services",
       "roles": {
         "ceo": {
           "name": "Deepak Nath",
@@ -7465,7 +7465,7 @@
     {
       "companyName": "Spirax Group",
       "ticker": "SPX",
-      "sector": "GB00BWFGQN14",
+      "sector": "Industrial Engineering",
       "roles": {
         "ceo": {
           "name": "Nimesh Patel",
@@ -7535,7 +7535,7 @@
     {
       "companyName": "SSE plc",
       "ticker": "SSE",
-      "sector": "GB0007908733",
+      "sector": "Electricity",
       "roles": {
         "ceo": {
           "name": "Martin Pibworth",
@@ -7609,7 +7609,7 @@
     {
       "companyName": "Standard Chartered",
       "ticker": "STAN",
-      "sector": "GB0004082847",
+      "sector": "Banks",
       "roles": {
         "ceo": {
           "name": "Bill Winters",
@@ -7683,7 +7683,7 @@
     {
       "companyName": "Standard Life",
       "ticker": "SDLF",
-      "sector": "GB00BGXQNP29",
+      "sector": "Life Insurance",
       "roles": {
         "ceo": {
           "name": "Andy Briggs",
@@ -7757,7 +7757,7 @@
     {
       "companyName": "St. James's Place",
       "ticker": "STJ",
-      "sector": "GB0007669376",
+      "sector": "Investment Banking and Brokerage Services",
       "roles": {
         "ceo": {
           "name": "Mark FitzPatrick",
@@ -7831,7 +7831,7 @@
     {
       "companyName": "Tesco",
       "ticker": "TSCO",
-      "sector": "GB00BLGZ9862",
+      "sector": "Personal Care, Drug and Grocery Stores",
       "roles": {
         "ceo": {
           "name": "Ken Murphy",
@@ -7903,7 +7903,7 @@
     {
       "companyName": "Tritax Big Box REIT",
       "ticker": "BBOX",
-      "sector": "GB00BG49KP99",
+      "sector": "Real Estate Investment Trusts",
       "roles": {
         "ceo": {
           "status": "not-applicable",
@@ -7977,7 +7977,7 @@
     {
       "companyName": "Unilever",
       "ticker": "ULVR",
-      "sector": "GB00BVZK7T90",
+      "sector": "Personal Care, Drug and Grocery Stores",
       "roles": {
         "ceo": {
           "name": "Fernando Fernandez",
@@ -8075,7 +8075,7 @@
     {
       "companyName": "United Utilities",
       "ticker": "UU",
-      "sector": "GB00B39J2M42",
+      "sector": "Gas, Water and Multi-utilities",
       "roles": {
         "ceo": {
           "name": "Louise Beardmore",
@@ -8149,7 +8149,7 @@
     {
       "companyName": "Vodafone Group",
       "ticker": "VOD",
-      "sector": "GB00BH4HKS39",
+      "sector": "Telecommunications Service Providers",
       "roles": {
         "ceo": {
           "name": "Margherita Della Valle",
@@ -8223,7 +8223,7 @@
     {
       "companyName": "Weir",
       "ticker": "WEIR",
-      "sector": "GB0009465807",
+      "sector": "Industrial Engineering",
       "roles": {
         "ceo": {
           "name": "Andrew Neilson",
@@ -8311,7 +8311,7 @@
     {
       "companyName": "Whitbread",
       "ticker": "WTB",
-      "sector": "GB00B1KJJ408",
+      "sector": "Travel and Leisure",
       "roles": {
         "ceo": {
           "name": "Dominic Paul",
@@ -8385,7 +8385,7 @@
     {
       "companyName": "WPP",
       "ticker": "WPP",
-      "sector": "JE00B8KF9B49",
+      "sector": "Media",
       "roles": {
         "ceo": {
           "name": "Cindy Rose",

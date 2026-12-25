@@ -25,6 +25,7 @@ ROSTER_READINESS_PATH = ROOT / "data" / "roster_readiness.json"
 TRACKER_PATH = ROOT / "public" / "data" / "tracker-data.json"
 OUTPUT_PATH = ROOT / "public" / "data" / "leadership-radar.json"
 ROSTER_URL = "https://en.wikipedia.org/wiki/FTSE_100_Index"
+ISIN_PATTERN = re.compile(r"[A-Z]{2}[A-Z0-9]{9}[0-9]")
 
 
 def normalise(value: str) -> str:
@@ -38,7 +39,15 @@ def fetch_roster() -> list[dict[str, str]]:
         timeout=30,
     )
     response.raise_for_status()
-    soup = BeautifulSoup(response.text, "html.parser")
+    return parse_roster(response.text)
+
+
+def is_sector_name(value: str) -> bool:
+    return bool(value.strip()) and not ISIN_PATTERN.fullmatch(value.strip())
+
+
+def parse_roster(html: str) -> list[dict[str, str]]:
+    soup = BeautifulSoup(html, "html.parser")
 
     for table in soup.find_all("table"):
         first_row = table.find("tr")
@@ -47,14 +56,27 @@ def fetch_roster() -> list[dict[str, str]]:
         headers = [cell.get_text(" ", strip=True) for cell in first_row.find_all(["th", "td"])]
         if "Company" not in headers or "Ticker" not in headers:
             continue
+        # Find columns by heading: the table gained an ISIN column where the sector used to be.
+        company_column = headers.index("Company")
+        ticker_column = headers.index("Ticker")
+        sector_column = next((i for i, header in enumerate(headers) if "sector" in header.lower()), None)
+        if sector_column is None:
+            raise RuntimeError("The constituent table has no sector column.")
 
         rows = []
         for row in table.find_all("tr")[1:]:
             cells = [cell.get_text(" ", strip=True) for cell in row.find_all(["th", "td"])]
-            if len(cells) < 3:
+            if len(cells) <= max(company_column, ticker_column, sector_column):
                 continue
-            rows.append({"companyName": cells[0], "ticker": cells[1], "sector": cells[2]})
+            rows.append({
+                "companyName": cells[company_column],
+                "ticker": cells[ticker_column],
+                "sector": cells[sector_column],
+            })
         if len(rows) == 100:
+            invalid = [row["ticker"] for row in rows if not is_sector_name(row["sector"])]
+            if invalid:
+                raise RuntimeError(f"Constituent sectors are not sector names: {', '.join(invalid)}.")
             return rows
 
     raise RuntimeError("Could not find a 100-company constituent table.")
