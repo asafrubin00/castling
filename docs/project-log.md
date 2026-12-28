@@ -1,5 +1,12 @@
 # Project log
 
+## Weekly US evidence batch, 28 December 2026
+
+- ISO week 53: Visa and AMD only, zero targeted searches and six official-document attempts (five accessible, one inaccessible). No UK, proxy-voting, turnover, design or scoring changes.
+- Visa's 9 December proxy confirms the current CEO and Chair, reconfirms the CEO's 1 February 2023 start, and announces McInerney's conditional Chair appointment at the 26 January 2027 AGM. Saved this as pending future evidence, not a completed appointment. The historical Chair-date PDF was inaccessible; the pair's active review date remains unchanged.
+- AMD's current biography and appointment announcements substantively reconfirm Su as CEO from 8 October 2014 and Chair from 14 February 2022. Reviewed the new Item 5.02: President/CTO and other executive changes, not either tracked role. Retained the full 28 December review in pendingReview because the repository test evaluates evidence dates against the saved catalog's 25 December date. No review was backdated and no discovery timestamp was fabricated; active dates and conservative review-required flags are unchanged.
+- Validation: all 19 US tests, both US builders and the production build passed. Only Visa and AMD evidence inputs changed; all published role facts and evidence review dates remain unchanged. The ten-series US market rebuild completed through the required existing command. No additional research, filing-catalog refresh or deployment polling was performed.
+
 ## Leadership recheck and freshness check, 23 December 2026
 
 - Rechecked every FTSE 100 CEO and Chair. Corrected 12 wrong names: the CEOs of Babcock and Weir, and the Chairs of Aberdeen, BP, Centrica, Computacenter, F&C, Imperial Brands, Investec, JD Sports, Rentokil Initial and Whitbread.

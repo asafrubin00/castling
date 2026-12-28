@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-25T18:56:25.391816+00:00",
-    "asOfDate": "2026-12-25",
+    "generatedAt": "2026-12-28T10:50:18.242210+00:00",
+    "asOfDate": "2026-12-28",
     "filingsGeneratedAt": "2026-12-25T18:56:25.340655+00:00",
     "reviewPolicyDays": 30,
     "universeCount": 100,
@@ -1006,7 +1006,7 @@
           "note": "Source specifies the month. Stock history begins at the 2010 listing.",
           "datePrecision": "month",
           "chartStartDate": "2008-11-01",
-          "tenureYears": 18.1,
+          "tenureYears": 18.2,
           "reviewedAt": "2026-11-19",
           "reviewDue": "2026-12-19",
           "status": "review-required",
