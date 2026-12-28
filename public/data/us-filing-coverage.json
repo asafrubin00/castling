@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T18:56:25.340655+00:00",
-  "filedSince": "2025-11-20",
+  "generatedAt": "2026-12-28T10:51:36.083649+00:00",
+  "filedSince": "2025-11-23",
   "universe": "100-issuer research cohort derived from fund holdings and SEC issuer IDs",
   "universeName": "S&P 100",
   "rosterSourceUrl": "https://www.ishares.com/us/products/239723/ishares-sp-100-etf/latest-holdings.csv",
@@ -855,17 +855,6 @@
           "items": [],
           "accession": "0000059478-26-000029",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-21",
-          "reportDate": "2025-11-18",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000059478-25-000271",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000271/lly-20251118.htm"
         }
       ]
     },
@@ -1936,15 +1925,6 @@
           "items": [],
           "accession": "0001193125-25-303022",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525303022/d60912ddefa14a.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2025-11-21",
-          "reportDate": null,
-          "items": [],
-          "accession": "0001193125-25-291355",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312525291355/d882056ddefa14a.htm"
         }
       ]
     },
@@ -2418,17 +2398,6 @@
           ],
           "accession": "0000731766-26-000046",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000046/unh-20260223.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-21",
-          "reportDate": "2025-11-18",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000731766-25-000314",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000314/unh-20251118.htm"
         }
       ]
     },
@@ -3391,18 +3360,6 @@
           ],
           "accession": "0001193125-26-009002",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526009002/d34442d8k.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-21",
-          "reportDate": "2025-11-18",
-          "items": [
-            "5.02",
-            "5.07"
-          ],
-          "accession": "0001193125-25-291441",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525291441/d43173d8k.htm"
         }
       ]
     },
@@ -6039,17 +5996,6 @@
           ],
           "accession": "0001628280-26-000127",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026000127/sndk-20251230.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-20",
-          "reportDate": "2025-11-18",
-          "items": [
-            "5.07"
-          ],
-          "accession": "0001193125-25-289885",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2023554/000119312525289885/d97202d8k.htm"
         }
       ]
     },
@@ -7197,17 +7143,6 @@
           "items": [],
           "accession": "0000896878-25-000057",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000057/intu-20251126.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "8-K",
-          "filedDate": "2025-11-20",
-          "reportDate": "2025-11-20",
-          "items": [
-            "5.02"
-          ],
-          "accession": "0000896878-25-000046",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000046/intu-20251120.htm"
         }
       ]
     },
