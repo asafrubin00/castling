@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-28T18:12:33.749850+00:00",
+  "updatedAt": "2026-12-29T15:57:58.898018+00:00",
   "candidates": [
+    {
+      "id": "adm-96b04fbabe187dfe",
+      "ticker": "ADM",
+      "companyName": "Admiral Group",
+      "title": "Read more",
+      "url": "https://www.admiralgroup.co.uk/news-releases/news-release-details/admiral-group-reports-record-profits-2025-strong-contributions",
+      "signalTypes": [
+        "earnings"
+      ],
+      "detectedAt": "2026-12-29T15:57:58.898018+00:00",
+      "status": "pending",
+      "reviewNote": "Keyword match only; verify the official announcement before adding any analytical evidence."
+    },
     {
       "id": "mtln-57a68e877a538c49",
       "ticker": "MTLN",
