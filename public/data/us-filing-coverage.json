@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T20:06:30.282422+00:00",
-  "filedSince": "2025-11-26",
+  "generatedAt": "2027-01-01T20:19:34.466893+00:00",
+  "filedSince": "2025-11-27",
   "universe": "100-issuer research cohort derived from fund holdings and SEC issuer IDs",
   "universeName": "S&P 100",
   "rosterSourceUrl": "https://www.ishares.com/us/products/239723/ishares-sp-100-etf/latest-holdings.csv",
@@ -2542,6 +2542,17 @@
       "cik": "0000050863",
       "companyName": "INTEL CORP",
       "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-12-31",
+          "reportDate": "2026-12-24",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000050863-26-000199",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/intc-20261224.htm"
+        },
         {
           "status": "pending-review",
           "form": "8-K",
@@ -7096,24 +7107,6 @@
           ],
           "accession": "0000896878-26-000006",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000006/intu-20260122.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2025-11-26",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000896878-25-000059",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000059/a2026intuitna.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2025-11-26",
-          "reportDate": "2026-01-22",
-          "items": [],
-          "accession": "0000896878-25-000057",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000057/intu-20251126.htm"
         }
       ]
     },

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-31T20:06:30.330160+00:00",
-    "asOfDate": "2026-12-31",
-    "filingsGeneratedAt": "2026-12-31T20:06:30.282422+00:00",
+    "generatedAt": "2027-01-01T20:19:34.531033+00:00",
+    "asOfDate": "2027-01-01",
+    "filingsGeneratedAt": "2027-01-01T20:19:34.466893+00:00",
     "reviewPolicyDays": 30,
     "universeCount": 100,
     "universeName": "S&P 100",
@@ -1071,7 +1071,7 @@
           "sourceUrl": "https://ir.tesla.com/_flysystem/s3/sec/000156459018028241/tsla-8k_20181107-gen_0.pdf",
           "datePrecision": "day",
           "chartStartDate": "2018-11-07",
-          "tenureYears": 8.1,
+          "tenureYears": 8.2,
           "reviewedAt": "2026-11-19",
           "reviewDue": "2026-12-19",
           "status": "review-required",
@@ -3197,6 +3197,17 @@
       "cik": "0000050863",
       "companyName": "INTEL CORP",
       "filings": [
+        {
+          "status": "pending-review",
+          "form": "8-K",
+          "filedDate": "2026-12-31",
+          "reportDate": "2026-12-24",
+          "items": [
+            "5.02"
+          ],
+          "accession": "0000050863-26-000199",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/intc-20261224.htm"
+        },
         {
           "status": "pending-review",
           "form": "8-K",
@@ -7883,24 +7894,6 @@
           ],
           "accession": "0000896878-26-000006",
           "sourceUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000006/intu-20260122.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEFA14A",
-          "filedDate": "2025-11-26",
-          "reportDate": null,
-          "items": [],
-          "accession": "0000896878-25-000059",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000059/a2026intuitna.htm"
-        },
-        {
-          "status": "pending-review",
-          "form": "DEF 14A",
-          "filedDate": "2025-11-26",
-          "reportDate": "2026-01-22",
-          "items": [],
-          "accession": "0000896878-25-000057",
-          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000057/intu-20251126.htm"
         }
       ],
       "currentSourceUrls": [],
